@@ -276,3 +276,47 @@
 - Normal resume skips blocked VCTR and continues pending tasks; optional `--retry-blocked` enables a controlled retry after investigating the transient/server error. Updated [[LSE daily series acquisition pilot]] and [[Plan]].
 - Reference export manifest still has all 692 partitions pending; no Parquet export jobs have started.
 - Updated [[LSE daily series acquisition pilot]] with these cumulative results. No reference export job or raw-tick request was made.
+
+## 2026-12-03T22:48:21Z — LSE daily/series resume checkpoint
+
+- Resumed the daily/series runner with a 1,000-call cap. It saved 88 series pages (2,663 rows) before stopping on HTTP 400 for `corporate_bonds/INANADRPPF`, which it marked blocked. The earlier `stocks/VCTR` HTTP 500 block was not retried.
+- SQLite quick check passed. All 88 new JSONL files were present and their byte sizes matched the manifest. The daily/series checkpoint now has 13,964 complete tasks, 5,814 pending, and 2 blocked, with 14,543,223 rows across 15,080 pages. All 692 reference partitions remain pending.
+
+## 2026-12-03T22:52:10Z — LSE batch continuation after blocked symbols
+
+- Updated [[Tools/sync_lse_daily_and_series.py]] and its [[Run LSE daily series sync|run guide]] so a symbol-level failure is recorded in SQLite and the batch moves on. Failed attempts and retries count toward the data-call cap and quota-check cadence. Account, connection, and quota stops leave unfinished tasks eligible to resume.
+
+## 2026-12-03T22:59:20Z — LSE daily/series resume verification
+
+- The bounded live run saved 111 series pages (3,304 rows). It marked `corporate_bonds/INANADRPPE` blocked on HTTP 400 and completed at least 110 tasks after that block. The console exited with code 0; the reason it stopped below the 1,000-attempt cap was not captured.
+- SQLite quick check passed, and all 111 new JSONL files matched the recorded byte sizes. The checkpoint has 14,075 complete, 5,702 pending, and 3 blocked tasks, with 14,546,527 rows across 15,191 pages.
+
+## 2026-12-06T21:15:39Z — LSE larger batch verification
+
+- The December 4 run completed 60 economics series tasks before stopping on HTTP 429 at `economics/kenyagdpfroman` after two retries (63 data calls). The rate-limited task remains eligible for resume.
+- Both manifests passed SQLite `quick_check`. The 60 new JSONL partitions contain 1,807 parseable rows and match the manifest's byte and row counts. Daily/series totals: 14,135 complete, 5,642 pending, 3 blocked; 14,548,334 rows across 15,251 pages.
+- The reference runner logged its local inventory preview, but no live quota result or export was recorded. Its manifest still has 692 pending tasks and no Parquet files. Follow [[Plan and run LSE reference exports]] for the next permitted one-job pilot.
+
+## 2026-12-09T17:33:44Z — Local Graphify index verified
+
+- Built the vault graph locally from 152 Markdown notes and eight Python helpers. Verified that the point-in-time provenance query returned the source note, the as-of join example, and the feature availability contract. See [[Graphify]] for rebuild and query commands.
+
+
+## 2026-12-25T22:53:12.769342+00:00 - Strategy engine v3 verified
+
+Updated [[Strategy engine development]], [[index]] and [[Plan]]. Documented six changes, simulated costs, rolling folds, cash decisions and limitations. The first wrapper write failed due to shell quoting and was corrected. No new external sources or provider rows were added. 14 tests passed, 16,000 trials, 157 cash decisions out of 400. Next, check cost assumptions and incomplete sessions within the same permitted window.
+
+
+## 2026-12-25T23:12:11.382660+00:00 - Archived long strategies and audited seed round 01
+
+[[Strategy engine development]] and [[Plan]] updated. Verified 64 archive hashes, 14 tests, 40,000 trials, 144 cash decisions and 164 selection changes. Seeds 47–51 share the permitted history. Next, check fee sensitivity and missing-minute effects before advancing candidates.
+
+
+## 2026-12-25T23:31:06.193901+00:00 - Rust engine verified
+
+[[Strategy engine development]] and [[Plan]] updated. All 400 decisions agreed despite 32 neural proposal differences. Five Rust tests and strict Clippy passed. Median 16.586 seconds per 6,621,120 training evaluations. Next, define composite selection controls before forward testing.
+
+
+## 2026-12-26T00:32:38.873763+01:00 Passive benchmark verification
+
+Passing groups out of 16 each in seed_round_01 and walk_forward_v3 respectively were [0, 0]. See market_data/{round}/summary.csv and runs.csv. All 18 tests passed. The new post-selection gate requires at least three of five seeds to gain over 0.50 percentage points more than cash, the same-direction passive position and long SPY. Shorts must also clear short SPY. The margin is a judgment call. Next check exposure-matched returns and missing minutes before reconsidering candidates.

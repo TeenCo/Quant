@@ -98,6 +98,7 @@ Add further markets when useful. Each market area should cover relevant data, in
 - [x] Record collection and review activity in append-only `log.md`.
 - [x] Keep the index usable and link the newly deepened content.
 - [x] Index the atomic subtopic notes by discipline, market, research design, and engineering.
+- [x] Set up and verify the local [[Graphify]] index for vault notes and Python helpers.
 
 ### Completion boundaries
 
@@ -105,6 +106,17 @@ Add further markets when useful. Each market area should cover relevant data, in
 - [ ] If local copyrighted copies are desired, user provides files they are licensed to share; otherwise use linked online materials.
 - [ ] For any empirical project, validate market-data SDKs/feeds using the user's credentials and intended account entitlements; the vault documents a walkthrough but makes no live claims about account access or observed data quality.
 - [ ] Strategy-specific empirical replications are project-dependent; the vault is a research curriculum and does not establish a deployable edge.
+
+## Strategy engine
+
+- [x] Verify the Rust replay and training throughput in [[Strategy engine development]].
+
+- [x] Archive AAPL and ETHUSDT long strategies and audit seed round 01 in [[Strategy engine development]].
+
+- [x] [[Strategy engine development]] implements cash decisions, risk-aware scoring, instrument fees, separate directions, rolling evaluation and robustness penalties.
+- [ ] Calibrate execution assumptions against permitted evidence and check sensitivity to missing minutes. Keep all engine work within November 2020 through November 2021 UTC.
+
+- [x] Apply same-instrument and SPY long and short benchmarks to both V3 audits. See [[Strategy engine development]].
 
 ## Research log
 

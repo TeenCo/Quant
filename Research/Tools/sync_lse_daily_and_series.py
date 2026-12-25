@@ -127,7 +127,7 @@ def main() -> int:
     parser.add_argument("--max-calls", type=int, default=40, help="maximum data requests this run; default 40")
     parser.add_argument("--pause-seconds", type=float, default=0.4, help="pacing between requests")
     parser.add_argument("--usage-check-every", type=int, default=500,
-                        help="poll /usage every N successful data calls; 0 disables periodic checks")
+                        help="poll /usage every N data attempts before making another; 0 disables periodic checks")
     parser.add_argument("--limit", type=int, default=5000, help="rows per request; max 5000")
     parser.add_argument("--reserve-mib-month", type=int, default=1024,
                         help="stop before leaving less than this much monthly byte quota")
@@ -182,7 +182,7 @@ def main() -> int:
         db.close()
         return 0
     try:
-        from lse import LSE
+        from lse import LSE, LSEError
     except ImportError:
         print("Missing SDK. Install with: python -m pip install lse-data", file=sys.stderr)
         db.close()
@@ -205,8 +205,8 @@ def main() -> int:
         for attempt in range(3):
             try:
                 return client._vault_call("/usage")
-            except Exception as exc:
-                status = getattr(exc, "status", None)
+            except LSEError as exc:
+                status = exc.status
                 if status == 429 and attempt < 2:
                     delay = 5 * (2 ** attempt)
                     print(f"Usage endpoint rate-limited (429); retrying in {delay}s ({attempt + 1}/2).")
@@ -233,6 +233,24 @@ def main() -> int:
 
     request_count = 0
     pause = max(0.35, args.pause_seconds)
+
+    def can_make_data_request() -> bool:
+        """Enforce the attempt cap and refresh quota at the configured cadence."""
+        if request_count >= args.max_calls:
+            return False
+        if not request_count or args.usage_check_every <= 0 or request_count % args.usage_check_every:
+            return True
+        snapshot = usage_snapshot()
+        if snapshot is None:
+            return False
+        month_used = int(snapshot.get("bytes_used_month") or 0)
+        week_used = int(snapshot.get("bytes_used_week") or 0)
+        if ((month_cap and month_cap - month_used <= month_reserve) or
+                (week_cap and week_cap - week_used <= week_reserve)):
+            print("Stopping at configured byte-quota safety reserve.")
+            return False
+        return True
+
     while request_count < args.max_calls:
         task = db.execute(
             "SELECT task_id,kind,dataset,symbol,start_date,end_date,next_start,page_count,row_count FROM tasks WHERE status IN ('pending','partial') ORDER BY task_id LIMIT 1"
@@ -249,8 +267,15 @@ def main() -> int:
             continue
         request_error = None
         rows = None
+        stop_batch = False
         time_field = "timestamp" if kind == "candles_1d" else "date"
         for attempt in range(3):
+            if not can_make_data_request():
+                stop_batch = True
+                break
+            if request_count and not attempt:
+                time.sleep(pause)
+            request_count += 1
             try:
                 if kind == "candles_1d":
                     rows = client.candles(symbol, timeframe="1d", start=next_start, end=end_date,
@@ -260,23 +285,30 @@ def main() -> int:
                                          limit=args.limit, order="asc")
                 request_error = None
                 break
-            except Exception as exc:
+            except LSEError as exc:
                 request_error = exc
-                status = getattr(exc, "status", None)
+                status = exc.status
                 if status not in (0, 408, 429, 500, 502, 503, 504) or attempt == 2:
+                    break
+                if request_count >= args.max_calls:
+                    stop_batch = True
                     break
                 delay = 2 ** (attempt + 1)
                 print(f"Transient endpoint failure for {dataset}/{symbol} (status={status}); retrying in {delay}s ({attempt + 1}/2).")
                 time.sleep(delay)
-        if request_error is not None:
-            status = getattr(request_error, "status", None)
-            # Preserve resumability and suppress exception body/headers.
-            db.execute("UPDATE tasks SET status='blocked',error_status=?,updated_at_utc=? WHERE task_id=?",
-                       (status if isinstance(status, int) else None,
-                        datetime.now(timezone.utc).isoformat(timespec="seconds"), task_id))
-            db.commit()
-            print(f"Stopped at {kind} {dataset}/{symbol}; request failed ({type(request_error).__name__}, status={status}).")
+        if stop_batch:
             break
+        if request_error is not None:
+            status = request_error.status
+            # Account and connection failures don't establish that a symbol is blocked.
+            if status in (0, 401, 402, 403, 429):
+                print(f"Stopping at {kind} {dataset}/{symbol} (status={status}); task left eligible for resume.")
+                break
+            db.execute("UPDATE tasks SET status='blocked',error_status=?,updated_at_utc=? WHERE task_id=?",
+                       (status, datetime.now(timezone.utc).isoformat(timespec="seconds"), task_id))
+            db.commit()
+            print(f"[{request_count}/{args.max_calls}] blocked: {kind} {dataset}/{symbol} (status={status}); continuing batch.")
+            continue
 
         rows = rows if isinstance(rows, list) else []
         page_path = output_partition(args.out, kind, dataset, symbol, int(page_no))
@@ -311,19 +343,7 @@ def main() -> int:
                    (status_new, next_cursor.isoformat() if next_cursor else None, new_total,
                     page_no + 1, datetime.now(timezone.utc).isoformat(timespec="seconds"), task_id))
         db.commit()
-        request_count += 1
         print(f"[{request_count}/{args.max_calls}] {status_new}: {kind} {dataset}/{symbol} start={next_start} rows={len(rows)} total={new_total}")
-        if args.usage_check_every > 0 and request_count % args.usage_check_every == 0:
-            usage_now = usage_snapshot()
-            if usage_now is None:
-                break
-            month_used = int(usage_now.get("bytes_used_month") or 0)
-            week_used = int(usage_now.get("bytes_used_week") or 0)
-            if ((month_cap and month_cap - month_used <= month_reserve) or
-                    (week_cap and week_cap - week_used <= week_reserve)):
-                print("Stopping at configured byte-quota safety reserve.")
-                break
-        time.sleep(pause)
 
     remaining = db.execute("SELECT COUNT(*) FROM tasks WHERE status IN ('pending','partial')").fetchone()[0]
     blocked = db.execute("SELECT COUNT(*) FROM tasks WHERE status IN ('blocked','needs_review')").fetchone()[0]

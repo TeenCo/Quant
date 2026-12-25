@@ -7,11 +7,13 @@ The vault is a growing curriculum and research library, not a catalogue of guara
 ## Start here
 
 - [[Plan|Vault plan, scope, and progress checklist]]
+- [[Graphify|Build and query the local vault graph]]
 - [[log|Append-only research activity log]] — timestamp every addition; corrections are new entries.
 - [[Research workflow|End-to-end research workflow]]
 - [[Source grading|Source grades and evidence policy]]
 - [[Data/London Strategic Edge|London Strategic Edge: data access and dependencies walkthrough]]
 - [[Edge validation|How to assess a potential statistical edge]]
+- [[Strategy engine development|Strategy engine design, rolling tests and decision log]]
 - [[Statistical inference for trading|Statistical inference, dependence, and trading significance]]
 - [[Statistical testing pitfalls|Common traps in statistical tests on market data]]
 - [[Alternative-data research design|Testing unusual/obscure data leads without losing rigor]]

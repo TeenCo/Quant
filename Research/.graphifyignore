@@ -1,0 +1,9 @@
+**/.obsidian/
+**/graphify-out/
+**/.cache/
+**/__pycache__/
+**/.venv/
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
