@@ -1,0 +1,37 @@
+st_01a24029 | Read-only baseline preflight | 2026-12-04
+
+Command: python .omo/evidence/st_01a24029-baseline-paths.py --report
+Observed stdout (exit 0):
+Git version: git version 2.56.0.windows.1
+worktree C:/Users/Dell/Desktop/Quant
+HEAD 54c665de834d17ef08a2bfafd5c1e65f18d7a154
+branch refs/heads/main
+
+worktree C:/Users/Dell/Desktop/quant-wt/llm-research-library-wave3
+HEAD 54c665de834d17ef08a2bfafd5c1e65f18d7a154
+branch refs/heads/ulw/llm-research-library-wave3
+HEAD tree: d35f61e8ea40dee5cb48b552c87470b7d066fe33
+destination absent (lstat); parent directory present: C:/Users/Dell/Desktop/quant-wt/llm-research-library-remediation
+staged=0, unmerged=0, ignored=0, tracked index flags=15176 H
+base 160 54dc0a3826789d15b2092931d375749844bd6c5a956339d6e1a7a102dc8a28e7
+omit 15016 4a8ec796392626e7d51005ff8003e6a3c3733faef8a7ba3f216087254624a3b3
+tracked 105 19129e863aa29a804e32707b77c0377b6c4150b45fd812183f522f1b68d6e64d
+new 228 09e15a5c6fbf2a9afcd4639667656383d39f04bf077d1141f04f5d946e98ae33
+overlay 333 8a13a6250bf158585371174fb00ff9e3818fc61396d29194351cdbebb5b5be53
+snapshot 388 e67817af13ea21c3727841d8d4eed00db83cee62d42bba20a5fb6c103abbcdb7
+untracked 519 c5e8841f0a21a58d1014e326023418a7db12f8dab2800a7f51bea0f0040a086c
+base omissions:
+{'Research/.obsidian': 5, 'lse_catalog_snapshot': 14, 'lse_daily_series': 14994, 'lse_reference_exports': 1, 'next-pass-of-research-using-archived-chat-context.json': 1, 'planning-an-obsidian-ml-and-quant-research-library.json': 1}
+untracked exclusions:
+{'.obsidian/app.json': 1, '.obsidian/appearance.json': 1, '.obsidian/core-plugins.json': 1, '.obsidian/graph.json': 1, '.obsidian/workspace.json': 1, '.omo/evidence': 278, 'Research/Tests': 3, 'Research/Tools': 4, 'Research/_generated': 1}
+selected modes, case-fold keys, source regular files and ancestor directories verified
+
+Additional observed CLI checks:
+- git -C <candidate> symbolic-ref --short HEAD: ulw/llm-research-library-wave3.
+- git -C <candidate> diff-index --cached --name-only --no-renames HEAD --: empty output, exit 0.
+- git -C <candidate> diff-files --name-only --no-renames --: 105 Markdown paths; none excluded, all present as regular files.
+- git -C <candidate> ls-files --others --exclude-standard: 519 entries; raw names reproducible with `untracked:lines`.
+- git -C <candidate> ls-tree -rz --name-only HEAD -- <prefix>, count NULs: Research/.obsidian=5; lse_catalog_snapshot=14; lse_daily_series=14994; lse_reference_exports=1; .omo=0; .venv=0. Root .obsidian not in top-level tree.
+- Selected untracked: 218 Markdown, 8 Python, 1 CSV (library inventory), 1 JSON (synthetic chain fixture). Excluded Research/Tests and Research/Tools entries: seven .pyc caches; excluded Research/_generated: one index.json.
+- `git worktree add -h`: --[no-]checkout and --[no-]detach supported. `git read-tree -h`: --no-sparse-checkout supported. `git update-index -h`: --skip-worktree and -z --stdin supported. `git checkout-index -h`: -z --stdin supported. Only usage printed; no invocation to change Git state.
+- Node SDK status JSON: {"ok":false,"currentAttemptDir":null,"goalId":null,"error":{"code":"ULW_LOOP_PLAN_MISSING","message":"No ulw-loop plan found at .omo/ulw-loop/01a24027-831a-780b-bfbe-e34e8b16d4d6/goals.json.\nRecovery: bootstrap the plan with `agentToolkit.createGoals({ brief: \"<brief>\" })`."}}. No new plan created.

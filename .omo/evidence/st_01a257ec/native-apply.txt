@@ -1,0 +1,87 @@
+exit=0
+Success. Updated the following files:
+M Research/Records/Sources/claim-097f387d-2ea3-4157-838b-932288730cfb.md
+Success. Updated the following files:
+M Research/Records/Sources/claim-115991ee-db1d-4901-be43-83cec3c10589.md
+Success. Updated the following files:
+M Research/Records/Sources/claim-288c7732-821b-47b3-b04a-9e437657404e.md
+Success. Updated the following files:
+M Research/Records/Sources/claim-3134cd3d-a026-4224-ac45-2247c7077777.md
+Success. Updated the following files:
+M Research/Records/Sources/claim-31e5c9ff-2138-46eb-adc3-bb4ee080f8b1.md
+Success. Updated the following files:
+M Research/Records/Sources/claim-49ec75af-a965-48f8-b735-664b583981b2.md
+Success. Updated the following files:
+M Research/Records/Sources/claim-b18cde4d-2e20-4815-8319-544f9a302a6e.md
+Success. Updated the following files:
+M Research/Records/Sources/claim-d74194a1-ea87-4985-895d-dd92ac2dce50.md
+Success. Updated the following files:
+M Research/Records/Sources/claim-e718aae5-27a3-4cca-9e83-0eda8c925722.md
+Success. Updated the following files:
+M Research/Records/Sources/claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2.md
+Success. Updated the following files:
+M Research/Records/Sources/claim-facd2f03-bb83-472c-a128-8c94192a064e.md
+Success. Updated the following files:
+M Research/Records/Sources/evidence_assessment-0e8daead-e685-45ae-b9dc-b3938b9768bd.md
+Success. Updated the following files:
+M Research/Records/Sources/evidence_assessment-1a8b32e7-4876-4ae3-96f3-c813bb813adf.md
+Success. Updated the following files:
+M Research/Records/Sources/evidence_assessment-25633674-6d41-44e4-9ee3-00d802941c9f.md
+Success. Updated the following files:
+M Research/Records/Sources/evidence_assessment-4deda9d0-4406-4d3a-9075-e070d87f2cd7.md
+Success. Updated the following files:
+M Research/Records/Sources/evidence_assessment-5408eeac-6fce-4c63-b1cb-d8be3888796d.md
+Success. Updated the following files:
+M Research/Records/Sources/evidence_assessment-578fca2a-5426-4949-a4e8-406c108512af.md
+Success. Updated the following files:
+M Research/Records/Sources/evidence_assessment-898e3dac-a8b7-46fe-8f34-c95b9cab7647.md
+Success. Updated the following files:
+M Research/Records/Sources/evidence_assessment-980624f6-6005-4ca8-8682-f04064fbdce4.md
+Success. Updated the following files:
+M Research/Records/Sources/evidence_assessment-d58f678f-195b-4a70-ad67-55433e66ffde.md
+Success. Updated the following files:
+M Research/Records/Sources/evidence_assessment-d6e776ec-61df-44a1-9e5e-09a8fbd22f69.md
+Success. Updated the following files:
+M Research/Records/Sources/evidence_assessment-fd8b01bf-9272-4e6e-b175-b8e8799da945.md
+Success. Updated the following files:
+M Research/Records/Sources/source-19c8905b-355f-42c6-ab91-046023cc4fdb.md
+Success. Updated the following files:
+M Research/Records/Sources/source-2cf17971-6e2f-4840-a19f-4237f50bb42c.md
+Success. Updated the following files:
+M Research/Records/Sources/source-40d58f06-c0bb-4431-9446-ce3b4cd5f088.md
+Success. Updated the following files:
+M Research/Records/Sources/source-61c4cd58-1522-479c-920b-5dc6af4b521d.md
+Success. Updated the following files:
+M Research/Records/Sources/source-84eafa40-5e11-497c-9e05-d1c650c282d3.md
+Success. Updated the following files:
+M Research/Records/Sources/source-8594f1ae-2c17-4479-bd51-eae44aa7f014.md
+Success. Updated the following files:
+M Research/Records/Sources/source-a832409e-d076-4e76-b571-ad2db3367182.md
+Success. Updated the following files:
+M Research/Records/Sources/source-c360f52e-c026-4934-89e6-43f1eda19459.md
+Success. Updated the following files:
+M Research/Records/Sources/source-dd790fac-6a8a-4d5d-9bdd-134a68e2c5fc.md
+Success. Updated the following files:
+M Research/Records/Sources/source-e4c56f6f-99e9-4ff1-b979-aef5fd768098.md
+Success. Updated the following files:
+M Research/Records/Sources/source_revision-0f632faf-f200-4698-95bb-53f96038beb9.md
+Success. Updated the following files:
+M Research/Records/Sources/source_revision-39f649c4-b9b1-4393-aee1-cccfb4c0a021.md
+Success. Updated the following files:
+M Research/Records/Sources/source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3.md
+Success. Updated the following files:
+M Research/Records/Sources/source_revision-50dbd598-59ab-4269-baac-36231b3282c7.md
+Success. Updated the following files:
+M Research/Records/Sources/source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a.md
+Success. Updated the following files:
+M Research/Records/Sources/source_revision-7125f5ab-e5a8-451b-94bd-8d4afaf9c4e6.md
+Success. Updated the following files:
+M Research/Records/Sources/source_revision-7210465c-52ae-4268-b749-325e1b0cf970.md
+Success. Updated the following files:
+M Research/Records/Sources/source_revision-77ab70e1-f959-4930-9761-e7c2cfc1bc95.md
+Success. Updated the following files:
+M Research/Records/Sources/source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c.md
+Success. Updated the following files:
+M Research/Records/Sources/source_revision-9741af58-e71e-4120-af80-502057ab5048.md
+Success. Updated the following files:
+M Research/Records/Sources/source_revision-da74e7f1-b89b-47a5-a799-c5b5af4c197e.md

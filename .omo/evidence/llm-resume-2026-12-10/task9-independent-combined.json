@@ -1,0 +1,367 @@
+{
+  "schema_version": "1",
+  "audit_root": "Research",
+  "requested_paths": [
+    "Research/Mathematics",
+    "Research/Economics",
+    "Research/Econometrics",
+    "Research/Machine Learning",
+    "Research/Records/Mathematics",
+    "Research/Records/Economics",
+    "Research/Records/Econometrics",
+    "Research/Records/Machine Learning"
+  ],
+  "safety_scope": "global",
+  "records": [
+    {
+      "path": "Records/Econometrics/concept-0eed3a15-af55-455e-b179-688f66c06985.md",
+      "record_id": "concept-0eed3a15-af55-455e-b179-688f66c06985",
+      "record_type": "concept",
+      "revision_id": "sha256:6b58fd4a1cc6d92ba3919d7202f8271fdc08a16c7f135391dfba5fd86efc6e39"
+    },
+    {
+      "path": "Records/Econometrics/concept-1bfdb054-dfe6-4017-aa82-7732b36a6682.md",
+      "record_id": "concept-1bfdb054-dfe6-4017-aa82-7732b36a6682",
+      "record_type": "concept",
+      "revision_id": "sha256:f8d2a850e809039a70a0eaebc1e53e881a49074a95419a2e3e8853fd2b76aed3"
+    },
+    {
+      "path": "Records/Econometrics/concept-1ca285a4-9da5-4b98-a7c0-29506a40a468.md",
+      "record_id": "concept-1ca285a4-9da5-4b98-a7c0-29506a40a468",
+      "record_type": "concept",
+      "revision_id": "sha256:c2643e682917b2c5043f7887d4094f3f1ccd666b3da858666c26d529059794b7"
+    },
+    {
+      "path": "Records/Econometrics/concept-531a15ad-c4e5-468c-b7ec-889e4923cae4.md",
+      "record_id": "concept-531a15ad-c4e5-468c-b7ec-889e4923cae4",
+      "record_type": "concept",
+      "revision_id": "sha256:752669978cd642de686eee7b48f2b7b144f2082e5f244a1f257f823d8fd6b9ac"
+    },
+    {
+      "path": "Records/Econometrics/concept-6b8d8b62-2c1e-4da5-adfb-2e1f7b83549e.md",
+      "record_id": "concept-6b8d8b62-2c1e-4da5-adfb-2e1f7b83549e",
+      "record_type": "concept",
+      "revision_id": "sha256:b16211d4046749881e40763ac79da5386d3e1cb20becdee07b3750143aee28ad"
+    },
+    {
+      "path": "Records/Econometrics/concept-7965f027-014b-436b-a1a9-be444423c0d3.md",
+      "record_id": "concept-7965f027-014b-436b-a1a9-be444423c0d3",
+      "record_type": "concept",
+      "revision_id": "sha256:0b417069b323065c9b3f5412f356e787a3782961d2e34f6097570d3eaedf642f"
+    },
+    {
+      "path": "Records/Econometrics/concept-b29132e0-8a88-4593-9041-eb92749eeb11.md",
+      "record_id": "concept-b29132e0-8a88-4593-9041-eb92749eeb11",
+      "record_type": "concept",
+      "revision_id": "sha256:844e931d4806d4d50b85f352b418108d43f4b3fd78736eb4b934f15ab342c473"
+    },
+    {
+      "path": "Records/Econometrics/concept-d185d06b-56e9-4e28-9619-96e2c90ef747.md",
+      "record_id": "concept-d185d06b-56e9-4e28-9619-96e2c90ef747",
+      "record_type": "concept",
+      "revision_id": "sha256:8f4e4da1cf962a89eab5045784c15234507c34ce81b393397c8b58de038dbea7"
+    },
+    {
+      "path": "Records/Econometrics/concept-e99b8161-8bcb-41f6-ae5d-fe10ca7b751c.md",
+      "record_id": "concept-e99b8161-8bcb-41f6-ae5d-fe10ca7b751c",
+      "record_type": "concept",
+      "revision_id": "sha256:4dfa1aef0ec22f5080f10ab6a34e1f39377a35c47309f81403e7d8caf0dc1779"
+    },
+    {
+      "path": "Records/Econometrics/concept-f50c53b7-bf6c-44b7-bd91-394d29ed555c.md",
+      "record_id": "concept-f50c53b7-bf6c-44b7-bd91-394d29ed555c",
+      "record_type": "concept",
+      "revision_id": "sha256:b0fbbe2258f17beabe55e7f046009d2243a480d77763a5ef48526d3516f75803"
+    },
+    {
+      "path": "Records/Econometrics/method-0abbd838-e656-4988-b6da-c62ae731ffd9.md",
+      "record_id": "method-0abbd838-e656-4988-b6da-c62ae731ffd9",
+      "record_type": "method",
+      "revision_id": "sha256:948c407b828954faeaf35a006d23debaf39f3f6136329c12a04ad2ea8dd6ed28"
+    },
+    {
+      "path": "Records/Econometrics/method-0ffa8d5c-4e8b-4cea-a214-7cf2012efe8e.md",
+      "record_id": "method-0ffa8d5c-4e8b-4cea-a214-7cf2012efe8e",
+      "record_type": "method",
+      "revision_id": "sha256:271a4cfa33cb203d0a604095c83b32177b3280cc648e2b885e6b00c132a1df18"
+    },
+    {
+      "path": "Records/Econometrics/method-2ccfb098-f548-493b-ae99-c0d44e561b2c.md",
+      "record_id": "method-2ccfb098-f548-493b-ae99-c0d44e561b2c",
+      "record_type": "method",
+      "revision_id": "sha256:2337127c73bb5e2ecf17a5f5f3e2e562264fe85fa9d8b3f7ad867c4a339ea874"
+    },
+    {
+      "path": "Records/Econometrics/method-366c4e07-f91b-46ea-8bcf-65c82df0e71a.md",
+      "record_id": "method-366c4e07-f91b-46ea-8bcf-65c82df0e71a",
+      "record_type": "method",
+      "revision_id": "sha256:dcd0863987d154e969d6949a2ff7038ce56272b12d1a9d7d0ee0c1276b9c62ab"
+    },
+    {
+      "path": "Records/Econometrics/method-58272d51-9f74-4525-8298-d444473e5ae6.md",
+      "record_id": "method-58272d51-9f74-4525-8298-d444473e5ae6",
+      "record_type": "method",
+      "revision_id": "sha256:fa051c77782acd0b396151435c3f0a466be957d6b7583608a6f73d3dba28bb81"
+    },
+    {
+      "path": "Records/Econometrics/method-b056194a-5ae8-4533-94aa-d0cbe5fc1e2f.md",
+      "record_id": "method-b056194a-5ae8-4533-94aa-d0cbe5fc1e2f",
+      "record_type": "method",
+      "revision_id": "sha256:cc74ea1bd922539031eeba30343841545b46ebb5dbcca2217788c6616330528c"
+    },
+    {
+      "path": "Records/Econometrics/method-d910bdf7-253b-43dc-a09a-bd49f8186800.md",
+      "record_id": "method-d910bdf7-253b-43dc-a09a-bd49f8186800",
+      "record_type": "method",
+      "revision_id": "sha256:15de2a7d1c2f3d000249cff62b62a2e83a94bd4d76d14f80d6e3bbb86102c906"
+    },
+    {
+      "path": "Records/Econometrics/method-ea83ae30-933c-4e4a-a647-3e3423da74c7.md",
+      "record_id": "method-ea83ae30-933c-4e4a-a647-3e3423da74c7",
+      "record_type": "method",
+      "revision_id": "sha256:4f8112caf93a0f1470fd2cb535e26e89006d87b5546e8220d4a7d8c6257fd637"
+    },
+    {
+      "path": "Records/Econometrics/method-ef30c80f-a7c2-41e2-9903-c1534e8f44be.md",
+      "record_id": "method-ef30c80f-a7c2-41e2-9903-c1534e8f44be",
+      "record_type": "method",
+      "revision_id": "sha256:8b138fa282072c03f397208ae730c9ef7f7936565afcc96071a92aac2ffd651a"
+    },
+    {
+      "path": "Records/Econometrics/method-fb3584d2-be2a-493b-87fe-64da6ac5569a.md",
+      "record_id": "method-fb3584d2-be2a-493b-87fe-64da6ac5569a",
+      "record_type": "method",
+      "revision_id": "sha256:7de62d774797ebbe8df2c7778bd61b349ff93d1626020b6491800b7dd272c91f"
+    },
+    {
+      "path": "Records/Economics/concept-01e122e1-a44a-4426-ba47-e88022a44ea2.md",
+      "record_id": "concept-01e122e1-a44a-4426-ba47-e88022a44ea2",
+      "record_type": "concept",
+      "revision_id": "sha256:694b035cff9b0952b0b77e0ede58d9b6d5be17fd0ad4faf053850144f2462db6"
+    },
+    {
+      "path": "Records/Economics/hypothesis-a343d76f-3563-4a77-aa37-824dac0a3ed1.md",
+      "record_id": "hypothesis-a343d76f-3563-4a77-aa37-824dac0a3ed1",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:4d6c553fde2165c58cf7e926f94d07cefa36044393e9e93b3318447cdc5f13e4"
+    },
+    {
+      "path": "Records/Machine Learning/concept-0ff03b26-4b1f-401c-8c44-9c9bc007fcba.md",
+      "record_id": "concept-0ff03b26-4b1f-401c-8c44-9c9bc007fcba",
+      "record_type": "concept",
+      "revision_id": "sha256:3a96bdc9b6ac8b2fbd2b529d555dab5fa035d128598e468063b175231a4ac00b"
+    },
+    {
+      "path": "Records/Machine Learning/concept-1bdf5129-c00d-42c0-943b-8d65e7144c15.md",
+      "record_id": "concept-1bdf5129-c00d-42c0-943b-8d65e7144c15",
+      "record_type": "concept",
+      "revision_id": "sha256:10cd563fe29a8a46ad36af01c39f2336831b7b04bd1f221e30ebd5a8d1b5504b"
+    },
+    {
+      "path": "Records/Machine Learning/concept-9a950ee6-8cfb-4c32-8457-3410969d35a1.md",
+      "record_id": "concept-9a950ee6-8cfb-4c32-8457-3410969d35a1",
+      "record_type": "concept",
+      "revision_id": "sha256:25819d4d46de73e714501e94829e41c639c99d4e06339f0162e9e7f5f6870aa9"
+    },
+    {
+      "path": "Records/Machine Learning/concept-a14859ff-66ba-4c30-82f7-b3c0b97081f7.md",
+      "record_id": "concept-a14859ff-66ba-4c30-82f7-b3c0b97081f7",
+      "record_type": "concept",
+      "revision_id": "sha256:a16dfdc74b30a0b59278b5fa65015b34ce7c200a985c38cd9d1a10c2c2d783ca"
+    },
+    {
+      "path": "Records/Machine Learning/concept-dd91fcd8-f885-4554-a418-d137d954c6a3.md",
+      "record_id": "concept-dd91fcd8-f885-4554-a418-d137d954c6a3",
+      "record_type": "concept",
+      "revision_id": "sha256:76ae268f456788d88066b69625edbb40184a94da775d7e28900a5a18384606ac"
+    },
+    {
+      "path": "Records/Machine Learning/concept-de25938e-929b-453f-b97a-c681ace1f311.md",
+      "record_id": "concept-de25938e-929b-453f-b97a-c681ace1f311",
+      "record_type": "concept",
+      "revision_id": "sha256:c0bbe51719023657c70de5963812e8fd0ed789d147d497c63b5a65167360db1c"
+    },
+    {
+      "path": "Records/Machine Learning/method-0f624b8e-ba81-4036-9fca-f51aff20a083.md",
+      "record_id": "method-0f624b8e-ba81-4036-9fca-f51aff20a083",
+      "record_type": "method",
+      "revision_id": "sha256:4e0e0f9a699a59487d9e3b7f2fba5b706d658358c82906d85656d42bdd7d7270"
+    },
+    {
+      "path": "Records/Machine Learning/method-3ae5fcb1-2ca0-4331-ba7c-e43489ab00fa.md",
+      "record_id": "method-3ae5fcb1-2ca0-4331-ba7c-e43489ab00fa",
+      "record_type": "method",
+      "revision_id": "sha256:11cfbe495e5d2cd6559861773ef97557ef9960c89d58881ce053a463a27f9af7"
+    },
+    {
+      "path": "Records/Machine Learning/method-7b7bacd0-1210-4732-bb50-ddfefd4065b6.md",
+      "record_id": "method-7b7bacd0-1210-4732-bb50-ddfefd4065b6",
+      "record_type": "method",
+      "revision_id": "sha256:336b78d21ec1c13ff0dd1040e886f0c4fb57cd740fd9dd418af9261de907826c"
+    },
+    {
+      "path": "Records/Machine Learning/method-8587370a-1783-4d90-b271-1e5c0ed73a12.md",
+      "record_id": "method-8587370a-1783-4d90-b271-1e5c0ed73a12",
+      "record_type": "method",
+      "revision_id": "sha256:b3bbc64ea3553af93c534611f1cafc0f8263f91052873a6e9177272ffa57dacf"
+    },
+    {
+      "path": "Records/Machine Learning/method-baac306d-a3fe-4ecb-8ebc-3a0a56a4484f.md",
+      "record_id": "method-baac306d-a3fe-4ecb-8ebc-3a0a56a4484f",
+      "record_type": "method",
+      "revision_id": "sha256:665ed2f731290b04c6018cfe837c92d6da5823907a477a61b8c56b77781e5bcf"
+    },
+    {
+      "path": "Records/Machine Learning/method-ee251766-c1e1-46c3-a9d8-e24318fd6db3.md",
+      "record_id": "method-ee251766-c1e1-46c3-a9d8-e24318fd6db3",
+      "record_type": "method",
+      "revision_id": "sha256:a9d4323688f1aca5d22604e55f5925610078654f608254574b33c460ce596bc3"
+    },
+    {
+      "path": "Records/Mathematics/concept-1609fbc0-83a5-406b-a699-b967a8ad3b9f.md",
+      "record_id": "concept-1609fbc0-83a5-406b-a699-b967a8ad3b9f",
+      "record_type": "concept",
+      "revision_id": "sha256:98ba40e907385bb548b84d810ea2e56cb9470e040b37cf5efc01425e4084116b"
+    },
+    {
+      "path": "Records/Mathematics/concept-1942a150-92c7-48c1-ab5b-1ef8e8c7fc9b.md",
+      "record_id": "concept-1942a150-92c7-48c1-ab5b-1ef8e8c7fc9b",
+      "record_type": "concept",
+      "revision_id": "sha256:6a21cece573bdbc703b3ee76dd213bed132169c8341a90516797bc76212d3848"
+    },
+    {
+      "path": "Records/Mathematics/concept-3d71aa99-dd93-46a3-9e95-b3efc299be48.md",
+      "record_id": "concept-3d71aa99-dd93-46a3-9e95-b3efc299be48",
+      "record_type": "concept",
+      "revision_id": "sha256:d2f589803b878738de916dae7ab4f9773f6658b2259866839585618896ae16a8"
+    },
+    {
+      "path": "Records/Mathematics/concept-44131426-94f6-49ee-833c-4f32f157a96d.md",
+      "record_id": "concept-44131426-94f6-49ee-833c-4f32f157a96d",
+      "record_type": "concept",
+      "revision_id": "sha256:68354b526db6925ab0f20b1814e4c421a5f8d2adfce6de54ec8341b2ce6e4366"
+    },
+    {
+      "path": "Records/Mathematics/concept-48d7b7f1-5fa3-4dc3-ac02-f9a224464d62.md",
+      "record_id": "concept-48d7b7f1-5fa3-4dc3-ac02-f9a224464d62",
+      "record_type": "concept",
+      "revision_id": "sha256:3d368486e39bb32df53cc75e768ceb7a1a5fafca86f092f6370e5e3ae1895135"
+    },
+    {
+      "path": "Records/Mathematics/concept-7c5be5f8-c23f-4c8a-8e87-eb5d215a48e4.md",
+      "record_id": "concept-7c5be5f8-c23f-4c8a-8e87-eb5d215a48e4",
+      "record_type": "concept",
+      "revision_id": "sha256:1b0b4bc8c8d613749c03d6202bf2454dba9db40d94e877a9a35a4527c94827b4"
+    },
+    {
+      "path": "Records/Mathematics/concept-a871a62f-4f22-4bf4-9c3d-8da79efba6d2.md",
+      "record_id": "concept-a871a62f-4f22-4bf4-9c3d-8da79efba6d2",
+      "record_type": "concept",
+      "revision_id": "sha256:c3055db98261b87624618155b6e5b0daaaa8f4f88971284a5afccc10a6fbaa1d"
+    },
+    {
+      "path": "Records/Mathematics/concept-e430b20d-63a0-48f6-a568-d0d690f463ac.md",
+      "record_id": "concept-e430b20d-63a0-48f6-a568-d0d690f463ac",
+      "record_type": "concept",
+      "revision_id": "sha256:5562a08d3b561c23bbcafb905947fb3d14852eab30c1a8d117c040a4863aadb1"
+    },
+    {
+      "path": "Records/Mathematics/concept-eba78c1b-889d-4a1c-abd0-02586cde080f.md",
+      "record_id": "concept-eba78c1b-889d-4a1c-abd0-02586cde080f",
+      "record_type": "concept",
+      "revision_id": "sha256:ce0dafc376d0c563afc7ba4a67d3be42cbdffa040386bcc2a212fc6f583a580b"
+    },
+    {
+      "path": "Records/Mathematics/concept-eebdadb9-c169-412e-a7a6-570efa9dbf4c.md",
+      "record_id": "concept-eebdadb9-c169-412e-a7a6-570efa9dbf4c",
+      "record_type": "concept",
+      "revision_id": "sha256:4ca1ee04d669b5a239a0684f5ffdba208748e218a0d3dc720330ef489b520ec6"
+    },
+    {
+      "path": "Records/Mathematics/concept-efdcdbab-a298-4c1a-a00b-fcbd81eca85f.md",
+      "record_id": "concept-efdcdbab-a298-4c1a-a00b-fcbd81eca85f",
+      "record_type": "concept",
+      "revision_id": "sha256:66c56acc674e827b254679690097adeec82c6433baa4e03be04006f747a0d4df"
+    },
+    {
+      "path": "Records/Mathematics/concept-f4ebf558-3e74-43c2-94bb-159192bd8731.md",
+      "record_id": "concept-f4ebf558-3e74-43c2-94bb-159192bd8731",
+      "record_type": "concept",
+      "revision_id": "sha256:544e83844fa527353b29ad670177051b5d3f0fb22414813a09087c99e683f666"
+    },
+    {
+      "path": "Records/Mathematics/method-005d10f3-624a-401f-81c6-5e2fce4ffaf4.md",
+      "record_id": "method-005d10f3-624a-401f-81c6-5e2fce4ffaf4",
+      "record_type": "method",
+      "revision_id": "sha256:873d04b519f4eb0a5e2e69a4985b1df5f36ab29caa761035b030b221c1ea8286"
+    },
+    {
+      "path": "Records/Mathematics/method-06aa179a-fe7d-4544-99c9-f507954c66f2.md",
+      "record_id": "method-06aa179a-fe7d-4544-99c9-f507954c66f2",
+      "record_type": "method",
+      "revision_id": "sha256:a750208371912ec2ed84659fc4cca7ede93633265ae14bbba8f723f8e35f238e"
+    },
+    {
+      "path": "Records/Mathematics/method-14825f33-8e62-4fe9-ae1d-902780bcc4b4.md",
+      "record_id": "method-14825f33-8e62-4fe9-ae1d-902780bcc4b4",
+      "record_type": "method",
+      "revision_id": "sha256:6cc0cd09f726fc542c2e8c820b302186c81a090058d15c05db9237cb25faf2c5"
+    },
+    {
+      "path": "Records/Mathematics/method-3117735b-55be-4f4f-a3a3-18137e21d537.md",
+      "record_id": "method-3117735b-55be-4f4f-a3a3-18137e21d537",
+      "record_type": "method",
+      "revision_id": "sha256:c069c35997cd355e178d0957fa7c15d14cd3a0c42a7d2ddbda56c4f0475b64f7"
+    },
+    {
+      "path": "Records/Mathematics/method-451a41b2-c7ad-472d-8a88-b14009ebcb89.md",
+      "record_id": "method-451a41b2-c7ad-472d-8a88-b14009ebcb89",
+      "record_type": "method",
+      "revision_id": "sha256:02864af9329f80f40c7a41e6b99e3537c9bccfcc10ecc22db3a498af28a33484"
+    },
+    {
+      "path": "Records/Mathematics/method-746787fb-6487-4642-8f7e-cc4345ce4f2e.md",
+      "record_id": "method-746787fb-6487-4642-8f7e-cc4345ce4f2e",
+      "record_type": "method",
+      "revision_id": "sha256:4ddd4331b3edb3f1e1c3edec5a9d7707b31be39c0f0f5ec3afad4f5798b1dbcb"
+    },
+    {
+      "path": "Records/Mathematics/method-87f2ed7e-3eda-4cd2-87e6-c539afcc0d1e.md",
+      "record_id": "method-87f2ed7e-3eda-4cd2-87e6-c539afcc0d1e",
+      "record_type": "method",
+      "revision_id": "sha256:c60339b6a16afe8448739b252aa91e06071bbfdc30bc0ab07bc671642cee9879"
+    },
+    {
+      "path": "Records/Mathematics/method-8e16884c-81aa-4cfa-8fb6-34f029904bff.md",
+      "record_id": "method-8e16884c-81aa-4cfa-8fb6-34f029904bff",
+      "record_type": "method",
+      "revision_id": "sha256:65576af18d6bf4f6699596a811a91e5f2df87186abcb7f1bf29b75c95778e01c"
+    },
+    {
+      "path": "Records/Mathematics/method-b9cd698c-64d1-4c67-afb9-1d6a51ddb4bd.md",
+      "record_id": "method-b9cd698c-64d1-4c67-afb9-1d6a51ddb4bd",
+      "record_type": "method",
+      "revision_id": "sha256:9249cc26c3cb2def777bd52245fe95be0ed5a3d4b4936368fff864d5cf4a4d5e"
+    },
+    {
+      "path": "Records/Mathematics/method-be5d2332-9cea-4403-aa27-4cce8107728b.md",
+      "record_id": "method-be5d2332-9cea-4403-aa27-4cce8107728b",
+      "record_type": "method",
+      "revision_id": "sha256:8c0948e41ac57b8bc86cfe76a6fbe0a0e36ce06fb2c9f1c5cae9aecf0251cbf9"
+    },
+    {
+      "path": "Records/Mathematics/method-ce9a66fa-5adf-47bc-8c3c-b9bd46f2d4e1.md",
+      "record_id": "method-ce9a66fa-5adf-47bc-8c3c-b9bd46f2d4e1",
+      "record_type": "method",
+      "revision_id": "sha256:20becc370b55412422ec0cb985c2f637a4af2cb1c820e413716b62f93c752889"
+    },
+    {
+      "path": "Records/Mathematics/method-fb4f68ed-0327-459a-89c7-f3c492e9c61e.md",
+      "record_id": "method-fb4f68ed-0327-459a-89c7-f3c492e9c61e",
+      "record_type": "method",
+      "revision_id": "sha256:86739886eb95b961dc84074c009b582b449c8db69af7d75a5305148bebcda16c"
+    }
+  ],
+  "diagnostics": [],
+  "valid": true
+}

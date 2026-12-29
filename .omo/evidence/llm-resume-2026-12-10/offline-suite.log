@@ -1,0 +1,74 @@
+cwd=C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation
+argv=['C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe', '-B', '-m', 'unittest', '-v', 'Research.Tests.test_llm_research_library', 'Research.Tests.test_llm_packet_builder']
+exit=1
+scratch=C:\Users\Dell\AppData\Local\Temp\st_01a26110-suite-htletty8
+scratch_children_before_final_cleanup=[]
+scratch_absent_after=True
+test_all_thirteen_record_types_form_a_valid_pinned_approval_chain (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_all_thirteen_record_types_form_a_valid_pinned_approval_chain) ... ok
+test_approval_must_include_transitive_reviewed_dependencies (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_approval_must_include_transitive_reviewed_dependencies) ... ok
+test_approval_with_missing_approver_field_is_rejected (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_approval_with_missing_approver_field_is_rejected) ... ok
+test_canonical_record_parses_with_exact_revision (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_canonical_record_parses_with_exact_revision) ... ok
+test_casefold_and_nfc_path_collision_is_reported (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_casefold_and_nfc_path_collision_is_reported) ... ok
+test_cli_writes_actionable_json_and_nonzero_for_invalid_record (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_cli_writes_actionable_json_and_nonzero_for_invalid_record) ... ok
+test_current_approval_rejects_each_invalid_gate_token_before_promotion (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_current_approval_rejects_each_invalid_gate_token_before_promotion) ... ok
+test_cycles_use_exact_revisions_not_collapsed_identities (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_cycles_use_exact_revisions_not_collapsed_identities) ... ok
+test_dangling_and_wrong_type_relations_are_rejected (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_dangling_and_wrong_type_relations_are_rejected) ... ok
+test_duplicate_identity_is_reported_for_both_paths (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_duplicate_identity_is_reported_for_both_paths) ... ok
+test_exposed_holdout_fails_confirmatory_status (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_exposed_holdout_fails_confirmatory_status) ... ok
+test_gate_anchor_must_be_an_exact_reviewed_reference (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_gate_anchor_must_be_an_exact_reviewed_reference) ... ok
+test_historical_decision_does_not_invalidate_a_separate_current_approval (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_historical_decision_does_not_invalidate_a_separate_current_approval) ... ok
+test_honest_null_and_not_evaluated_runs_remain_valid_history (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_honest_null_and_not_evaluated_runs_remain_valid_history) ... ok
+test_invalid_identity_version_variant_and_prefix_are_rejected (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_invalid_identity_version_variant_and_prefix_are_rejected) ... ok
+test_inventory_allows_shared_reserved_merge_ids_before_materialization (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_inventory_allows_shared_reserved_merge_ids_before_materialization) ... ok
+test_inventory_omitted_duplicate_invalid_and_escape_rows_fail (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_inventory_omitted_duplicate_invalid_and_escape_rows_fail) ... ok
+test_inventory_split_target_ids_and_row_width_are_checked (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_inventory_split_target_ids_and_row_width_are_checked) ... ok
+test_known_approval_metadata_is_required_even_with_unknown_reasons (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_known_approval_metadata_is_required_even_with_unknown_reasons) ... ok
+test_malformed_flat_frontmatter_is_rejected (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_malformed_flat_frontmatter_is_rejected) ... ok
+test_malformed_header_and_array_whitespace_are_rejected (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_malformed_header_and_array_whitespace_are_rejected) ... ok
+test_malformed_structures_report_errors_without_crashing (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_malformed_structures_report_errors_without_crashing) ... ok
+test_missing_approver_blocks_validated_edge (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_missing_approver_blocks_validated_edge) ... ok
+test_missing_closing_delimiter_and_invalid_utf8_are_rejected (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_missing_closing_delimiter_and_invalid_utf8_are_rejected) ... ok
+test_missing_malformed_ambiguous_or_unsupported_signal_cannot_approve (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_missing_malformed_ambiguous_or_unsupported_signal_cannot_approve) ... ok
+test_missing_target_still_checks_declared_target_type (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_missing_target_still_checks_declared_target_type) ... ok
+test_negative_or_unlinked_gate_findings_cannot_approve (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_negative_or_unlinked_gate_findings_cannot_approve) ... ok
+test_old_pinned_revision_is_stale (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_old_pinned_revision_is_stale) ... ok
+test_overviews_and_excluded_directories_are_not_authored_records (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_overviews_and_excluded_directories_are_not_authored_records) ... ok
+test_parser_rejects_direct_path_escape (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_parser_rejects_direct_path_escape) ... ok
+test_prespecified_equivalence_requires_interval_inside_bounds_at_exact_level (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_prespecified_equivalence_requires_interval_inside_bounds_at_exact_level) ... ok
+test_resolved_wrong_type_relation_is_rejected (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_resolved_wrong_type_relation_is_rejected) ... ok
+test_reviewed_dependencies_must_satisfy_their_required_states (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_reviewed_dependencies_must_satisfy_their_required_states) ... ok
+test_revision_hash_omits_only_own_line_and_normalizes_only_crlf (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_revision_hash_omits_only_own_line_and_normalizes_only_crlf) ... ok
+test_revision_line_permits_json_escapes_without_changing_hash_payload (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_revision_line_permits_json_escapes_without_changing_hash_payload) ... ok
+test_rights_closure_blocks_current_approval_before_promotion (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_rights_closure_blocks_current_approval_before_promotion) ... ok
+test_scalar_list_shape_errors_return_diagnostics_instead_of_crashing (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_scalar_list_shape_errors_return_diagnostics_instead_of_crashing) ... ok
+test_scoped_api_resolves_dependencies_outside_its_output_scope (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_scoped_api_resolves_dependencies_outside_its_output_scope) ... ok
+test_scoped_cli_keeps_global_identity_reference_and_inventory_safety (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_scoped_cli_keeps_global_identity_reference_and_inventory_safety) ... ok
+test_scoped_cli_rejects_escaping_path_with_json_diagnostic (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_scoped_cli_rejects_escaping_path_with_json_diagnostic) ... ok
+test_sentinel_reasons_reject_duplicates_orphans_and_mixed_lists (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_sentinel_reasons_reject_duplicates_orphans_and_mixed_lists) ... ok
+test_signal_assessment_cannot_borrow_support_from_another_reviewed_run (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_signal_assessment_cannot_borrow_support_from_another_reviewed_run) ... ok
+test_signal_assessment_must_itself_support_exactly_one_run (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_signal_assessment_must_itself_support_exactly_one_run) ... ok
+test_signal_p_test_uses_exact_alpha_direction_and_outcome (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_signal_p_test_uses_exact_alpha_direction_and_outcome) ... ok
+test_stale_approval_reviewed_revision_is_reported (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_stale_approval_reviewed_revision_is_reported) ... ok
+test_timestamp_sentinel_allowlist_is_exact (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_timestamp_sentinel_allowlist_is_exact) ... ok
+test_unassessed_grade_accepts_its_exact_unknown_reason (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_unassessed_grade_accepts_its_exact_unknown_reason) ... ok
+test_unresolved_sentinel_requires_matching_reason (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_unresolved_sentinel_requires_matching_reason) ... ok
+test_wrong_schema_version_is_rejected (Research.Tests.test_llm_research_library.ResearchLibraryTests.test_wrong_schema_version_is_rejected) ... ok
+test_llm_packet_builder (unittest.loader._FailedTest.test_llm_packet_builder) ... ERROR
+
+======================================================================
+ERROR: test_llm_packet_builder (unittest.loader._FailedTest.test_llm_packet_builder)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_llm_packet_builder
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python314\Lib\unittest\loader.py", line 137, in loadTestsFromName
+    module = __import__(module_name)
+  File "C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation\Research\Tests\test_llm_packet_builder.py", line 18, in <module>
+    import test_llm_research_library as fixtures  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'test_llm_research_library'
+
+
+----------------------------------------------------------------------
+Ran 50 tests in 14.631s
+
+FAILED (errors=1)

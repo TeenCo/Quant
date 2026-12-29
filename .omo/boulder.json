@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "active_work_id": "llm-research-library-20261021",
+  "works": {
+    "llm-research-library-20261021": {
+      "work_id": "llm-research-library-20261021",
+      "active_plan": ".omo/plans/llm-research-library.md",
+      "plan_name": "llm-research-library",
+      "session_ids": [
+        "senpi:01a15d78-b96b-7abc-89e5-33f3964f49dc",
+        "senpi:01a26109-be51-7ee6-af8a-b4a96e4d58b9"
+      ],
+      "status": "active",
+      "worktree_path": "C:/Users/Dell/Desktop/quant-wt/llm-research-library-remediation",
+      "session_origins": {},
+      "task_sessions": {},
+      "stale_since": "2026-12-03T16:44:05.661Z"
+    }
+  },
+  "session_ids": [
+    "senpi:01a15d78-b96b-7abc-89e5-33f3964f49dc",
+    "senpi:01a26109-be51-7ee6-af8a-b4a96e4d58b9"
+  ],
+  "session_origins": {},
+  "task_sessions": {},
+  "active_plan": ".omo/plans/llm-research-library.md",
+  "plan_name": "llm-research-library",
+  "status": "active",
+  "worktree_path": "C:/Users/Dell/Desktop/quant-wt/llm-research-library-remediation"
+}

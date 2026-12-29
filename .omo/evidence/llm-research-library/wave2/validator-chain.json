@@ -1,0 +1,88 @@
+{
+  "schema_version": "1",
+  "audit_root": "C:/Users/Dell/AppData/Local/Temp/tmp4r8ka107",
+  "requested_paths": [],
+  "safety_scope": "global",
+  "records": [
+    {
+      "path": "approval.md",
+      "record_id": "approval-00000000-0000-4000-8000-000000000001",
+      "record_type": "approval",
+      "revision_id": "sha256:8b9dfd62db528e8df666206ac77e96af56755bf598d11eb4ca43f585c7f4df01"
+    },
+    {
+      "path": "claim.md",
+      "record_id": "claim-00000000-0000-4000-8000-000000000001",
+      "record_type": "claim",
+      "revision_id": "sha256:f7301c7947da4e67c0f69af3761c09de5ff3983bf52db4006cf9da27b579c268"
+    },
+    {
+      "path": "concept.md",
+      "record_id": "concept-00000000-0000-4000-8000-000000000001",
+      "record_type": "concept",
+      "revision_id": "sha256:be28e66f859fc77d687a47f0aa0a9544d89db092e50648f60f930ddd0514c1de"
+    },
+    {
+      "path": "dataset.md",
+      "record_id": "dataset-00000000-0000-4000-8000-000000000001",
+      "record_type": "dataset",
+      "revision_id": "sha256:92528cf82290d4df598e4a9c6c1a88a371e235f41832a64aa88349e19c8cc61b"
+    },
+    {
+      "path": "evidence_assessment.md",
+      "record_id": "evidence_assessment-00000000-0000-4000-8000-000000000001",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:2d6b6c964c7a3d797edcd5c1d89eb44bacacabcd9ff8c7fe213fe4f234f17d95"
+    },
+    {
+      "path": "experiment_specification.md",
+      "record_id": "experiment_specification-00000000-0000-4000-8000-000000000001",
+      "record_type": "experiment_specification",
+      "revision_id": "sha256:4d8bff6caedaa3d27f4648245ddee4364bc0e8812ac5aed8331248b1e7063e1e"
+    },
+    {
+      "path": "hypothesis.md",
+      "record_id": "hypothesis-00000000-0000-4000-8000-000000000001",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:5559578b2b244bd8096536bccf9f8690f9272720ad2dc52b6162aa84022cf27a"
+    },
+    {
+      "path": "method.md",
+      "record_id": "method-00000000-0000-4000-8000-000000000001",
+      "record_type": "method",
+      "revision_id": "sha256:1a33015e0ba897bbe4d4626676e690807ae72fe9c0545568ae9694dd485ea6b9"
+    },
+    {
+      "path": "run_result.md",
+      "record_id": "run_result-00000000-0000-4000-8000-000000000001",
+      "record_type": "run_result",
+      "revision_id": "sha256:22a309fd72ad8ab37e8949965b060f8b1d17211473f1a360d70b348ead8c5496"
+    },
+    {
+      "path": "source.md",
+      "record_id": "source-00000000-0000-4000-8000-000000000001",
+      "record_type": "source",
+      "revision_id": "sha256:eb1e0a8cf208b5c65d3948c987b802ae751928de76391683031cb1ea5b7879e3"
+    },
+    {
+      "path": "source_revision.md",
+      "record_id": "source_revision-00000000-0000-4000-8000-000000000001",
+      "record_type": "source_revision",
+      "revision_id": "sha256:5afa0273c3d86a4f95d076cb7bb74859a1c4ac6bda79f0f99e31cbaee5aa5f0b"
+    },
+    {
+      "path": "transformation.md",
+      "record_id": "transformation-00000000-0000-4000-8000-000000000001",
+      "record_type": "transformation",
+      "revision_id": "sha256:4e803987e5dcd1eb546c84e8d8c45a7b2e7b0d91d02e9ae30a7f73a95f4341ec"
+    },
+    {
+      "path": "variable.md",
+      "record_id": "variable-00000000-0000-4000-8000-000000000001",
+      "record_type": "variable",
+      "revision_id": "sha256:ba29fbe7b7e80024a67f0e24856e02ff397ce9aaaa75ff62bdca066424b5ba22"
+    }
+  ],
+  "diagnostics": [],
+  "valid": true
+}

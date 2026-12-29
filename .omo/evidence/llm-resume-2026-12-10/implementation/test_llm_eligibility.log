@@ -1,0 +1,66 @@
+argv=['C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe', '-B', '-m', 'unittest', 'discover', '-s', 'Research/Tests', '-p', 'test_llm_eligibility.py', '-v']
+cwd=C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation
+exit=1
+scratch=C:\Users\Dell\AppData\Local\Temp\eligibility-test-mccz_k1b
+children_before_cleanup=0
+scratch_absent_after=True
+test_archived_only_approval_is_rebuilt_as_historical (test_llm_eligibility.EligibilityTests.test_archived_only_approval_is_rebuilt_as_historical) ... ok
+test_date_only_blocks_approval_and_is_excluded_from_exploration (test_llm_eligibility.EligibilityTests.test_date_only_blocks_approval_and_is_excluded_from_exploration) ... ok
+test_forbidden_copy_overrides_both_access_classes (test_llm_eligibility.EligibilityTests.test_forbidden_copy_overrides_both_access_classes) ... 
+  test_forbidden_copy_overrides_both_access_classes (test_llm_eligibility.EligibilityTests.test_forbidden_copy_overrides_both_access_classes) (access='shareable') ... FAIL
+  test_forbidden_copy_overrides_both_access_classes (test_llm_eligibility.EligibilityTests.test_forbidden_copy_overrides_both_access_classes) (access='local_only') ... FAIL
+test_live_copy_veto_applies_to_archived_dependency (test_llm_eligibility.EligibilityTests.test_live_copy_veto_applies_to_archived_dependency) ... FAIL
+test_live_dataset_denial_vetoes_precise_archive (test_llm_eligibility.EligibilityTests.test_live_dataset_denial_vetoes_precise_archive) ... ok
+
+======================================================================
+FAIL: test_forbidden_copy_overrides_both_access_classes (test_llm_eligibility.EligibilityTests.test_forbidden_copy_overrides_both_access_classes) (access='shareable')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation\Research\Tests\test_llm_eligibility.py", line 78, in test_forbidden_copy_overrides_both_access_classes
+    self.assertEqual([edge["status"] for edge in packet["references"] if edge["to"] == refs["source_revision"]], ["excluded"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['excluded', 'excluded'] != ['excluded']
+
+First list contains 1 additional elements.
+First extra element 1:
+'excluded'
+
+- ['excluded', 'excluded']
++ ['excluded']
+
+======================================================================
+FAIL: test_forbidden_copy_overrides_both_access_classes (test_llm_eligibility.EligibilityTests.test_forbidden_copy_overrides_both_access_classes) (access='local_only')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation\Research\Tests\test_llm_eligibility.py", line 78, in test_forbidden_copy_overrides_both_access_classes
+    self.assertEqual([edge["status"] for edge in packet["references"] if edge["to"] == refs["source_revision"]], ["excluded"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['excluded', 'excluded'] != ['excluded']
+
+First list contains 1 additional elements.
+First extra element 1:
+'excluded'
+
+- ['excluded', 'excluded']
++ ['excluded']
+
+======================================================================
+FAIL: test_live_copy_veto_applies_to_archived_dependency (test_llm_eligibility.EligibilityTests.test_live_copy_veto_applies_to_archived_dependency)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation\Research\Tests\test_llm_eligibility.py", line 97, in test_live_copy_veto_applies_to_archived_dependency
+    self.assertEqual([edge["status"] for edge in packet["references"] if edge["to"] == refs["source_revision"]], ["excluded"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['excluded', 'excluded'] != ['excluded']
+
+First list contains 1 additional elements.
+First extra element 1:
+'excluded'
+
+- ['excluded', 'excluded']
++ ['excluded']
+
+----------------------------------------------------------------------
+Ran 5 tests in 7.921s
+
+FAILED (failures=3)

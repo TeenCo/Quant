@@ -11,6 +11,7 @@ struct Position {
     age: usize,
     fee: f64,
 }
+
 #[derive(Clone, Copy)]
 struct Terms {
     side: f64,
@@ -26,6 +27,7 @@ struct Decision {
     stop: f64,
     target: f64,
     atr: bool,
+    entry_adjust: f64,
 }
 #[derive(Default)]
 struct Account {
@@ -48,7 +50,7 @@ impl Account {
         let mut slip = 0.;
         let p = &mut self.pos;
         if p.age == 0 && b.ok && d.enter {
-            opened = b.o + s * t.tick;
+            opened = b.o + d.entry_adjust + s * t.tick;
             let unit = if d.atr { 1. } else { opened / 10000. };
             let units = s * CAP * 0.2 / opened;
             costs = opened * units.abs() * t.fee;
@@ -168,6 +170,7 @@ pub fn run() {
                 stop: x[9],
                 target: x[10],
                 atr: x[11] == 1.,
+                entry_adjust: 0.,
             };
             assert!(d.stop >= 0. && d.target >= 0.);
             let (entry, exit, net, fee, slip, equity, reason) =
@@ -176,6 +179,70 @@ pub fn run() {
             writeln!(out, "{entry} {exit} {net} {fee} {slip} {equity} {reason}").unwrap();
         }
         out.flush().unwrap();
+    }
+}
+
+pub fn simulate(bars: &[f64], decisions: &[f64], terms: &[f64], results: &mut [f64]) {
+    let t = Terms {
+        side: terms[0],
+        tick: terms[1],
+        fee: terms[2],
+        holding: terms[3] as usize,
+        trailing: terms[4] != 0.,
+    };
+    assert!(
+        t.side.abs() == 1.
+            && t.holding > 0
+            && [0.01, 0.00001].contains(&t.tick)
+            && (0.0..1.).contains(&t.fee)
+    );
+    let mut account = Account::default();
+    let mut previous = MONTH[0];
+    let mut pending = false;
+    for (i, (x, y)) in bars
+        .as_chunks::<7>()
+        .0
+        .iter()
+        .zip(decisions.as_chunks::<4>().0.iter())
+        .enumerate()
+    {
+        let b = Bar {
+            t: x[0] as i64,
+            end: x[1] as i64,
+            o: x[2],
+            h: x[3],
+            l: x[4],
+            c: x[5],
+            ok: x[6] != 0.,
+        };
+        assert!(b.t >= previous && b.end > b.t && b.end <= MONTH[13]);
+        assert!(b.l > t.tick && b.l <= b.o.min(b.c) && b.h >= b.o.max(b.c));
+        previous = b.end;
+        let unit = if terms[5] != 0. { y[2] } else { 1. };
+        let d = Decision {
+            enter: y[0] != 0.,
+            exit: pending || y[1] != 0.,
+            stop: terms[6] * unit,
+            target: terms[7] * unit,
+            atr: terms[5] != 0.,
+            entry_adjust: y[3],
+        };
+        assert!(d.stop >= 0. && d.target >= 0.);
+        let (entry, exit, trade, fee, slip, equity, reason) =
+            account.step(b, d, t, (i + 1) * 7 == bars.len());
+        pending = d.exit && !b.ok && account.pos.age > 0;
+        let code = match reason {
+            "flat" => 0.,
+            "hold" => 1.,
+            "signal" => 2.,
+            "gap_stop" => 3.,
+            "gap_target" => 4.,
+            "stop" => 5.,
+            "target" => 6.,
+            "time" => 7.,
+            _ => unreachable!(),
+        };
+        results[7 * i..7 * i + 7].copy_from_slice(&[entry, exit, trade, fee, slip, equity, code]);
     }
 }
 
@@ -211,6 +278,7 @@ mod tests {
                 stop: 1.,
                 target: 2.,
                 atr: true,
+                entry_adjust: 0.,
                 exit: false,
             };
             let (a, b, net, fee, slip, _, reason) =

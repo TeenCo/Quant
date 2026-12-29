@@ -109,6 +109,54 @@ Add further markets when useful. Each market area should cover relevant data, in
 
 ## Strategy engine
 
+- [x] [[Pre-seed engine validation]] adds Rust native batching, rolling kernels, neural execution, simulation-based inference and adaptive search operators.
+- [x] Implement normalized depth replay, dated macro and option validation, fill calibration, daily EURUSD quote matching and intraday walk-forward checks.
+- [ ] Obtain verified in-window release and receipt clocks, identified options, depth updates and independent fills before enabling those data-dependent claims. Review AAPL and EURUSD sparse sessions.
+- [x] Complete [[Neural supervisor diagnosis after Seed Round 02]], replay all training behaviors and implement the paired exposure reward.
+- [x] Record the initial screening mandate in [[Strategy engine development]]. Performance optimization stopped.
+- [x] Retire derived 1m and 5m data and compare sizing controls in [[Pre Round 6 review]].
+- [x] Implement the eight pre-Seed 6 improvements in [[Sequential screening engine]], including gap checks, configurable size limits, payoff forecasts and matched sizing controls.
+- [x] Reconcile sources, audit size constraints and measure serial throughput in [[Round 6 readiness]]. Quarantine weekly EURUSD and flag 21 crypto trades without reliable reference bounds.
+- [x] Build a reusable causal forecast cache and compiled risk replay. Check reference agreement, restart and throughput in [[Batch replay efficiency]].
+- [x] Combine voting and replay in Rust and reproduce the archived 24-cell checksums in [[Batch replay efficiency]].
+- [ ] Reach 200,000 individual evaluations per second across the mixed workload with costs, forecasts, dynamic sizing and risk controls intact.
+
+- [ ] Measure one million mixed individual evaluations/s including writes across independent ranges in [[Batch replay efficiency]]. This supersedes the earlier 200,000/s target.
+- [x] Register the causal families, duplicate accounting and storage budget. Complete [[Seed Round 06]] with 192 distinct preliminary passes and 160 paths flagged for review.
+- [x] Inventory local fields and distinguish candidate features, controls, diagnostics and restricted inputs in [[Round 7 parameter catalogue]].
+- [x] Specify causal definitions, masks and cache keys. Build 366 checked-input features and prepare sources for 71 more in [[Round 7 feature implementation]]. Verify the original clocks and preserve the weekly FX block.
+- [x] Implement the remaining 71 features and run [[Round 7 reduction]] on the fixed 37-state family and the separate feature probes.
+- [x] Reconcile all 9,234 flags in [[Round 7 reduction]], enforce compatible crypto quantities and prevent fills in zero-print intervals.
+- [x] Compare disputed intervals with spot transactions, independent equity observations and direct FX quotes. Rebuild inputs and replay probes in [[Round 7 gap reconciliation]].
+- [x] Explain the AAPL price-basis shifts and separate venue interruptions from coverage issues in [[Round 7 interruption audit]].
+- [x] Review the state map and refresh dependence groups on the corrected clock in [[Round 7 reduction]]. Keep all 101 uncertain Apple timestamps quarantined.
+- [x] Measure cross-cell dependence on the corrected daily returns and check time splits and review flags in [[Round 7 reduction]].
+- [x] Freeze Round 7 methods, benchmark contrasts, shared block draws and multiple-testing controls in [[Round 7 inference registration]].
+- [x] Bind the exact trial generator, family ledger, execution inputs, budget and shard plan to the methods digest in [[Round 7 execution plan]]. Round 7 remains paused.
+- [x] Implement the driver and verify benchmark accounting, limits, recovery and family reduction on synthetic fixtures in [[Round 7 driver verification]].
+- [x] Run and reconcile the authorized v1 descriptive screen in [[Round 7 results]]. All 23 passive holds remain vetoed. Keep v1 immutable.
+- [x] Optimize Round 7 trace accounting and compare every payload with the frozen archive in [[Batch replay efficiency]]. Full-run speedup 2.06×.
+- [x] Accelerate the bootstrap reduction and verify all 1,863 null shards plus the family output against both archives in [[Batch replay efficiency]].
+- [x] Benchmark both Round 7 optimizations together from a fresh directory. Completed in 553 seconds with all 2,508 result payloads identical. See [[Batch replay efficiency]].
+- [x] Test single-cell replay and in-memory contrast reuse against all original outputs in [[Batch replay efficiency]]. Best fresh time 541.234 seconds. Cached family access took a median 0.253 seconds.
+- [ ] One-second fresh Round 7 target remains unmet. Keep fresh execution and saved-result timings separate.
+- [x] Run and audit 100,000 strategies in [[Round 8 results]]. Keep findings descriptive pending mark reconciliation.
+- [x] Run and audit one million strategies in [[Round 9 results]]. Zero passed all nine adjusted checks. Passive benchmark vetoes remain.
+- [x] Run and audit ten million additional strategies in [[Round 10 results]]. Zero passed all nine adjusted checks. Passive benchmark vetoes remain.
+- [x] Review passive fill bars, daily marks and interior flags in [[Round 7 driver verification]]. All 23 cells remain vetoed under v1.
+- [x] Reconcile the 34 missing daily mark occurrences across 11 UTC dates in [[Round 7 driver verification]]. All 13 distinct minutes remain unavailable as unique primary closes.
+- [ ] Specify and verify handling of unresolved marks before any revised registration or family inference. Preserve the v1 receipts.
+- [ ] Resolve remaining FX quote gaps, document broker and short permissions and verify book coverage before relying on those paths. Audit suspect observations and pre-register dependence-aware tests for Round 6. Weekly EURUSD remains blocked.
+- [x] Screen [[Seed Round 05]] across eight frames with causal neural sizing, exposure limits and realized reward-to-risk.
+- [x] Run and audit [[Seed Round 04]] across 100 million configurations with probability diagnostics and diversity retention.
+- [x] Add [[Round 03 probability forecasts]] to all Round 3 rule schedules and verify chronology, scoring and unchanged retention.
+- [x] Complete [[Round 03 screening]] and preserve 903 hypotheses for later testing.
+- [ ] Register dependence-aware statistical tests and benchmarks before evaluating the retained collection.
+- [x] Register, run and reconcile [[Seed Round 02]] with 1,024,000 BTC/ETH configurations, five rolling folds and 6,000 second-stage proposals. No group passed the passive gate.
+
+- [x] Add the [[Strategy parameter reference]] and test configurable rules, simulation gates, multibar execution and four supervisor objectives.
+- [x] Audit available optional inputs and measure one million synthetic V4 execution variants and a separate 1,000-proposal end-to-end synthetic workflow. Optional input gaps are recorded above.
+
 - [x] Verify the Rust replay and training throughput in [[Strategy engine development]].
 
 - [x] Archive AAPL and ETHUSDT long strategies and audit seed round 01 in [[Strategy engine development]].

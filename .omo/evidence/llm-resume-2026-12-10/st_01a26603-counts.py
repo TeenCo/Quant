@@ -1,0 +1,4 @@
+from pathlib import Path
+p=Path(__file__).with_name('st_01a26603-probe.py')
+source=p.read_text(encoding='utf8').replace('assert len(pins)==6', "print('PIN COUNTS', len(pins), len({pin for _,pin in pins}))").replace(" assert caveat is None or '\\n## Standalone safeguard\\n\\n'+caveat+'\\n' in text,p", " for q,line in enumerate(text.splitlines(),1):\n  for field in re.findall(r'\"([^\"]+)\"',line) if line.startswith(('steps:', 'stop_rules:', 'validation_checks:', 'exclusions:', 'availability_constraints:', 'failure_modes:', 'universe:')) else [line]:\n   if re.search(r'discontinu|simultaneous|merger|clos(?:ure|ed)|liquidat|surviv|failed access|equity beta|directional forecast|each dealer|each feed|source by source|rights separately',field,re.I): print(q,field)").replace("caveat or 'pin-only dependent'", 'h')
+exec(compile(source,str(p),'exec'))

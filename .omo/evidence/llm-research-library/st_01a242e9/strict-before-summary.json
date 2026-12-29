@@ -1,0 +1,26 @@
+{
+  "command": [
+    "py",
+    "-3",
+    "-B",
+    "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\validate_llm_research_library.py",
+    "--root",
+    "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research",
+    "--strict",
+    "--report",
+    "C:\\Users\\Dell\\AppData\\Local\\Temp\\quant-st_01a242e9-index-csv-c18671e2\\strict-before.json"
+  ],
+  "seconds": 2.400730499997735,
+  "exit": 1,
+  "stdout": "",
+  "stderr": "",
+  "report": "C:/Users/Dell/AppData/Local/Temp/quant-st_01a242e9-index-csv-c18671e2/strict-before.json",
+  "scope": "global",
+  "valid": false,
+  "records": 217,
+  "diagnostic_groups": {
+    "implementation_locator": 1,
+    "missing inventory": 40
+  },
+  "index_row_diagnostics": []
+}

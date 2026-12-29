@@ -1,6 +1,4 @@
-mod market;
-mod parameters;
-mod search;
+use quant_native::{market, parameters, search};
 mod sweep;
 use market::*;
 use search::Network;

@@ -1,0 +1,11 @@
+{
+  "schema_version": "1",
+  "audit_root": "Research/Tests/fixtures/valid",
+  "requested_paths": [
+    "Research/Tests/fixtures/valid/chain.json"
+  ],
+  "safety_scope": "global",
+  "records": [],
+  "diagnostics": [],
+  "valid": true
+}

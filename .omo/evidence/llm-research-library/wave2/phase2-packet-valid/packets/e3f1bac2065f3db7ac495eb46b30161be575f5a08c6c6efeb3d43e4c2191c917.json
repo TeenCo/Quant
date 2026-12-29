@@ -1,0 +1,20 @@
+{
+  "caveats": [
+    "concept-00000000-0000-4000-8000-000000000001@sha256:d908cab9fd6e4faa68fdeb17ba5f9a56a7f8471857752f7b14b44ce8cba296e7:limitations: No empirical evidence."
+  ],
+  "exclusions": [],
+  "packet_id": "sha256:e3f1bac2065f3db7ac495eb46b30161be575f5a08c6c6efeb3d43e4c2191c917",
+  "references": [],
+  "roots": [
+    "concept-00000000-0000-4000-8000-000000000001@sha256:d908cab9fd6e4faa68fdeb17ba5f9a56a7f8471857752f7b14b44ce8cba296e7"
+  ],
+  "snapshots": [
+    {
+      "access_at_capture": "shareable",
+      "content": "---\nschema_version: \"1\"\nrecord_id: \"concept-00000000-0000-4000-8000-000000000001\"\nrecord_type: \"concept\"\nrevision_id: \"sha256:d908cab9fd6e4faa68fdeb17ba5f9a56a7f8471857752f7b14b44ce8cba296e7\"\ntitle: \"Synthetic clock\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: []\ndefinition: \"Earliest usable information time.\"\nassumptions: [\"Clocks are declared.\"]\nexclusions: [\"No trading conclusion.\"]\n---\n# Synthetic clock\n\nDocumentation example only.\n",
+      "path_at_capture": "concept.md",
+      "record_id": "concept-00000000-0000-4000-8000-000000000001",
+      "revision_id": "sha256:d908cab9fd6e4faa68fdeb17ba5f9a56a7f8471857752f7b14b44ce8cba296e7"
+    }
+  ]
+}

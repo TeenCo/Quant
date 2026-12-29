@@ -1,0 +1,16 @@
+{
+  "schema_version": "1",
+  "audit_root": "Research/Tests/fixtures/valid",
+  "requested_paths": [],
+  "safety_scope": "global",
+  "records": [
+    {
+      "path": "concept.md",
+      "record_id": "concept-00000000-0000-4000-8000-000000000001",
+      "record_type": "concept",
+      "revision_id": "sha256:d908cab9fd6e4faa68fdeb17ba5f9a56a7f8471857752f7b14b44ce8cba296e7"
+    }
+  ],
+  "diagnostics": [],
+  "valid": true
+}

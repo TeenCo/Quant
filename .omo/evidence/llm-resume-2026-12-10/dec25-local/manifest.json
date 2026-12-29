@@ -1,0 +1,70 @@
+{
+  "lse_daily_series/acquisition_manifest.sqlite": {
+    "utc": "2026-12-25T11:50:05.077907+00:00",
+    "queries": {
+      "select kind,status,count(*),sum(row_count),sum(page_count) from tasks group by kind,status": [
+        [
+          "candles_1d",
+          "blocked",
+          1,
+          0,
+          0
+        ],
+        [
+          "candles_1d",
+          "complete",
+          4227,
+          9538522,
+          5222
+        ],
+        [
+          "candles_1d",
+          "pending",
+          15,
+          0,
+          0
+        ],
+        [
+          "series",
+          "blocked",
+          2,
+          0,
+          0
+        ],
+        [
+          "series",
+          "complete",
+          9918,
+          5010088,
+          10039
+        ],
+        [
+          "series",
+          "pending",
+          5617,
+          0,
+          0
+        ]
+      ],
+      "select count(*),sum(row_count),sum(byte_count) from pages": [
+        [
+          15261,
+          14548610,
+          5036368651
+        ]
+      ]
+    }
+  },
+  "lse_reference_exports/reference_export_manifest.sqlite": {
+    "utc": "2026-12-25T11:50:06.065376+00:00",
+    "queries": {
+      "select status,count(*),sum(coalesce(output_bytes,0)) from tasks group by status": [
+        [
+          "pending",
+          692,
+          0
+        ]
+      ]
+    }
+  }
+}

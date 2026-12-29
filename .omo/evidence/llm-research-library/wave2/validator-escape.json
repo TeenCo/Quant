@@ -1,0 +1,18 @@
+{
+  "schema_version": "1",
+  "audit_root": "Research/Tests/fixtures/valid",
+  "requested_paths": [
+    "Research/Data"
+  ],
+  "safety_scope": "global",
+  "records": [],
+  "diagnostics": [
+    {
+      "path": "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-wave2\\Research\\Data",
+      "record_id": "",
+      "field": "paths",
+      "message": "audit path must exist within root; escaping paths are forbidden"
+    }
+  ],
+  "valid": false
+}

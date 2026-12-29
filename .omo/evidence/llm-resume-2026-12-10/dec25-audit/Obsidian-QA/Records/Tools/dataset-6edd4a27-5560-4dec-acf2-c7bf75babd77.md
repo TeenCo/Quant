@@ -1,0 +1,50 @@
+---
+schema_version: "1"
+record_id: "dataset-6edd4a27-5560-4dec-acf2-c7bf75babd77"
+record_type: "dataset"
+revision_id: "sha256:d2a2c7e0216a6b05a46a71a0d3459d657ed3b3cc832fa6f81bba5334042b82e2"
+title: "LSE account reference inventory and export-queue metadata — 2026-10-18"
+status: "draft"
+created_at: "2026-10-28T00:00:00Z"
+updated_at: "2026-10-28T00:00:00Z"
+curator: "OmO task-11 migration; human review pending"
+origin: "record_synthesis"
+access: "local_only"
+rights_basis: "User-authorized local account metadata capture and queue preview summarized in authored dated notes; the private preflight JSON and SQLite manifest remain outside the vault, no raw provider payload was read for this migration, and no redistribution or external-model permission is asserted without current provider terms."
+scope: "The 2026-10-18T13:55:55Z London Strategic Edge SDK 0.14.0 account reference_inventory metadata plus the local 692-candidate reference-export queue planned from that named preflight snapshot; excludes actual Parquet exports, reference-table observations, daily/series acquisitions, bounded endpoint sample rows, current provider coverage and later queue state."
+limitations: ["This record was authored from the dated aggregate coverage review, guide and acquisition-pilot note without reading the private preflight JSON, SQLite manifest or raw provider payloads; row-level queue values and local artifact checksums are not embedded.","Provider inventory counts and date spans are account-side metadata, not acquired rows, independent completeness evidence, guaranteed exportability or file-size estimates.","The 692 candidate partitions were queue-planning output and remained pending at the dated checkpoint; zero Parquet exports or reference observations are part of this dataset record.","Reference products have distinct schemas, partition boundaries, clocks, revision behavior and rights; the queue metadata does not make them a homogeneous observational dataset.","Account quotas, SDK behavior, provider inventory and queue state can change; this dated record must not be used as current provider coverage or current acquisition status."]
+unknowns: ["fitness|unknown|No reference product export in this metadata/queue snapshot has passed current rights review, acquisition, schema and boundary validation, independent-value checks, clock analysis and named-use QC; curator must identify and validate each separately acquired bounded product before research use."]
+relations: ["derived_from|method-cd1599f9-a87a-4f5d-9a67-17d6d259c202@sha256:a410f51266214ad3f37a8559b3a9d7e187560e33ecf6c4478a4b5f64789bbbe2"]
+provider_product_query: "London Strategic Edge Python SDK 0.14.0 metadata-only preflight reference_inventory and usage capture retrieved 2026-10-18T13:55:55Z, followed by offline lse_reference_export_queue.py preview against lse_metadata_preflight_20261018T135558Z.json; no provider export request is part of this identity."
+source_version: "lse-data SDK 0.14.0; account reference-inventory and usage state captured at 2026-10-18T13:55:55Z; local queue preview derived from that pinned preflight artifact."
+retrieved_at: "2026-10-18T13:55:55Z"
+universe_identifiers: "Twelve provider reference dataset identifiers from the account metadata: options_flow, options_flow_1m, insider_trades, financial_reports, options_chain, dividends, bond_yields, economic_calendar, stock_splits, COT, company_profiles and stock_fundamentals; queue tasks additionally carry product-specific date partition bounds or an undated snapshot designation."
+advertised_coverage: "The provider account metadata reported 12 reference datasets with inventory counts: options_flow 344,445,053; options_flow_1m 308,714,730; insider_trades 14,913,089; financial_reports 2,459,808; options_chain 2,317,078; dividends 929,282; bond_yields 716,820; economic_calendar 147,193; stock_splits 46,823; COT 34,608; company_profiles 8,304; stock_fundamentals 8,304. These are provider-side metadata counts at the stated timestamp, not downloaded rows or guaranteed current/exportable coverage."
+acquired_coverage: "Complete only for the bounded dated metadata/queue-planning identity: the authored review reports a local 692-task candidate queue split into 401 daily, 5 monthly, 284 annual and 2 undated snapshot tasks across the 12 reference identifiers. At the recorded checkpoint all 692 reference partitions remained pending and zero Parquet files or reference observation rows had been exported."
+qc_performed: ["Reconciled the 12 named reference identifiers and provider inventory counts from the dated authored coverage review.","Reconciled the candidate queue total and partition cadence counts: daily, monthly, annual and undated snapshot tasks.","Checked the authored guide's preview boundary that queue construction makes no provider request and produces a separate SQLite manifest.","Checked the dated acquisition-pilot statement that the preflight and reference queue were not rerun and all 692 partitions remained pending with zero Parquet exports.","Separated advertised inventory metadata, queue-planning metadata, acquired observations, executed QC, rights and named-use fitness in the record contract."]
+qc_findings: ["The dated account metadata listed 12 reference datasets with the stated provider inventory counts; options_flow and options_flow_1m dominated the reported scale.","The local preview produced 692 candidate tasks: 401 daily, 5 monthly, 284 annual and 2 undated snapshots.","The queue prioritized smaller provider row-count estimates as a cautious first-size heuristic; estimated rows did not establish file bytes, completeness or product importance.","At the dated checkpoint all 692 tasks remained pending and no Parquet export or reference observation had been acquired.","The account snapshot reported 0/5 hourly export jobs used, 15 GiB weekly and 50 GiB monthly caps, 200 calls/minute, 5,000 synchronous rows/request and concurrency 2; these are dated metadata and were not rechecked during this migration."]
+acquisition_state: "complete"
+fitness: "unknown"
+fitness_use: "Queue planning, storage/quota estimation and selection of a separately authorized one-job size/schema pilot only; not fit as evidence of actual reference observations, current provider coverage, complete history, point-in-time availability, independent accuracy, trading or predictive value."
+schema_keys: "Preflight-level metadata includes retrieval timestamp, SDK version, reference dataset identifier, provider inventory count and available date span where returned, plus dated usage/quota fields. Queue-planning metadata includes dataset, partition cadence, start/end bounds or undated snapshot status, provider row-count estimate, execution order and pending/terminal manifest status. Exact private artifact schema and product row schemas were not inspected in this migration."
+revision_policy: "Immutable dated identity for the 2026-10-18T13:55:55Z preflight-derived queue snapshot. Any rerun, live usage change, queue-state transition or actual product export requires a new dated revision or separately identified dataset/run artifact; eventual Parquet products must not be folded into this metadata identity."
+time_semantics: "retrieved_at is the UTC preflight capture time. Queue date bounds are planning partitions whose product-specific inclusivity, event/publication/receipt meaning, timezone, revision/vintage behavior and decision-time availability were not validated. Usage and inventory facts apply only to the capture timestamp; later queue state is outside this identity."
+missingness_biases: ["The authored aggregate notes do not preserve every private preflight or SQLite field, row, date span or checksum, so row-level reconstruction and artifact integrity require the local private files.","Provider inventory may omit unavailable, unentitled, renamed, delisted or differently versioned products; absence from this account snapshot is not proof of provider-wide absence.","Undated snapshot tasks and date-bearing partitions have different completeness and refresh semantics; comparing task counts or provider rows across products can mislead.","Large options-flow inventory counts dominate scale estimates, while product schemas, deduplication keys, revisions and boundary rules remain unvalidated.","A pending queue records intended work rather than successful acquisition; treating missing exports as zero activity or complete negative coverage would create selection and missingness bias."]
+---
+# LSE account reference inventory and export-queue metadata — 2026-10-18
+
+## Dataset boundary
+
+This identity is the dated account-side `reference_inventory` metadata and local queue-planning snapshot described in [[LSE catalog coverage review 2026-10-18]] and [[Plan and run LSE reference exports]]. It is not a historical market-observation archive. The private preflight JSON and SQLite queue were not read during this migration.
+
+The 692 queue rows are candidate partitions: 401 daily, 5 monthly, 284 annual and 2 undated snapshots. At the dated checkpoint every candidate remained pending and there were zero exported Parquet files or reference observation rows.
+
+## Coverage and fitness boundary
+
+Provider inventory counts are advertised account metadata. Candidate partitions are local planning metadata. Neither establishes current entitlement, exportability, complete history, file size, observation correctness, point-in-time availability, rights or fitness. `acquisition_state: "complete"` means only that the bounded dated metadata/queue snapshot described by this identity was captured and summarized.
+
+`fitness: "unknown"` blocks observational research use. Each eventual product export needs its own identity, current rights basis, exact query and clocks, acquired coverage, structural and semantic QC, and named-use fitness decision.
+
+## Method relation
+
+The exact `derived_from` relation pins the reusable queue-preview and bounded-execution method. That method permits a separately confirmed one-job pilot after live quota and rights review; no such export is included here.

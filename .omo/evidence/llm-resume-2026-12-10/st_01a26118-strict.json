@@ -1,0 +1,350 @@
+{
+  "schema_version": "1",
+  "audit_root": "Research",
+  "requested_paths": [
+    "Research/Markets",
+    "Research/Records/Markets"
+  ],
+  "safety_scope": "global",
+  "records": [
+    {
+      "path": "Records/Markets/Commodities/concept-52ead2a9-85ee-46e5-bf51-e6cb9451ff92.md",
+      "record_id": "concept-52ead2a9-85ee-46e5-bf51-e6cb9451ff92",
+      "record_type": "concept",
+      "revision_id": "sha256:1c455fa5b9f3bf38382a0ea61080c594e43fa9d05ad2f1d41209a3591ffe1cec"
+    },
+    {
+      "path": "Records/Markets/Commodities/hypothesis-4ad8ba59-6b38-42ad-bd2f-3133950947f6.md",
+      "record_id": "hypothesis-4ad8ba59-6b38-42ad-bd2f-3133950947f6",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:94270db52db0120fe6990d157da748f345afa78d349034be899dd9838ebb0cb6"
+    },
+    {
+      "path": "Records/Markets/Commodities/method-57c91a5f-44ae-426d-8af1-85469a325a66.md",
+      "record_id": "method-57c91a5f-44ae-426d-8af1-85469a325a66",
+      "record_type": "method",
+      "revision_id": "sha256:0d36a23a76b03c51ee2733e35a3c04beb83346d3973b47a490d5d3d231e58120"
+    },
+    {
+      "path": "Records/Markets/Crypto/concept-37ae7044-052b-4c22-826e-aa9ef9549bd5.md",
+      "record_id": "concept-37ae7044-052b-4c22-826e-aa9ef9549bd5",
+      "record_type": "concept",
+      "revision_id": "sha256:c856e6ac59d149cf84cc7cebb759e8adab06876ae705a55035e9e168761239ff"
+    },
+    {
+      "path": "Records/Markets/Crypto/hypothesis-a2f48971-ac8c-47c0-97a3-bd050b108fd0.md",
+      "record_id": "hypothesis-a2f48971-ac8c-47c0-97a3-bd050b108fd0",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:915617e8bf8fc647d9eeadcada35b1827971b2f42a04cf2a976b8ad4e766539b"
+    },
+    {
+      "path": "Records/Markets/Crypto/method-f744a84c-587b-44bc-84b1-ac41ee13ca63.md",
+      "record_id": "method-f744a84c-587b-44bc-84b1-ac41ee13ca63",
+      "record_type": "method",
+      "revision_id": "sha256:45a4c45f31f7627fc8812326d37c203f8cf66e1c5345d7992ff995d4522d7ebe"
+    },
+    {
+      "path": "Records/Markets/ETFs/concept-10fde8e6-4d23-4781-b25e-0b32cefc1c7d.md",
+      "record_id": "concept-10fde8e6-4d23-4781-b25e-0b32cefc1c7d",
+      "record_type": "concept",
+      "revision_id": "sha256:6f40d20272f7f6382fbae4af8c204bf23a7ccc430e3721070df91205a9d96564"
+    },
+    {
+      "path": "Records/Markets/ETFs/concept-1f853308-a183-4b75-a838-907d2e2f34b3.md",
+      "record_id": "concept-1f853308-a183-4b75-a838-907d2e2f34b3",
+      "record_type": "concept",
+      "revision_id": "sha256:a82fc0434a4bd311dce3baea57591ae0627013c2cfa9224466a86c2856962f65"
+    },
+    {
+      "path": "Records/Markets/ETFs/hypothesis-35876689-ac4f-4b5f-b3e8-87232f0f8705.md",
+      "record_id": "hypothesis-35876689-ac4f-4b5f-b3e8-87232f0f8705",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:cd2365f2acbbfcd5628e55021e6c0645a7ae80db55742b5a946467ad39e66ca6"
+    },
+    {
+      "path": "Records/Markets/ETFs/hypothesis-deae0d05-1359-4144-b50b-57d77a6690f4.md",
+      "record_id": "hypothesis-deae0d05-1359-4144-b50b-57d77a6690f4",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:87807e9cff58fd49bd6a87c0a9960dbcd9f5f51b231d34cf91b71cda19784071"
+    },
+    {
+      "path": "Records/Markets/ETFs/method-49f54ea7-91ea-4dd6-8f9b-77bf5482a6d4.md",
+      "record_id": "method-49f54ea7-91ea-4dd6-8f9b-77bf5482a6d4",
+      "record_type": "method",
+      "revision_id": "sha256:20505dcadf243df06d26a0cdb2cdeed5834a10b97d3311cbe4994873926cc4c3"
+    },
+    {
+      "path": "Records/Markets/ETFs/method-4e970319-f289-4ddf-91aa-d652e97f8d0e.md",
+      "record_id": "method-4e970319-f289-4ddf-91aa-d652e97f8d0e",
+      "record_type": "method",
+      "revision_id": "sha256:4fb65e8c870e524a2340633ad2c90751e84ce6c726b596145279f7f3d7566b06"
+    },
+    {
+      "path": "Records/Markets/Equities/concept-79958b7f-0710-4d78-ad9f-ecb8b797b8ba.md",
+      "record_id": "concept-79958b7f-0710-4d78-ad9f-ecb8b797b8ba",
+      "record_type": "concept",
+      "revision_id": "sha256:9139e4affaee95893a14284b25cdfcd6604c4b6a2416413c4cf2a791cf7fd49f"
+    },
+    {
+      "path": "Records/Markets/Equities/hypothesis-74ba5925-cb86-4ea4-89e3-5841cc4e7744.md",
+      "record_id": "hypothesis-74ba5925-cb86-4ea4-89e3-5841cc4e7744",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:2b3fb379b76c8f55e12b0d0b2ba486ad51861d26540fda6fa8025f8d0f5f008b"
+    },
+    {
+      "path": "Records/Markets/Equities/method-6805f335-4b30-45a1-9ca1-4adc93dedb6d.md",
+      "record_id": "method-6805f335-4b30-45a1-9ca1-4adc93dedb6d",
+      "record_type": "method",
+      "revision_id": "sha256:1e60da38f8039dd6ab03c09535a685f2af83d8e89c3d843cc9dcdcadd5065cc2"
+    },
+    {
+      "path": "Records/Markets/Fixed Income/concept-e73a96f8-c2cb-4477-833a-553c0f702d35.md",
+      "record_id": "concept-e73a96f8-c2cb-4477-833a-553c0f702d35",
+      "record_type": "concept",
+      "revision_id": "sha256:9ed8b46389a98b2f47b35c5675760257e1ef73410d131d0c9410672dc23d98a1"
+    },
+    {
+      "path": "Records/Markets/Fixed Income/hypothesis-f7d591e0-adbc-4f62-ba5a-8d509880e48f.md",
+      "record_id": "hypothesis-f7d591e0-adbc-4f62-ba5a-8d509880e48f",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:b343d639b3a797a17be50bd1401ca06807aefd36bb3a8a384c894b6338695130"
+    },
+    {
+      "path": "Records/Markets/Fixed Income/method-8efe65a8-17e5-4f8a-b002-4206a7e245c5.md",
+      "record_id": "method-8efe65a8-17e5-4f8a-b002-4206a7e245c5",
+      "record_type": "method",
+      "revision_id": "sha256:f9321b4fda0cd010cd25cc978892a8283e146b300bce0291ee0af8c8a1e39660"
+    },
+    {
+      "path": "Records/Markets/Forex/concept-3801e47d-5a04-4bb2-851d-a17b911c0986.md",
+      "record_id": "concept-3801e47d-5a04-4bb2-851d-a17b911c0986",
+      "record_type": "concept",
+      "revision_id": "sha256:91dc84d0fbe567cad466744e22ccc64aa58c266e745f5ec5acfaecd5adfe0a8f"
+    },
+    {
+      "path": "Records/Markets/Forex/hypothesis-8686dbcf-b5e3-43ae-b168-eebd801bb4d4.md",
+      "record_id": "hypothesis-8686dbcf-b5e3-43ae-b168-eebd801bb4d4",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:500790a3366c5523367528672937c39f814e3136191b949d4dfe391e3722f873"
+    },
+    {
+      "path": "Records/Markets/Forex/method-625c8e81-fb60-4505-9e12-d5e4e2028600.md",
+      "record_id": "method-625c8e81-fb60-4505-9e12-d5e4e2028600",
+      "record_type": "method",
+      "revision_id": "sha256:e856713931f7ca25cd55d7d7523f27248a78df55c594daeb28a40c1f927f2d09"
+    },
+    {
+      "path": "Records/Markets/Futures/concept-40279962-4903-4caa-8a87-88cc3aaaafc1.md",
+      "record_id": "concept-40279962-4903-4caa-8a87-88cc3aaaafc1",
+      "record_type": "concept",
+      "revision_id": "sha256:fa360c027aa0f038505f291569909828dbeb343878b3673a9fd94674454245b2"
+    },
+    {
+      "path": "Records/Markets/Futures/hypothesis-208ff072-bab0-47b9-a639-99f66fbc44b8.md",
+      "record_id": "hypothesis-208ff072-bab0-47b9-a639-99f66fbc44b8",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:38f496ed9127a92918de3093f10ee95e5a9a3889fc2353a13ed6bf9332aac03f"
+    },
+    {
+      "path": "Records/Markets/Futures/method-4249b998-6f4d-4f83-81b9-49d6c891486a.md",
+      "record_id": "method-4249b998-6f4d-4f83-81b9-49d6c891486a",
+      "record_type": "method",
+      "revision_id": "sha256:7ffae41f4c4afa7bffd9874507f1aee738e1740ec891be82ddfda7d49ea6581e"
+    },
+    {
+      "path": "Records/Markets/Options/concept-b68d6f87-06dd-4e49-a962-505ca0712cbb.md",
+      "record_id": "concept-b68d6f87-06dd-4e49-a962-505ca0712cbb",
+      "record_type": "concept",
+      "revision_id": "sha256:6592ce81688df0ac12897f1dac44a26a02b98445b413e3bd8ab6b6cb46e7565a"
+    },
+    {
+      "path": "Records/Markets/Options/concept-d54b1af5-eefe-4695-8fee-cae16cd82816.md",
+      "record_id": "concept-d54b1af5-eefe-4695-8fee-cae16cd82816",
+      "record_type": "concept",
+      "revision_id": "sha256:bdabf10bbaa3bf7f3ecf97f8b5daf17a60904f95a018b61fc0ecc0deb095c5bb"
+    },
+    {
+      "path": "Records/Markets/Options/hypothesis-38358c86-d2e9-492b-8361-a84a98274be0.md",
+      "record_id": "hypothesis-38358c86-d2e9-492b-8361-a84a98274be0",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:ae2a2ce73d04256d57c44e5a15e22576c8e0ec5399dd4adf792b7be43a6713f5"
+    },
+    {
+      "path": "Records/Markets/Options/hypothesis-f054b03c-5f70-45ac-b4b7-527c7d835dbc.md",
+      "record_id": "hypothesis-f054b03c-5f70-45ac-b4b7-527c7d835dbc",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:9049133c0facc7ebaf3cc984f44326ded686fd905dc4e1f7f266f76108b29a64"
+    },
+    {
+      "path": "Records/Markets/Options/method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac.md",
+      "record_id": "method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac",
+      "record_type": "method",
+      "revision_id": "sha256:d5cc1cb41c6c108de480e3e9528662329ea8f6a34bd7cd3ab17fdae8b553a09f"
+    },
+    {
+      "path": "Records/Markets/Options/method-a109fe38-ccf8-45b7-ab60-1a774f08747f.md",
+      "record_id": "method-a109fe38-ccf8-45b7-ab60-1a774f08747f",
+      "record_type": "method",
+      "revision_id": "sha256:37f13adf321ab633dabf3fab7789f5649a90b4dbfd45d12280c262ac1be53d5d"
+    },
+    {
+      "path": "Records/Markets/concept-2238e123-edfb-4e35-b23e-6042c335eba5.md",
+      "record_id": "concept-2238e123-edfb-4e35-b23e-6042c335eba5",
+      "record_type": "concept",
+      "revision_id": "sha256:fcdf6d332bdf51cffb3188e474bfdc024ff8c3f74926e64f7bb321a5a6b37ed8"
+    },
+    {
+      "path": "Records/Markets/concept-3247a960-19a3-47b3-abe5-34c2fdf3e512.md",
+      "record_id": "concept-3247a960-19a3-47b3-abe5-34c2fdf3e512",
+      "record_type": "concept",
+      "revision_id": "sha256:64fe6f280e085ebea200f1704a21363d70028364cab55099a778954ae91790d0"
+    },
+    {
+      "path": "Records/Markets/concept-a97eb6b3-fba7-4244-9e34-ff267ca00dd8.md",
+      "record_id": "concept-a97eb6b3-fba7-4244-9e34-ff267ca00dd8",
+      "record_type": "concept",
+      "revision_id": "sha256:426f9653adc9bfa203f6963bd50ef0df5dffdcc5b341d9a30f0f0670b9eae03b"
+    },
+    {
+      "path": "Records/Markets/concept-fe2f62c6-6cde-43d3-920e-bf39a4bb582f.md",
+      "record_id": "concept-fe2f62c6-6cde-43d3-920e-bf39a4bb582f",
+      "record_type": "concept",
+      "revision_id": "sha256:d4f8d33012438ab03b9310a82b56dfb27f05c040d45bd422d63ed961808a359d"
+    },
+    {
+      "path": "Records/Markets/hypothesis-6a3e07f5-41ea-40a8-8776-56f56b39a801.md",
+      "record_id": "hypothesis-6a3e07f5-41ea-40a8-8776-56f56b39a801",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:c57fe8cbd53c8cc5e40892e6c1937978238c825423fc049ec8311ff6cbd36748"
+    },
+    {
+      "path": "Records/Markets/hypothesis-9ef8aaef-4b56-49e6-80b7-66c2e98630ed.md",
+      "record_id": "hypothesis-9ef8aaef-4b56-49e6-80b7-66c2e98630ed",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:1f3a7f3547cbf2472e09a24f08197dc6cfd84886dd522f1ddd568990f4a0cd0c"
+    },
+    {
+      "path": "Records/Markets/hypothesis-ca0ba6f9-37ef-45c9-a4d5-110087114f29.md",
+      "record_id": "hypothesis-ca0ba6f9-37ef-45c9-a4d5-110087114f29",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:f17b2d19cb980082ed7f134c83e8d75091d829660088f610f09d1c3e4e2651bd"
+    },
+    {
+      "path": "Records/Markets/hypothesis-f8f9d4a0-f91a-44f3-9fca-87b9139b74a5.md",
+      "record_id": "hypothesis-f8f9d4a0-f91a-44f3-9fca-87b9139b74a5",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:d5a146da8141993b71e3e66086c5da756ad5b062204f8af3cc26e7520e06316a"
+    },
+    {
+      "path": "Records/Markets/method-85316cff-ee43-44dc-af81-02b6474047be.md",
+      "record_id": "method-85316cff-ee43-44dc-af81-02b6474047be",
+      "record_type": "method",
+      "revision_id": "sha256:31d6c16e8778b58c0bf7c0a8e75ad716b481dbfb9488a0331dd9ca338d928405"
+    },
+    {
+      "path": "Records/Markets/method-895d8fe3-c5c5-4bf3-8133-3a7724e2410a.md",
+      "record_id": "method-895d8fe3-c5c5-4bf3-8133-3a7724e2410a",
+      "record_type": "method",
+      "revision_id": "sha256:41ddf8329acb5b9c2977ba597861bcb0b45854c6020f37fe5558e58876923785"
+    },
+    {
+      "path": "Records/Markets/method-977e3a0f-673e-4752-b545-47f0de2bec3a.md",
+      "record_id": "method-977e3a0f-673e-4752-b545-47f0de2bec3a",
+      "record_type": "method",
+      "revision_id": "sha256:388fe3e407fb6d313fe0b7cac60890e5c91d8160e11786b376e5ca595c671ace"
+    },
+    {
+      "path": "Records/Markets/method-d64beaec-5878-442e-bfd1-0e74d3a0022e.md",
+      "record_id": "method-d64beaec-5878-442e-bfd1-0e74d3a0022e",
+      "record_type": "method",
+      "revision_id": "sha256:d40c6a58a9358220d0f04e21cc0cef4221f4a22afe290bbd47b9033a97dc7af5"
+    }
+  ],
+  "diagnostics": [
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/concept-2238e123-edfb-4e35-b23e-6042c335eba5.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/concept-3247a960-19a3-47b3-abe5-34c2fdf3e512.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/concept-a97eb6b3-fba7-4244-9e34-ff267ca00dd8.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/concept-fe2f62c6-6cde-43d3-920e-bf39a4bb582f.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/hypothesis-6a3e07f5-41ea-40a8-8776-56f56b39a801.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/hypothesis-9ef8aaef-4b56-49e6-80b7-66c2e98630ed.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/hypothesis-ca0ba6f9-37ef-45c9-a4d5-110087114f29.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/hypothesis-f8f9d4a0-f91a-44f3-9fca-87b9139b74a5.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/method-85316cff-ee43-44dc-af81-02b6474047be.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/method-895d8fe3-c5c5-4bf3-8133-3a7724e2410a.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/method-977e3a0f-673e-4752-b545-47f0de2bec3a.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/method-d64beaec-5878-442e-bfd1-0e74d3a0022e.md'",
+      "cause": null
+    }
+  ],
+  "valid": false
+}

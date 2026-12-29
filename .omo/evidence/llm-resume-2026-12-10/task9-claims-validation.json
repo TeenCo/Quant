@@ -1,0 +1,106 @@
+{
+  "schema_version": "1",
+  "audit_root": "Research",
+  "requested_paths": [
+    "Research/Mathematics",
+    "Research/Economics",
+    "Research/Econometrics",
+    "Research/Machine Learning"
+  ],
+  "safety_scope": "global",
+  "records": [],
+  "diagnostics": [
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "folder",
+      "message": "folder must equal path parent or root",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "folder",
+      "message": "folder must equal path parent or root",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "folder",
+      "message": "folder must equal path parent or root",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "folder",
+      "message": "folder must equal path parent or root",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/concept-3247a960-19a3-47b3-abe5-34c2fdf3e512.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/concept-a97eb6b3-fba7-4244-9e34-ff267ca00dd8.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/concept-fe2f62c6-6cde-43d3-920e-bf39a4bb582f.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/hypothesis-9ef8aaef-4b56-49e6-80b7-66c2e98630ed.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/hypothesis-ca0ba6f9-37ef-45c9-a4d5-110087114f29.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/hypothesis-f8f9d4a0-f91a-44f3-9fca-87b9139b74a5.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/method-85316cff-ee43-44dc-af81-02b6474047be.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/method-895d8fe3-c5c5-4bf3-8133-3a7724e2410a.md'",
+      "cause": null
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Markets/method-d64beaec-5878-442e-bfd1-0e74d3a0022e.md'",
+      "cause": null
+    }
+  ],
+  "valid": false
+}

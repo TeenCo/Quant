@@ -1,0 +1,42 @@
+---
+schema_version: "1"
+record_id: "method-0ca4627d-db33-4fef-901f-bf344afa4c78"
+record_type: "method"
+revision_id: "sha256:a24053d2e60fd8760c0e02540624ea1c0e1824f8c597e03bef66d8a20ac17b35"
+title: "Point-in-time universe and identifier lifecycle audit"
+status: "draft"
+created_at: "2026-10-28T00:00:00Z"
+updated_at: "2026-10-28T00:00:00Z"
+curator: "LLM research library migration task 10"
+origin: "record_synthesis"
+access: "shareable"
+rights_basis: "Workspace-authored procedure synthesized from the linked overview; no external text or provider observations are reproduced."
+scope: "Unexecuted audit of historical eligibility, effective-dated identity continuity and terminal-outcome sensitivity under frozen research rules."
+limitations: ["No dataset, implementation, rights determination, coverage measurement, executed audit or return result is supplied.", "Historical vintages, source-specific clocks and terminal outcomes must be obtained and independently checked before execution.", "The audit diagnoses universe and lifecycle sensitivity only; it does not establish predictive value or a tradable edge."]
+unknowns: ["implementation_locator|not_applicable|No implementation is registered; this is an unexecuted method specification."]
+relations: ["uses|concept-0ff215c3-9646-48c5-8ad5-d69a1645b59a@sha256:8a1b3aaa73d484809babcc89a1d8a1f9fe1edbd645a5427d8b3f9dc81e75cf1e"]
+objective: "Reconstruct eligible securities at each historical decision cutoff and assess how survivorship, identifier continuity and unresolved terminal outcomes affect a frozen research comparison."
+inputs: ["Declared asset, venue, instrument and historical period scope; decision cutoffs, calendars, timezones and frozen membership/liquidity/price eligibility rules.", "Versioned membership and classification vintages, listing and contract lifecycle histories, issuer/security/share-class/venue identifiers, and effective-dated ticker/vendor mappings.", "Input reference/effective, publication, receipt, processing-ready and decision clocks with source/version and rights terms where available.", "Holding-level prices/returns, corporate actions, delisting returns, merger consideration, final outcomes and explicit missingness/unknown-outcome records."]
+outputs: ["Per-cutoff eligibility sets with source revisions, mapping choices, inclusion/exclusion reasons and unresolved-clock dispositions.", "Security lifecycle and holding outcome ledger distinguishing regular returns, adjustments, terminal consideration, delisting and unresolved outcomes.", "Frozen comparison and coverage/sensitivity report separating observed inputs from unknowns; no values are asserted before execution."]
+assumptions: ["Eligibility uses only data both applicable and available by the declared decision cutoff; unknown availability clocks cannot establish point-in-time eligibility.", "Stable security/listing/share-class identity, not issuer or ticker alone, determines holding continuity; mappings are effective-dated and source-versioned.", "Universe rules, benchmark, holding conventions, costs, evaluation periods and unknown-outcome bounds are fixed before examining comparison results.", "Terminal outcomes may be measured after an earlier decision but are never used to retrospectively decide earlier eligibility; unknown values remain unknown."]
+steps: ["Freeze target use, scope, cutoff clocks, universe rules, benchmark, holding/return conventions, costs, evaluation periods and conservative scenarios for unknown terminal outcomes before inspecting results.", "Inventory rights, provenance, versions, field meanings, timezone/calendar and reference/effective, publication, receipt and processing-ready clocks; mark absent or ambiguous facts unknown rather than infer them.", "Audit issuer/security/share-class/listing/contract identity separately; validate mapping intervals, overlaps, ticker reuse, venue differences, IPO entry and terminal events.", "For each decision cutoff reconstruct membership and eligibility from then-effective and then-available vintages, applying only trailing screens; record exclusions and unresolved availability.", "Follow each actual holding through splits, dividends, spin-offs, mergers, ticker changes, halts, bankruptcy, delisting or expiry; reconcile price adjustments and terminal consideration to avoid omission or double counting.", "Separate documented terminal outcomes from missing vendor records, no trade, halt, never-traded cases and unknown recoveries; report missingness and coverage explicitly.", "Compare the frozen current-survivor view with point-in-time membership and documented terminal outcomes, then apply only predeclared unknown-outcome bounds; report coverage and sensitivity alongside return/risk metrics if data support them.", "Preserve null or inconclusive results. If coverage or clock evidence cannot distinguish the cases, report the audit as inconclusive rather than dropping names or assuming outcomes."]
+applicability: "Historical research whose eligibility and outcome interpretation depend on changing constituents, identifiers, listings, corporate actions or terminal events."
+failure_modes: ["Projecting current constituents, classifications or identifier mappings backward.", "Treating ticker or issuer as a unique tradable security, or ignoring venue, share class, contract expiry or identifier reuse.", "Using effective/event time as proof of publication, receipt, processing or decision-time availability.", "Applying future price/liquidity values to historical screens or excluding eventual failures.", "Dropping delisted securities, interpreting unknown outcomes as zero, or substituting a fabricated recovery.", "Double counting adjusted returns and corporate-action or terminal consideration.", "Changing universe rules, bounds, periods or return conventions after reviewing results or treating the audit as an alpha validation."]
+validation_checks: ["Trace every membership, mapping and screen input to its version and declared clock; verify usable time is no later than the simulated cutoff, otherwise mark eligibility unresolved.", "Check mapping interval continuity, overlaps, duplicate keys and ticker reuse using lifecycle cases; keep issuer and security/share-class identities separate.", "Reconcile lifecycle entries/exits and each holding's regular, adjusted and terminal return components; record payment timing and unresolved amounts without double counting.", "Classify missing observations by supported reason and report included, excluded, unresolved and terminal-outcome coverage by cutoff or formation period.", "Confirm the comparison applies identical frozen rules and periods; disclose unknown-outcome scenarios and their sensitivity without presenting them as observations.", "No claim of bias magnitude or edge follows from this procedure alone; report unsupported historical coverage or rights as limitations, and an inconclusive comparison where unknowns prevent interpretation."]
+implementation_locator: "not_applicable"
+---
+# Point-in-time universe and identifier lifecycle audit
+
+This method is an unexecuted specification. It uses the concept [[Records/Research/concept-0ff215c3-9646-48c5-8ad5-d69a1645b59a]] pinned by the exact `uses` relation above. No acquisition, implementation, coverage result or empirical performance finding is implied.
+
+## Clock and rights discipline
+
+Reference/effective time, first publication, receipt, processing/feature-ready time and decision cutoff are separate facts. Record timezone, precision, calendar and vintage. A historical date or membership effective date alone does not establish what a simulated decision-maker could use. Record source permissions and permitted uses for any future inputs; unknown or restricted rights do not become shareable through this method.
+
+## Decision interpretation
+
+The relevant comparison is conditional on the frozen rule and the available historical evidence. Incomplete terminal outcomes or unknown clocks bound interpretation; they do not justify silently dropping a name, assigning zero, or claiming an observed correction. A result that changes under supported bounds is sensitivity evidence for that specified sample, not a universal magnitude.
+
+## Source context
+
+The lossless overview is [[Research/Survivorship, identifiers and universe]]. Its references remain context only: this record asserts no fresh external source review, claim-specific evidence assessment, or market-data observation.

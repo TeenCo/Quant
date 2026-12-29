@@ -1,0 +1,20 @@
+{
+  "builds": {
+    "first\\index.json": "f2112a244e8ef14c67aedfa10935464fdde933873cc2eced355bd8188f49df47",
+    "first\\packets\\9822e49c3ed2f1decadcbad5a37c7dc46de00626ae7f0f46236655d58a3a8ece.json": "33b10c773827bf411193bf0fec33b1f221d93546d997b28c3f4924ad0720045f",
+    "second\\index.json": "f2112a244e8ef14c67aedfa10935464fdde933873cc2eced355bd8188f49df47",
+    "second\\packets\\9822e49c3ed2f1decadcbad5a37c7dc46de00626ae7f0f46236655d58a3a8ece.json": "33b10c773827bf411193bf0fec33b1f221d93546d997b28c3f4924ad0720045f"
+  },
+  "records": 266,
+  "migrated": 420,
+  "approved_changes": {
+    "Plan.md": "47e939ac3a784e9749edea65d30043e0c0d05790546ecc3c95a7b7efe2dac9a1",
+    "log.md": "f318912e4790414eb769d46eee55a6ccbeba27877cf72d58c375b8ec2a7368d1",
+    "Data/LLM research library inventory.csv": "668e2b0c44efa6e0a08837b451a392ed5bcd9156fcd97b09320516a704590002",
+    "Data/LSE daily series acquisition pilot.md": "a785773dffb73450a5803f0f9d33c981511ea00f30beab2af1df8fbd0d66b3d6",
+    "Data/Exhaustive dataset inventory and transformation protocol.md": "3d00085ecada8d9cfd54350cfe3eb69841d38fb661771acff5b428c6093c68c0",
+    "Data/London Strategic Edge.md": "8580980d02a15d2817b97d7e1e2b42296ea130bc7d89df942cd5c85157a29d3f",
+    "Data/LSE catalog coverage review 2026-10-18.md": "14b8a130687fc91144ede287953aef42ed777fe5b750d28b3fa77036541f1b44",
+    "Data/LSE bounded schema sample findings 2026-10-18.md": "228d745753577311c100f67912a767d79a74323779f462d1c45c706659f915e1"
+  }
+}

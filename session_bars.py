@@ -5,7 +5,7 @@ import io
 import json
 import zipfile
 from datetime import datetime, timezone
-from timeframes import ROOT, DAY, FIELDS, STEPS, aggregate, checked, stamp
+from timeframes import ROOT, DAY, FIELDS, STEPS, ACTIVE_MINUTES, aggregate, checked, stamp
 
 
 def fx_rows(path):
@@ -48,7 +48,7 @@ def make(folder, source, minutes, days, anchor, duration, fx=False):
                 count += 1
             report["frames"][frame] = count
     for frame,step in STEPS.items():
-        if step and step < DAY:
+        if frame in ACTIVE_MINUTES and step < DAY:
             shifted = ((t-anchor,*values) for t,*values in minutes)
             write(frame, ((t+anchor,end+anchor,*values) for t,end,*values in aggregate(shifted,60,frame)))
     write("1d", ((t,t+duration,*values) for t,*values in days))

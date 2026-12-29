@@ -1,0 +1,27 @@
+Invocation from C:/Users/Dell/Desktop/quant:
+python -B -X utf8 .omo/evidence/st_01a257eb/st_01a25bd7-preflight.py
+
+Captured PTY output:
+guard_path=C:/Users/Dell/Desktop/Quant/.omo/evidence/st_01a257eb/registration-guard.json
+inventory_path=C:/Users/Dell/Desktop/quant-wt/llm-research-library-remediation/Research/Data/LLM research library inventory.csv
+inventory_sha256=d2b22f56fcfad9b2f32db44625e4dec99594b5c2b0ed7235d4997364fd9b6935
+inventory_bytes=195771
+preimage_expected_sha256=cdcaf3276bb8e5bbf444215f673e2ba06e0c2d27f53f87582666321fb1ca7dea preimage_expected_bytes=169468
+preimage_sha_match=False preimage_length_match=False
+postimage_expected_sha256=d2b22f56fcfad9b2f32db44625e4dec99594b5c2b0ed7235d4997364fd9b6935 postimage_expected_bytes=195771
+postimage_sha_match=True postimage_length_match=True
+inventory_state=postimage
+patch_source=C:/Users/Dell/Desktop/Quant/.omo/evidence/st_01a257eb/register-77.apply_patch
+patch_source_state=regular file at guard-relative path, outside candidate
+patch_sha256=badb7d16a2c52972ffe38425194acc7b294ecdf508f67eb556c02db5e7e4145b
+patch_bytes=27483
+patch_expected_sha256=badb7d16a2c52972ffe38425194acc7b294ecdf508f67eb556c02db5e7e4145b
+patch_hash_match=True
+patch_target_header_match=True
+ADV-01 same_length_inventory_change_rejected=True
+ADV-02 correct_inventory_digest_wrong_length_rejected=True
+ADV-03 same_length_patch_change_rejected=True
+preflight=STOP_ALREADY_POSTIMAGE
+preflight_exit=2
+
+Command exited with code 2

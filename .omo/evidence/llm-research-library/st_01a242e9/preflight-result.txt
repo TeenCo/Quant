@@ -1,0 +1,122 @@
+{
+  "sha": "5ce595c8c185b6a0fc22b2b71e10665a830a2aa625c01b8f919b41419435cfe0",
+  "historical_sha": "c9605b457e1a8a326cf9f5bc10fd759fdd964ff71bcfd90afb07a539a39cbb8c",
+  "index_sha": "65cef5f600a647df07363a50e90a25b2d6c16eea44f8e05e6af7442a08fe2711",
+  "rows": 331,
+  "row_number": 313,
+  "before_matches_handoff": true,
+  "after_equals_product": false,
+  "counts": [
+    170,
+    171,
+    171
+  ],
+  "product_minus_current": [
+    "[[Tools/Plan and run LSE reference exports|Partition and resume quota-aware reference-table Parquet jobs in bounded calls]]",
+    "[[Machine Learning/Supervised learning|Supervised ML: losses, regularization, and target design]]",
+    "[[Machine Learning/Sequence models|Sequence models: LSTM equations and temporal alignment]]",
+    "[[Mathematics/Portfolio construction]]",
+    "[[Order flow and event models|Order flow, Hawkes processes, and market impact]]",
+    "[[Sources/Novy-Marx 2015|Novy-Marx (2015): reduce backtest configuration search]]",
+    "[[Sources/Carr Lopez de Prado 2014|Carr, L\u00f3pez de Prado: reduce backtest configuration search]]",
+    "[[Sources/Bacry Et Al 2015|Bacry et al. (2015): Hawkes processes in finance]]",
+    "[[Sources/Moreira Muir 2017|Moreira & Muir (2017): volatility-managed portfolios]]",
+    "[[Sources/Davis Fuenzalida Taylor 2019|Davis et al. (2019): macro-finance and market-implied r*]]",
+    "[[Sources/Rolnick et al 2019|Rolnick et al. (2019): climate and ML data opportunity map]]",
+    "[[Sources/Fisman Hamao Wang 2014|Fisman, Hamao & Wang (2014): geopolitical shocks and firm exposure]]"
+  ],
+  "current_minus_product": [
+    "[[Tools/Plan and run LSE reference exports|Partition and resume quota-aware reference-table Parquet jobs]]",
+    "[[Machine learning/Supervised learning|Supervised ML: losses, regularization, and target design]]",
+    "[[Machine learning/Sequence models|Sequence models: LSTM equations and temporal alignment]]",
+    "[[Order flow and event models|Order flow, Hawkes processes, and event models]]",
+    "[[Sources/Novy-Marx 2015|Novy-Marx (2015): combining signals and backtest overfitting]]",
+    "[[Sources/Carr Lopez de Prado 2014|Carr & L\u00f3pez de Prado: reduce backtest configuration search]]",
+    "[[Sources/Bacry Mastromatteo Muzy 2015|Bacry et al.: Hawkes processes in finance]]",
+    "[[Sources/Moreira Muir 2017|Moreira & Muir: volatility-managed portfolios]]",
+    "[[Sources/Davis Fuenzalida Taylor 2019|Davis et al.: macro-finance and market-implied r*]]",
+    "[[Sources/Rolnick et al 2019|Rolnick et al.: climate and ML data opportunity map]]",
+    "[[Sources/Fisman Hamao Wang 2014|Fisman et al.: geopolitical shocks and firm exposure]]"
+  ],
+  "product_minus_handoff_after": [
+    "[[Tools/Plan and run LSE reference exports|Partition and resume quota-aware reference-table Parquet jobs in bounded calls]]",
+    "[[Order flow and event models|Order flow, Hawkes processes, and market impact]]",
+    "[[Sources/Novy-Marx 2015|Novy-Marx (2015): reduce backtest configuration search]]",
+    "[[Sources/Carr Lopez de Prado 2014|Carr, L\u00f3pez de Prado: reduce backtest configuration search]]",
+    "[[Sources/Bacry Et Al 2015|Bacry et al. (2015): Hawkes processes in finance]]",
+    "[[Sources/Moreira Muir 2017|Moreira & Muir (2017): volatility-managed portfolios]]",
+    "[[Sources/Davis Fuenzalida Taylor 2019|Davis et al. (2019): macro-finance and market-implied r*]]",
+    "[[Sources/Rolnick et al 2019|Rolnick et al. (2019): climate and ML data opportunity map]]",
+    "[[Sources/Fisman Hamao Wang 2014|Fisman, Hamao & Wang (2014): geopolitical shocks and firm exposure]]"
+  ],
+  "handoff_after_minus_product": [
+    "[[Tools/Plan and run LSE reference exports|Partition and resume quota-aware reference-table Parquet jobs]]",
+    "[[Order flow and event models|Order flow, Hawkes processes, and event models]]",
+    "[[Sources/Novy-Marx 2015|Novy-Marx (2015): combining signals and backtest overfitting]]",
+    "[[Sources/Carr Lopez de Prado 2014|Carr & L\u00f3pez de Prado: reduce backtest configuration search]]",
+    "[[Sources/Bacry Mastromatteo Muzy 2015|Bacry et al.: Hawkes processes in finance]]",
+    "[[Sources/Moreira Muir 2017|Moreira & Muir: volatility-managed portfolios]]",
+    "[[Sources/Davis Fuenzalida Taylor 2019|Davis et al.: macro-finance and market-implied r*]]",
+    "[[Sources/Rolnick et al 2019|Rolnick et al.: climate and ML data opportunity map]]",
+    "[[Sources/Fisman Hamao Wang 2014|Fisman et al.: geopolitical shocks and firm exposure]]"
+  ],
+  "row_without_links": {
+    "path": "index.md",
+    "title": "Quantitative Research Vault",
+    "folder": "root",
+    "disposition": "retain",
+    "target_record_ids": "",
+    "rationale": "Retain as a broad overview or navigation note; Start here, Deepened reference set, Hyper-specific subtopic notes organizes narrower records without itself requiring a new typed identity.",
+    "migration_status": "pending"
+  },
+  "workflow_links": [
+    [
+      "[[Research/Market data|data]]"
+    ]
+  ],
+  "raw_len": 169429,
+  "crlf": 0,
+  "lf": 332
+}
+{
+  "sequence_differences": [
+    [
+      "delete",
+      77,
+      78,
+      77,
+      77,
+      [
+        "[[Mathematics/Portfolio construction]]"
+      ],
+      []
+    ],
+    [
+      "insert",
+      171,
+      171,
+      170,
+      171,
+      [],
+      [
+        "[[Mathematics/Portfolio construction]]"
+      ]
+    ]
+  ],
+  "placement": {
+    "live_index": [
+      "[[Portfolio construction and estimation risk]]",
+      "[[Mathematics/Portfolio construction]]",
+      "[[ARIMA and Kalman filtering in real time]]"
+    ],
+    "candidate": [
+      "[[Portfolio construction and estimation risk]]",
+      "[[Mathematics/Portfolio construction]]",
+      "[[ARIMA and Kalman filtering in real time]]"
+    ],
+    "historical": [
+      "[[Plan|the checklist]]",
+      "[[Mathematics/Portfolio construction]]"
+    ]
+  }
+}

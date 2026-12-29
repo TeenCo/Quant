@@ -1,0 +1,18 @@
+{
+  "strategy": {
+    "symbol":"ETHUSDT", "direction":"long", "frame":"1d",
+    "leaders":["BTCUSDT"],
+    "entry":[
+      {"signal":"lead_lag","lookback":5,"op":">","threshold":0.003,"delay":1},
+      {"signal":"momentum","lookback":10,"op":">","threshold":0,"scale":"z"}
+    ],
+    "exit":[{"signal":"ma","fast":3,"lookback":15,"op":"<","threshold":0}],
+    "regime":"any","regime_window":20,"regime_threshold":0.65,
+    "noise":"ema","filter_window":7,
+    "holding":5,"stop":1.5,"target":2.5,"unit":"atr","atr_window":14,"trailing":true,
+    "simulation":"bootstrap","history":30,"paths":1000,"horizon":5,
+    "confidence":0.55,"min_expected_bps":0,"seed":42
+  },
+  "axes":{"entry.0.delay":[0,1,2],"noise":["ema","median"],"holding":[2,5]},
+  "ledger":true
+}

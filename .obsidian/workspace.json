@@ -1,0 +1,200 @@
+{
+  "main": {
+    "id": "1d5b18b1ae3a35ef",
+    "type": "split",
+    "children": [
+      {
+        "id": "70d8b03ae132df53",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ab295ed5bce0dc51",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vista gráfica"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "09a1f7e6ae28ff7d",
+    "type": "split",
+    "children": [
+      {
+        "id": "e17393ccbf749825",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d2ca9fa41130186f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "43f231824cb8ce34",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "99e0a890185ce00c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "2be65533830ab78e",
+    "type": "split",
+    "children": [
+      {
+        "id": "1f522d9cadd4e8f2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c882751563e8b704",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "e799436201041ff8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "d80b608187d28bdd",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "b9838416a1a31476",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "9b8aec08bb8bcce3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "ab295ed5bce0dc51",
+  "lastOpenFiles": [
+    "lse_reference_exports/resume-20261204-console.log",
+    "lse_daily_series/series/economics/kenyagdpfromin/part-00000.jsonl",
+    "lse_daily_series/series/economics/kenyagdpfromin",
+    "lse_daily_series/series/economics/kenyagdpfroser/part-00000.jsonl",
+    "lse_daily_series/series/economics/kenyagdpfroser",
+    "lse_daily_series/series/economics/kenyagdpfrotra/part-00000.jsonl",
+    "lse_daily_series/series/economics/kenyagdpfrotra",
+    "lse_daily_series/series/economics/kenyagdpfrouti/part-00000.jsonl",
+    "lse_daily_series/series/economics/kenyagdpfrouti",
+    "lse_daily_series/series/economics/kenyagfpa/part-00000.jsonl",
+    "lse_daily_series/series/economics/kenyagfpa",
+    "Research/index.md"
+  ]
+}

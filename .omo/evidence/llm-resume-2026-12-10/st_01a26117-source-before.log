@@ -1,0 +1,64 @@
+INBOUND Records/Sources/source-19c8905b-355f-42c6-ab91-046023cc4fdb.md Records/Sources/source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a.md 17 sha256:f2486486f2c67d177f4cf0812636071234beecde1f3817a4d02031eda5eac8f5 in_scope
+INBOUND Records/Sources/source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a.md Records/Sources/claim-facd2f03-bb83-472c-a128-8c94192a064e.md 17 sha256:911651ad6679fc975894efd1b3967e68d206f7dbae3822c67070a9eaeb8c9a42 in_scope
+INBOUND Records/Sources/source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a.md Records/Sources/evidence_assessment-5408eeac-6fce-4c63-b1cb-d8be3888796d.md 17 sha256:911651ad6679fc975894efd1b3967e68d206f7dbae3822c67070a9eaeb8c9a42 in_scope
+INBOUND Records/Sources/claim-facd2f03-bb83-472c-a128-8c94192a064e.md Records/Sources/evidence_assessment-5408eeac-6fce-4c63-b1cb-d8be3888796d.md 17 sha256:981a2c2dc628fdf436a1747d8105c44f05d5dadaff61913d01c97625910fad66 in_scope
+INBOUND Records/Sources/claim-facd2f03-bb83-472c-a128-8c94192a064e.md Records/Sources/evidence_assessment-5408eeac-6fce-4c63-b1cb-d8be3888796d.md 17 sha256:981a2c2dc628fdf436a1747d8105c44f05d5dadaff61913d01c97625910fad66 in_scope
+INBOUND Records/Sources/source-40d58f06-c0bb-4431-9446-ce3b4cd5f088.md Records/Sources/source_revision-0f632faf-f200-4698-95bb-53f96038beb9.md 17 sha256:f0ab4fe0ca6354fa403c9ae8185cc6847fcc086a3e1cd9bf9b66edb2c42b6c49 in_scope
+INBOUND Records/Sources/source_revision-0f632faf-f200-4698-95bb-53f96038beb9.md Records/Sources/claim-3134cd3d-a026-4224-ac45-2247c7077777.md 17 sha256:9a902ae6e4d3b1ec94ab3b1fd809ec589ca8a61221096b39d3b1b48a97176cf5 in_scope
+INBOUND Records/Sources/source_revision-0f632faf-f200-4698-95bb-53f96038beb9.md Records/Sources/evidence_assessment-1a8b32e7-4876-4ae3-96f3-c813bb813adf.md 17 sha256:9a902ae6e4d3b1ec94ab3b1fd809ec589ca8a61221096b39d3b1b48a97176cf5 in_scope
+INBOUND Records/Sources/claim-3134cd3d-a026-4224-ac45-2247c7077777.md Records/Sources/evidence_assessment-1a8b32e7-4876-4ae3-96f3-c813bb813adf.md 17 sha256:d6a653cfe69c4cdd50f63ccc579cdc2a80792e71498ff2122e749855c690a267 in_scope
+INBOUND Records/Sources/claim-3134cd3d-a026-4224-ac45-2247c7077777.md Records/Sources/evidence_assessment-1a8b32e7-4876-4ae3-96f3-c813bb813adf.md 17 sha256:d6a653cfe69c4cdd50f63ccc579cdc2a80792e71498ff2122e749855c690a267 in_scope
+INBOUND Records/Sources/source-dd790fac-6a8a-4d5d-9bdd-134a68e2c5fc.md Records/Sources/source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3.md 17 sha256:2f3fd225d9b0a56777e226217c84021760ebcd98481f6777aff56205ee09e6a5 in_scope
+INBOUND Records/Sources/source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3.md Records/Sources/claim-49ec75af-a965-48f8-b735-664b583981b2.md 17 sha256:3be17c627202cb03c1bdef0adddb927ccb4c2fe4650b6f1ea82f71a110b20761 in_scope
+INBOUND Records/Sources/source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3.md Records/Sources/evidence_assessment-d6e776ec-61df-44a1-9e5e-09a8fbd22f69.md 17 sha256:3be17c627202cb03c1bdef0adddb927ccb4c2fe4650b6f1ea82f71a110b20761 in_scope
+INBOUND Records/Sources/claim-49ec75af-a965-48f8-b735-664b583981b2.md Records/Sources/evidence_assessment-d6e776ec-61df-44a1-9e5e-09a8fbd22f69.md 17 sha256:59e9f8488c90ad8119d68348b9d0402ff6d113c31a642205cfd6bfe558241872 in_scope
+INBOUND Records/Sources/claim-49ec75af-a965-48f8-b735-664b583981b2.md Records/Sources/evidence_assessment-d6e776ec-61df-44a1-9e5e-09a8fbd22f69.md 17 sha256:59e9f8488c90ad8119d68348b9d0402ff6d113c31a642205cfd6bfe558241872 in_scope
+INBOUND Records/Sources/source-c360f52e-c026-4934-89e6-43f1eda19459.md Records/Sources/source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c.md 17 sha256:bfc43c5ba4a8e09ecdcdf3f951e4cf3a198e68560eb24605c92c18e9136aecd2 in_scope
+INBOUND Records/Sources/source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c.md Records/Sources/claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2.md 17 sha256:440add5cac7fc14d1a41dd63dffa674806f2c373e868dea8693546784a3c5192 in_scope
+INBOUND Records/Sources/source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c.md Records/Sources/evidence_assessment-0e8daead-e685-45ae-b9dc-b3938b9768bd.md 17 sha256:440add5cac7fc14d1a41dd63dffa674806f2c373e868dea8693546784a3c5192 in_scope
+INBOUND Records/Sources/claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2.md Records/Sources/evidence_assessment-0e8daead-e685-45ae-b9dc-b3938b9768bd.md 17 sha256:889ae473a4f81c87fd4d53b21a3da56710d39ce7cf336e0954358cc57fad5dce in_scope
+INBOUND Records/Sources/claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2.md Records/Sources/evidence_assessment-0e8daead-e685-45ae-b9dc-b3938b9768bd.md 17 sha256:889ae473a4f81c87fd4d53b21a3da56710d39ce7cf336e0954358cc57fad5dce in_scope
+GIT ["54c665de834d17ef08a2bfafd5c1e65f18d7a154", "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"] INVENTORY_SHA256 d2b22f56fcfad9b2f32db44625e4dec99594b5c2b0ed7235d4997364fd9b6935 MARKDOWN_COUNT 408 INBOUND_COUNT 20
+DIEBOLD Records/Sources/source-61c4cd58-1522-479c-920b-5dc6af4b521d.md return= true needed_target= Sources/Diebold Mariano 1995.md
+DIEBOLD Records/Sources/source_revision-7210465c-52ae-4268-b749-325e1b0cf970.md return= true needed_target= Sources/Diebold Mariano 1995.md
+DIEBOLD Records/Sources/claim-e718aae5-27a3-4cca-9e83-0eda8c925722.md return= true needed_target= Sources/Diebold Mariano 1995.md
+DIEBOLD Records/Sources/evidence_assessment-578fca2a-5426-4949-a4e8-406c108512af.md return= true needed_target= Sources/Diebold Mariano 1995.md
+PRE  | Records/Sources/source-19c8905b-355f-42c6-ab91-046023cc4fdb.md | Sources/Davis Fuenzalida Taylor 2019.md | dbbc8dc6302c39633643c1e5c943d5f7224ddaa18cbe21587914902e4ba7a6b1 | sha256:f2486486f2c67d177f4cf0812636071234beecde1f3817a4d02031eda5eac8f5
+PRE  | Records/Sources/source-40d58f06-c0bb-4431-9446-ce3b4cd5f088.md | Sources/Fisman Hamao Wang 2014.md | f1bd5d049844548c0b3521bc7c6d032ccc34b6764b09f5aa582cf36fe99a4f24 | sha256:f0ab4fe0ca6354fa403c9ae8185cc6847fcc086a3e1cd9bf9b66edb2c42b6c49
+PRE  | Records/Sources/source-c360f52e-c026-4934-89e6-43f1eda19459.md | Sources/Moreira Muir 2017.md | cf5cc248b953540df69bca7537a5f0acba9a1d22359bf0888e1d05a44cb55be7 | sha256:bfc43c5ba4a8e09ecdcdf3f951e4cf3a198e68560eb24605c92c18e9136aecd2
+PRE  | Records/Sources/source-dd790fac-6a8a-4d5d-9bdd-134a68e2c5fc.md | Sources/Harvey Liu Zhu 2016.md | 414b75d93ccbcd9c1bca02385c00a3b3d05ef0fcab015ded972d366988f3e208 | sha256:2f3fd225d9b0a56777e226217c84021760ebcd98481f6777aff56205ee09e6a5
+PRE  | Records/Sources/source_revision-0f632faf-f200-4698-95bb-53f96038beb9.md | Sources/Fisman Hamao Wang 2014.md | 026e89fdf7435aff7ec8c1a1466e3b9b0dacea25513142427a126ab5c1676538 | sha256:9a902ae6e4d3b1ec94ab3b1fd809ec589ca8a61221096b39d3b1b48a97176cf5
+PRE  | Records/Sources/source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3.md | Sources/Harvey Liu Zhu 2016.md | 77f403d81b981f2f3c5d02f6960d65db1fbef0afcc856fd2a7f786641f239cbe | sha256:3be17c627202cb03c1bdef0adddb927ccb4c2fe4650b6f1ea82f71a110b20761
+PRE  | Records/Sources/source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a.md | Sources/Davis Fuenzalida Taylor 2019.md | fc1726659b0f4e25a423c3e19f3d27b5af92a8537827e85fc87d8867e4614d00 | sha256:911651ad6679fc975894efd1b3967e68d206f7dbae3822c67070a9eaeb8c9a42
+PRE  | Records/Sources/source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c.md | Sources/Moreira Muir 2017.md | 8fbd721423cc5eead8ccb7193d8d593c6054b96a595a9f46376c1d7166d14c6e | sha256:440add5cac7fc14d1a41dd63dffa674806f2c373e868dea8693546784a3c5192
+PRE  | Records/Sources/claim-3134cd3d-a026-4224-ac45-2247c7077777.md | Sources/Fisman Hamao Wang 2014.md | a8febd3c7269f48b90474746930a1320b51a577f7ff2f1889788b8b0dcaaef83 | sha256:d6a653cfe69c4cdd50f63ccc579cdc2a80792e71498ff2122e749855c690a267
+PRE  | Records/Sources/claim-49ec75af-a965-48f8-b735-664b583981b2.md | Sources/Harvey Liu Zhu 2016.md | d0c8f6e4ef70be73f3e2352713143c4da168f613a16f05283c7cc64aa34607f3 | sha256:59e9f8488c90ad8119d68348b9d0402ff6d113c31a642205cfd6bfe558241872
+PRE  | Records/Sources/claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2.md | Sources/Moreira Muir 2017.md | f4ac7ae9b0072b9104cd51d173c55c60dec755f9e6ae858f9f5b6fa4465d41ad | sha256:889ae473a4f81c87fd4d53b21a3da56710d39ce7cf336e0954358cc57fad5dce
+PRE  | Records/Sources/claim-facd2f03-bb83-472c-a128-8c94192a064e.md | Sources/Davis Fuenzalida Taylor 2019.md | 0c480e20acce7c75ea944597cbf3c650fb138b5c432cc5fb11c75e6a6597bf11 | sha256:981a2c2dc628fdf436a1747d8105c44f05d5dadaff61913d01c97625910fad66
+PRE  | Records/Sources/evidence_assessment-0e8daead-e685-45ae-b9dc-b3938b9768bd.md | Sources/Moreira Muir 2017.md | 3c0c6bf09542fadb6400b99dd6c8375b83aabe505d3a4816b282d3d75678bbd7 | sha256:299a86cbd03782b1008e9ec996a146456e97c25d4d687f5a50c9073f60e92f8f
+PRE  | Records/Sources/evidence_assessment-1a8b32e7-4876-4ae3-96f3-c813bb813adf.md | Sources/Fisman Hamao Wang 2014.md | 6ff640faf65ecf08c6dc421e380fb82ac7782dd7a445e00f02d3b97389149013 | sha256:1dab9b99ccc584ed4eafadf9f42d0d480d0e051ff02fbedd1df4198a013ba9ed
+PRE  | Records/Sources/evidence_assessment-5408eeac-6fce-4c63-b1cb-d8be3888796d.md | Sources/Davis Fuenzalida Taylor 2019.md | df8dda828f03cba2e066a4df91bfa840f3509e9f2058b6bffb2f13ee02aeab3a | sha256:2217ee8c164a39e6974b4d460ddd0c3199bc6dd0a148066a705a2f3b81c5a11b
+PRE  | Records/Sources/evidence_assessment-d6e776ec-61df-44a1-9e5e-09a8fbd22f69.md | Sources/Harvey Liu Zhu 2016.md | f99817acb70e14d628a4e4add8f31c74aad774ca7a593deb9c15de4683c666bb | sha256:e4bce8fba9947c7765e552d097b1da6c343eb4f1e092cc82025d94b15a064811
+PRE  | index.md | Sources/Bacry Mastromatteo Muzy 2015.md | 847b1d0930cc89735198730a592b6edf6ac6317bf2c313a98743143e5bd5ea3d | -
+ROW 279 Sources/Athey Imbens 2017.md migrated split
+ROW 280 Sources/Bacry Mastromatteo Muzy 2015.md migrated split
+ROW 281 Sources/Carr Lopez de Prado 2014.md migrated split
+ROW 282 Sources/Cboe VIX methodology and data.md pending split
+ROW 283 Sources/Cross-market reference prices and public market data.md pending split
+ROW 284 Sources/Davis Fuenzalida Taylor 2019.md pending split
+ROW 285 Sources/Diebold Mariano 1995.md migrated split
+ROW 286 Sources/Financial ML field notes.md pending merge
+ROW 287 Sources/Fisman Hamao Wang 2014.md pending split
+ROW 288 Sources/Forecasting Principles and Practice.md pending split
+ROW 289 Sources/Global macro and national statistics sources.md pending split
+ROW 290 Sources/Harvey Liu Zhu 2016.md migrated split
+ROW 291 Sources/Hawkes processes lead.md pending retain
+ROW 292 Sources/LSE data SDK.md pending split
+ROW 293 Sources/Miyato Dai Goodfellow 2017.md pending split
+ROW 294 Sources/Moreira Muir 2017.md pending split
+ROW 295 Sources/Novy-Marx 2015.md migrated split
+ROW 296 Sources/Obizhaeva Wang 2005.md pending split
+ROW 297 Sources/Official alternative-data sources.md pending split
+ROW 298 Sources/Official satellite, transport and activity datasets.md pending split
+ROW 299 Sources/Rolnick et al 2019.md pending split
+DONE audit index, HEAD and inventory guards stable

@@ -259,3 +259,179 @@ Implemented all six changes. [Vault report](Research/Research/Strategy%20engine%
 ## 2026-12-26T00:32:38.873763+01:00 Passive benchmark verification
 
 Passing groups out of 16 each in seed_round_01 and walk_forward_v3 respectively were [0, 0]. See market_data/{round}/summary.csv and runs.csv. All 18 tests passed. The new post-selection gate requires at least three of five seeds to gain over 0.50 percentage points more than cash, the same-direction passive position and long SPY. Shorts must also clear short SPY. The margin is a judgment call. Next check exposure-matched returns and missing minutes before reconsidering candidates.
+
+
+## 2026-12-26T09:39:05.934328+00:00 - Parameter expansion before Seed Round 2
+
+[V4 parameter reference](Research/Research/Strategy%20parameter%20reference.md) and [commands](ENGINE.md). Consulted the referenced Python strategy discussion, project plan and validation notes. Implemented configurable features, cross-market timing, book inputs, causal filters, forecasts, Rust multi-bar fills, separate training objectives and rolling passive gates. 29 Python tests, 7 Rust tests and strict Clippy passed. Fixed one-bar rules matched V3 across four instruments and both directions. Synthetic cash and trading paths checked. The components plan expanded to 12 specifications without launching a round. Seed Round 2 remains pending. Next verify external data and V4 performance within Nov 2020 through Nov 2021.
+
+
+## 2026-12-26T10:05:26.555258+00:00 - Pre-seed V5 implementation and evidence
+
+[V5 runbook](ENGINE_V5.md), [vault record](Research/Research/Pre-seed%20engine%20validation.md) and [diagnostics](market_data/pre_seed_02). Added native Rust batches, rolling filters and neural training, adaptive proposals, conditional inference, intraday folds, replay and input validators. Fixed the first report label collision and strict Clippy warnings. 40 Python and 7 Rust tests passed. One million synthetic screens took 4.572 seconds median and 1,000 full synthetic proposals took 8.45 seconds. All 281 FX daily sessions matched, with 19,903,869 quotes inspected. No Round 1 market rejected the cash null at 5% in either global test. No Seed Round 2 run. Next, resolve missing release clocks, options, depth and fills before using those inputs, account for sparse bars, and register the search budget within November 2020 through November 2021.
+
+
+## 2026-12-26T10:38:09.260472+00:00 - Seed Round 02 complete
+
+[Round 02](market_data/seed_round_02/report.md) and [audit](market_data/seed_round_02/audit.json). Verified 1,024,000 BTC/ETH specifications, 5,120,000 rolling training scores, 6,000 second-stage proposals and 40 paths. Two BTC short random seeds passed individually. No group passed. All 40 Python tests passed. Next review signal duplication and exposure before changing search assumptions.
+
+## 2026-12-26T11:49:33.313302+01:00 - Pre-Round 03 review
+
+Implemented exposure_search.py and the behavior and supervisor audits. Verified 400,524 schedules and 526,389 fill paths across 1,024,000 configurations, 44 tests passed. See market_data/pre_seed_03/tables.md and Research/Research/Neural supervisor diagnosis after Seed Round 02.md. Freeze the next comparison before launch. No reliable neural advantage.
+
+## 2026-12-26T11:57:10.0196713+01:00 - Initial screening mandate
+
+User clarified the objective in [[Strategy engine development]]. Stop optimization. Retain a collection of promising hypotheses for later statistical validation. This supersedes the earlier next comparison plan. Engine and prior results unchanged. Await user direction before Round 3.
+
+## 2026-12-26T12:32:49.6716478+01:00 - Round 3 complete
+
+Round 3 evaluated 15,116,544 fixed rules and found 15,093,112 distinct signed paths. The first audit reached an unfinished file. After completion audit_round03.py verified all IDs and flags and replayed all 903 retained paths in market_data/round_03/review.csv. See [[Round 03 screening]]. No optimization or independent validation. Next register selection-aware tests before further evaluation.
+
+## 2026-12-26T12:41:19.9508517+01:00 - Probability diagnostics
+
+[[Round 03 probability forecasts]] scored 15,116,544 rules with unchanged trades and retention. Verified all 903 original rows, output hashes and 26 tests. See market_data/round_03_forecasts/summary.csv. Neural Brier 0.251269 versus historical 0.251184 across 1,049 instrument sessions. No demonstrated gain. Keep diagnostics separate from selection and register dependence-aware comparisons next.
+
+## 2026-12-26T12:49:04.3847578+01:00 - Seed 4 complete
+
+[[Seed Round 04]] completed 100,000,000 signed paths, 34,244,999 passes and 3,744 retained rules. audit_seed04.py replayed the retained set and checked the ledgers in market_data/seed_04. All 26 targeted tests passed. Reused session forecasts showed no pooled gain. No optimization or independent validation. Next register selection-aware comparisons with matched exposure.
+
+## 2026-12-26T13:05:30.0002797+01:00 - Seed 5 complete
+
+[[Seed Round 05]] screened 100 billion configurations across 8 frames with neural sizing. 86,462,554,908 distinct signed schedules and 747 retained replays. See market_data/seed_05/frames.csv and quality.csv. All 30 tests passed. Incomplete bars and fractional order sizes limit interpretation. Next check executable sizes, data gaps and matched fixed-size controls before statistical testing.
+
+## 2026-12-26T13:16:16.3808085+01:00 - Timeframe retirement and sizing audit
+
+[[Pre Round 6 review]] retired 1m and 5m across dates. Deleted 104 derived files, checked 199 surviving Seed 5 hashes, loaded 24 remaining inputs and passed 35 tests. market_data/pre_seed_06/sizing.csv shows neural sizing exceeded historical-frequency sizing in 20/48 groups. Check incomplete bars and executable sizing before new screening. Round 6 idle.
+
+## 2026-12-26T13:34:52.3494618+01:00 - Sequential screening implementation
+
+[[Sequential screening engine]] implements all eight pre-Round 6 changes and a neural net payoff distribution. Checked 24 series and 50 tests. The fixed 14-day fixture in market_data/pre_seed_06/engine_check/check_2 produced 101 trades and 85 scored outcomes. Seven series have no clean origins. Reconcile coverage, lot constraints and book data before any registered comparison. No optimization or Round 6 launch.
+
+## 2026-12-26T13:50:19.1964197+01:00 - Sequential readiness benchmark
+
+[[Round 6 readiness]] restored clean origins in six of seven blocked series and isolated weekly EURUSD. The fixed serial workload took 101.43s for 24 replays. 4,144 of 4,165 trades passed the offline size/reference audit with 21 uncertain crypto trades. All 55 tests passed. See market_data/pre_seed_06/timing_a/readiness.csv. Next register a workload budget and address remaining quote and order limits. No performance tuning or Round 6 launch.
+
+## 2026-12-26T14:06:24.7837818+01:00 - Batch replay capacity
+
+[[Batch replay efficiency]] records the shared forecast cache, compiled per-schedule risk replay and resumable archive. All 62 tests passed. The 24 reference cells matched across 4,165 trades, plus the hourly portfolio check. See market_data/pre_seed_06/batch/capacity.csv and ENGINE.md. Synthetic mixed throughput projects to 179 million individual evaluations per day at 70% availability. Distinct strategy counts remain unknown. Next declare the causal families, check duplicates and measure their actual load. No strategy optimization or Round 6 launch.
+
+## 2026-12-26T14:15:57+01:00 - Rust batch replay
+
+Combined voting and replay in Rust. All 63 tests passed and 525,569 synthetic rows matched the original 24-cell hashes. Equal-mix throughput rose from 2,970 to 11,129 evaluations/s. Larger batches across 23 eligible cells reached 28,669/s. BTC daily sustained 207,335/s. The mixed 200,000/s target remains open. See [[Batch replay efficiency]], ENGINE.md and market_data/pre_seed_06/batch/fused_stress_v1/timing.json. Next profile BTC and ETH 30m and measure parallel shard scaling. No strategy changes or Round 6 launch.
+
+## 2026-12-26T14:29:00+01:00 - Rust venue cap and worker measurements
+
+Rust v2 uses signed masks and checks when a venue cap fixes size. All 64 tests passed. Original 525,569 rows matched. On 23 eligible cells, 1,507,328 synthetic evaluations matched across both worker counts and the archive. Measured 94,018/s including writes and 148,736/s loaded with two workers. BTC daily sustained 278,135/s. The mixed 200,000/s target remains open. See [[Batch replay efficiency]] and market_data/pre_seed_06/batch/workers_20261226_142819.csv. Next reduce archive overhead and test additional physical cores. Round 6 remains paused.
+
+## 2026-12-26T14:38:00+01:00 - Vectorized replay and independent ranges
+
+Target raised to one million mixed individual evaluations/s. Rust v6 with AVX2 and contiguous writes reached 112,157/s including archive writes and 168,874/s loaded. EURUSD daily alone exceeded one million loaded twice. Portfolio throughput fell to 873/s. All 65 tests passed and 1,507,328 rows matched v2 and both worker counts. See [[Batch replay efficiency]], ENGINE.md and market_data/pre_seed_06/batch/workers_20261226_143437.csv. Next benchmark independent ranges on additional hardware. Partitioning was tested locally. No strategy changes or Round 6 launch.
+
+## 2026-12-26T14:46:55.300407+01:00 - Round 6 completed
+
+[[Seed Round 06]] screened 124 fixed policies and cash across 23 eligible cells with three matched sizing controls. All 11,500 replays reconciled. The console-only fix reproduced the original ledger hash. Of 192 distinct passes, 160 require review and 32 had no audit flags. Eight unflagged paths also met the diversity rule. See market_data/seed_06/review.csv, registration.json and ledger.csv. Weekly EURUSD remains blocked. No rankings or tuning. Next investigate flagged trades and pre-register statistical tests accounting for correlated trials.
+
+## 2026-12-26T14:59:43.149011+01:00 - Round 7 parameter inventory
+
+[[Round 7 parameter catalogue]] and round07_catalogue.json agree on 714 named items in 58 families. Checked price and clock inputs support 366 feature candidates, with 71 more requiring local preparation. The other entries cover quality, model outputs, rules, controls, diagnostics and restricted context. Verified local fields and links. Next specify feature timing and invalid-value masks. No reduction or screening run.
+
+## 2026-12-26T15:16:55.731569+01:00 - Round 7 features and input preparation
+
+[[Round 7 feature implementation]] covers 366 features, 65,362,769 finite values at 190,370 eligible opens and reconciled private source inputs for the next 71. See market_data/pre_seed_07/features/coverage.csv, raw_audit.json and ENGINE.md. Four integration and 65 existing regression tests passed. Weekly EURUSD remains blocked. Review assumptions and masks before any reduction. No new rule search, neural training, tuning or strategy replay round.
+
+## 2026-12-26T15:39:35+01:00 - Round 7 reduction
+
+[[Round 7 reduction]] records 437 implemented features including 71 in features07_flow.py. Nine flow and reduction tests passed. For the chosen 37-state definition, projection.json and witness.csv in market_data/pre_seed_07/reduction establish 34,359,738,368 combined histories. The separate probe audit (audit.json and summary.csv) retained 7,951 similarity representatives from 10,104 active paths. Median net -0.259%, Sharpe -0.67, drawdown 0.920%, 369.5 trades, PF 0.871 and 957 cash decisions with one adverse tick per fill plus fees. Review 9,234 flagged paths and the state map before any broader screen. Independence remains unverified. No ranking or trillion run.
+
+## 2026-12-26T15:02:02.159Z - Five-year US stock and index acquisition
+
+See NASDAQ.md and market_data/composite/status.json. Verified all 60 monthly hashes and reconciled monthly counts via nasdaq_verify.py. 585,066,358 regular minutes across 7,522 Nasdaq candidate symbols. Historical membership remains unverified. SPX has 487,922 minutes, IXIC only 1,256 daily bars. Next obtain public Composite minute history and effective membership dates. No engine evaluation.
+
+## 2026-12-26T18:08:50+01:00 - Round 7 execution review
+
+[[Round 7 reduction]] accounts for all 9,234 original flags. See market_data/pre_seed_07/quality/report.json. Fixed lot compatibility and zero-print execution with quality07.py and replay07.py. Six tests passed including 22,905 signed schedules and revised witnesses. Across 10,100 active paths, zero exit failures and 9,213 paths with data flags. Median net -0.257%, Sharpe -0.669, drawdown 0.917%, 369 trades, PF 0.872 and 957 cash decisions, one adverse tick per fill plus fees. Original forecasts and archives preserved. Next reconcile outstanding feed gaps independently. Broad screen paused.
+
+## 2026-12-26T19:28:35+01:00 - Round 7 source reconciliation
+
+[[Round 7 gap reconciliation]] supersedes the earlier crypto zero-print assumption. Verified 10 transaction-backed quarter-hour corrections recovering 58,525 trades. Compared 139 FX hours and 101 Apple minutes. Apple price bases still differ. Rebuilt 12 neural tapes and 437 features for 23 cells. Use ReconciledReplay07 and market_data/pre_seed_07/reconcile/replay.json. Three tests passed. Across 22,905 diagnostics there were 10,098 active histories, 9,229 with review flags and zero invalid exits. Median net -0.257%, Sharpe -0.663, drawdown 0.917%, 370 trades, PF 0.872 and 957 cash decisions, one adverse tick per fill plus fees. Next review price conventions and market interruptions before any broader screen. No Round 7 launch.
+
+## 2026-12-26T19:36:26+01:00 - Price basis and interruption attribution
+
+[[Round 7 interruption audit]] explains Apple dividend-basis shifts with 0.57 bp median absolute residual over 102,175 minutes. Keep 101 uncertain timestamps quarantined. Confirmed nine Binance interruptions and corrected one ETH 15m false partial. See market_data/pre_seed_07/reconcile/attribution.json. Seven tests passed. Replayed 22,905 diagnostics and matched all 10,098 active histories. Flags cover 7,100 venue, 2,065 source and 64 quote paths. Median net -0.257%, Sharpe -0.663, drawdown 0.917%, 370 trades, PF 0.872 and 957 cash decisions, one adverse tick per fill plus fees. Next review the state map and refresh dependence groups before broader screening. Round 7 paused.
+
+
+## 2026-12-26T20:20:49+01:00 - Corrected state map and dependence audit
+
+[[Round 7 reduction]] verified 190,360 opens, 35 observed states and 2^35 combined histories. dependence07.py matched all 10,098 active paths. See market_data/pre_seed_07/reconcile/dependence/report.json. 9,010 supported paths yielded 6,866 correlation anchors, 1,088 sparse paths stayed ungrouped. 7,946 nested representatives. No independence claim. All 15 tests passed. Unchanged medians across active diagnostics were net -0.257%, Sharpe -0.663, drawdown 0.917%, 370 trades, PF 0.872 and 957 cash decisions. One adverse tick per fill plus per-side fees of 1 bp AAPL, 10 bp crypto and 0.35 bp FX. Keep 101 Apple timestamps quarantined. Next document cross-cell dependence handling and benchmarks before evaluation. Round 7 paused.
+
+
+## 2026-12-26T20:24:20+01:00 - Cross-cell dependence
+
+[[Round 7 reduction]] examined 36,792,116 cross-cell pairs on 395 corrected UTC days. No full-window absolute correlation reached 0.90. Pooled participation ratio 8.03 versus 33.27 with cross blocks zeroed, 7.97 excluding flagged dates. Sparse paths remain outside the test. See market_data/pre_seed_07/reconcile/dependence/cross_cell/report.json and cross_cell07.py. All 13 tests passed. No new trades or performance estimates. Next pre-register benchmarks, synchronized block inference and selection controls. Round 7 paused.
+
+
+## 2026-12-26T20:28:06+01:00 - Round 7 methods registration v1
+
+[[Round 7 inference registration]] freezes 9,999 shared circular draws per length (14 days primary, 7 and 28 sensitivity), cash, passive long and fixed-sizing comparisons, one-sided familywise maxT at 5%. Private market_data/pre_seed_07/inference_v1/registration.json verified against inference07.sha256 in a fresh process. Three synthetic tests passed. Reused development data only. No new performance estimates or Round 7 launch. Next bind the exact run manifest and budget before replay.
+
+
+## 2026-12-26T21:04:39+01:00 - Round 7 execution design v1
+
+[[Round 7 execution plan]] binds 4,096 complementary sampled state tables and 2,622 feature rules to 23 corrected cells, 154,514 planned trials, 463,542 contrasts and 621 shards. Caps are 24 active hours, two workers, 3 GiB memory and 8 GiB additional storage with 10 GiB free reserve. See market_data/pre_seed_07/run_v1/manifest.json and round07_run.sha256. Fresh verification reproduced all tables and receipt. Seven tests passed. No strategy replay or new performance estimates. Round 7 paused. Next implement and verify the bounded driver and complete-family checks.
+
+
+## 2026-12-26T21:41:20+01:00 - Round 7 driver verification
+
+[[Round 7 driver verification]] records the pinned round07_driver.py build, native accounting, Windows limits, atomic recovery and complete-family maxT. All 15 synthetic and design tests passed. Driver verification reproduced both frozen receipts. No production namespace, replay or new performance estimates. All 23 corrected passive windows contain review flags, so v1 cannot yield a favorable diagnostic. Keep Round 7 paused. Next decide whether the descriptive output alone warrants the run. Preserve frozen rules and evidence.
+
+
+## 2026-12-26T21:44:52+01:00 - Passive benchmark quality review
+
+[[Round 7 driver verification]] separates 992 flagged hold bars from 145 flagged daily mark bars and zero flagged planned fill bars. Eight cells lack 34 expected closing observations across 11 UTC dates. Daily mark counts independently matched all 23 clocks. See review_veto07.py and market_data/pre_seed_07/reconcile/veto_review/report.json. The v1 veto prevents favorable labels while finite stale marks can still enter family maxima. Keep v1 intact and Round 7 paused. Next reconcile missing marks and define any amendment prospectively. No trading or performance evaluation.
+
+
+## 2026-12-26T22:05:07+01:00 - Closing observation reconciliation
+
+[[Round 7 driver verification]] reconciles 34 occurrences to 13 distinct minutes across 11 dates. AAPL has six missing and one conflicting primary minutes. Four EURUSD hours matched 4,809 direct ticks, two Christmas hours had inactive candles on both sides. No unique primary endpoints recovered. Four tests passed. See market_data/pre_seed_07/reconcile/veto_review/endpoints/report.json. All v1 receipts verified, no trading, registration change or price substitution. Round 7 paused. Next specify handling of unavailable marks for prospective review.
+
+
+## 2026-12-26T22:18:57+01:00 - Round 7 v1 launched
+
+User authorized execution under the existing frozen design after the endpoint review. Verified the first three replay markers under market_data/pre_seed_07/execution with the round07_run.sha256 digest. [[Round 7 driver verification]] remains binding. All passive holds trigger review and 34 unavailable mark occurrences limit interpretation across the family. Descriptive screening only. No new registration, tuning, ranking or selection. Next verify all replay and null shards before reporting.
+
+
+## 2026-12-26T22:45:53+01:00 - Round 7 v1 completed
+
+[[Round 7 results]] records 154,514 trials, 621 replay and 1,863 null shards in 1,590.969 seconds. round07_report.py verified all checkpoints, daily returns, zero exit failures, pooled maxima and adjusted p-values. Active neural medians were net -0.0632%, Sharpe -0.440, drawdown 0.6326%, 75 trades, PF 0.808 and 527 cash decisions with one adverse tick per fill and registered fees. Zero trials met all nine statistical checks. All passive holds flagged and 34 unresolved mark occurrences affect interpretation. Descriptive only. Archive preserved. Next address mark provenance prospectively before further inference.
+
+
+## 2026-12-26T23:14:21+01:00 - Faster Round 7 replay verified
+
+[[Batch replay efficiency]] records 772.140 seconds versus 1,590.969 seconds for the complete workload. Native accounting and exact schedule reuse cut replay time. Splitting bootstrap draws was slightly slower. round07_speed_report.py matched all 2,508 private payloads byte for byte. Nineteen tests passed. [[Round 7 results]] and limitations remain unchanged, including active neural medians of -0.0632% net, -0.440 Sharpe, 0.6326% drawdown, 75 trades, 0.808 PF and 527 cash decisions with one adverse tick per fill and registered fees. Original driver and archives preserved. Next focus performance work on the bootstrap.
+
+
+## 2026-12-26T23:43:50+01:00 - Bootstrap acceleration verified
+
+[[Batch replay efficiency]] records 205.91 seconds across three checkpoint intervals versus 354.45 original and 365.28 split-draw seconds. round07_block_bench.py matched all 1,863 null shards and family bytes against v1, with separate direct comparison to fast_v1. All 24 tests passed. No new strategy replay or change to [[Round 7 results]], costs, vetoes or unresolved mark limitations. Use the verified reducer for future engineering integration and retest after changes to BLAS or hardware.
+
+
+## 2026-12-26T23:54:28+01:00 - Combined Round 7 timing and parity
+
+[[Batch replay efficiency]] records 553.00 seconds versus 1,590.969 seconds originally, including both optimized stages. round07_combined.py compared 2,508 result payloads directly with the frozen archive in 15.547 additional seconds. All matched. [[Round 7 results]] remain descriptive with the same missing-mark and veto limits. Active neural medians remain -0.0632% net, -0.440 Sharpe, 0.6326% drawdown, 75 trades, 0.808 PF and 527 cash decisions after one adverse tick per fill and registered fees. Preserve receipts and use this timing as a baseline for future engineering comparisons.
+
+
+## 2026-12-27T00:20:39+01:00 - Round 7 one-second feasibility
+
+[[Batch replay efficiency]] records two fresh runs, 578.797 and 541.234 seconds. Both matched all 2,508 archived payloads and 31 tests passed. One-second fresh target unmet. Reading the checked family with round07_cached.py took a median 0.253 seconds over ten launches. [[Round 7 results]] remain descriptive with the same missing-mark and veto limits. Active neural medians remain -0.0632% net, -0.440 Sharpe, 0.6326% drawdown, 75 trades, 0.808 PF and 527 cash decisions after one adverse tick per fill and registered fees. Preserve receipts. Any future hardware or algorithm benchmark must retain full workload parity.
+
+## 2026-12-27T00:31:05.1630640+01:00 - Round 8 completed
+
+[[Round 8 results]] records 100,000 two-feature strategies across 23 cells in 331.906 seconds. See ENGINE.md, round08.sha256 and market_data/pre_seed_08. All 30 tests passed. round08_report.py verified all signals, returns, exits, pooled maxima and adjusted values. Active neural medians across 37,156 trials were net -0.0812%, Sharpe -0.749, drawdown 0.4052%, 86 trades, PF 0.765 and 1,574 cash decisions with one adverse tick per fill and per-side fees of 1 bp AAPL, 10 bp crypto and 0.35 bp FX. Zero passed all nine checks. All passive holds flagged and 34 unresolved mark occurrences remain. Descriptive only. Resolve mark provenance before validation.
+
+## 2026-12-27T01:12:42.9299202+01:00 - Round 9 completed
+
+[[Round 9 results]] records 1,000,000 signed three-feature rules across 23 cells in 1,996.906 seconds. See ENGINE.md, round09.sha256 and market_data/pre_seed_09. Three new tests passed. round09_report.py verified all signals, compounded returns, exits, pooled maxima and adjusted values. The 275,466 active neural trials produced 245,933 distinct active histories. Medians were net -0.0517%, Sharpe -0.789, drawdown 0.2121%, 46 trades, PF 0.736 and 2,273 cash decisions with one adverse tick per fill and per-side fees of 1 bp AAPL, 10 bp crypto and 0.35 bp FX. Zero passed all nine checks. All passive holds flagged and 34 unresolved mark occurrences remain. Descriptive only. Resolve mark provenance before validation.
+
+## 2026-12-27T16:43:59.7126602+01:00 - Round 10 completed
+
+[[Round 10 results]] records 10,000,000 new signed three-feature rules across 23 cells in 15,255.844 seconds. See ENGINE.md, round10.sha256 and market_data/pre_seed_10/audit_01.log. Five tests passed. round10_report.py verified all signals, compounded returns, exits, pooled maxima and adjusted values. The 2,756,534 active neural trials produced 2,309,513 distinct active histories. Medians were net -0.0512%, Sharpe -0.786, drawdown 0.2108%, 46 trades, PF 0.736 and 2,275 cash decisions with one adverse tick per fill and per-side fees of 1 bp AAPL, 10 bp crypto and 0.35 bp FX. Zero passed all nine checks. All passive holds flagged and 34 unresolved mark occurrences remain. Descriptive only. Resolve mark provenance before validation.

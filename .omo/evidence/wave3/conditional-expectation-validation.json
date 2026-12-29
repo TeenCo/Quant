@@ -1,0 +1,18 @@
+{
+  "schema_version": "1",
+  "audit_root": "Research",
+  "requested_paths": [
+    "Research/Records/Mathematics"
+  ],
+  "safety_scope": "global",
+  "records": [],
+  "diagnostics": [
+    {
+      "path": "C:\\Users\\Dell\\Desktop\\Quant\\Research\\Records\\Mathematics",
+      "record_id": "",
+      "field": "paths",
+      "message": "audit path must exist within root; escaping paths are forbidden"
+    }
+  ],
+  "valid": false
+}

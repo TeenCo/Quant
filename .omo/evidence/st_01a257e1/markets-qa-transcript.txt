@@ -1,0 +1,67 @@
+BASELINE MISSING Markets/Fixed Income/Bond duration curve and credit decomposition.md -> Records/Markets/Fixed Income/concept-e73a96f8-c2cb-4477-833a-553c0f702d35.md
+BASELINE MISSING Markets/Fixed Income/Bond duration curve and credit decomposition.md -> Records/Markets/Fixed Income/hypothesis-f7d591e0-adbc-4f62-ba5a-8d509880e48f.md
+BASELINE MISSING Markets/Fixed Income/Bond duration curve and credit decomposition.md -> Records/Markets/Fixed Income/method-8efe65a8-17e5-4f8a-b002-4206a7e245c5.md
+BASELINE MISSING Markets/Fixed Income/Fixed Income.md -> Markets/Fixed Income/Bond duration curve and credit decomposition.md
+BASELINE MISSING Markets/Forex/Forex.md -> Markets/Forex/FX carry and forward parity.md
+BASELINE MISSING Markets/Futures/Futures.md -> Markets/Futures/Futures roll execution and curve carry.md
+BASELINE MISSING Markets/Options/Implied volatility, variance risk premium and VIX.md -> Records/Markets/Options/concept-d54b1af5-eefe-4695-8fee-cae16cd82816.md
+BASELINE MISSING Markets/Options/Implied volatility, variance risk premium and VIX.md -> Records/Markets/Options/hypothesis-f054b03c-5f70-45ac-b4b7-527c7d835dbc.md
+BASELINE MISSING Markets/Options/Implied volatility, variance risk premium and VIX.md -> Records/Markets/Options/method-a109fe38-ccf8-45b7-ab60-1a774f08747f.md
+BASELINE MISSING Markets/Options/Options.md -> Markets/Options/Volatility surface Greeks and event variance.md
+BASELINE MISSING Markets/Options/Volatility surface Greeks and event variance.md -> Records/Markets/Options/concept-b68d6f87-06dd-4e49-a962-505ca0712cbb.md
+BASELINE MISSING Markets/Options/Volatility surface Greeks and event variance.md -> Records/Markets/Options/hypothesis-38358c86-d2e9-492b-8361-a84a98274be0.md
+BASELINE MISSING Markets/Options/Volatility surface Greeks and event variance.md -> Records/Markets/Options/method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac.md
+BASELINE MISSING Records/Markets/Commodities/method-57c91a5f-44ae-426d-8af1-85469a325a66.md -> Markets/Commodities/Storage location inventory and curve mapping.md
+REPIN Records/Markets/Commodities/hypothesis-4ad8ba59-6b38-42ad-bd2f-3133950947f6.md method-57c91a5f-44ae-426d-8af1-85469a325a66@sha256:e0ff5f248c580577f9ab12def293c7bacff5c7fc6d4fdb13f94f3afd9a2bf170 -> method-57c91a5f-44ae-426d-8af1-85469a325a66@sha256:0d36a23a76b03c51ee2733e35a3c04beb83346d3973b47a490d5d3d231e58120
+REPIN Records/Markets/Fixed Income/hypothesis-f7d591e0-adbc-4f62-ba5a-8d509880e48f.md method-8efe65a8-17e5-4f8a-b002-4206a7e245c5@sha256:2e02df89a53b5b144cbcc0642e88c47cbbbdf2f3826057ed5c2b4eb7505d8f05 -> method-8efe65a8-17e5-4f8a-b002-4206a7e245c5@sha256:f9321b4fda0cd010cd25cc978892a8283e146b300bce0291ee0af8c8a1e39660
+REPIN Records/Markets/Options/hypothesis-38358c86-d2e9-492b-8361-a84a98274be0.md method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac@sha256:ad5aab5f625587bb7963e99e4f8fdcdafd8ea4e57c659ed66e14d9094b6e750d -> method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac@sha256:d5cc1cb41c6c108de480e3e9528662329ea8f6a34bd7cd3ab17fdae8b553a09f
+REPIN Records/Markets/Options/hypothesis-f054b03c-5f70-45ac-b4b7-527c7d835dbc.md method-a109fe38-ccf8-45b7-ab60-1a774f08747f@sha256:afe3413540516d5d5d3acf85a571ac741a53cb65d94a0554072358c975f54e20 -> method-a109fe38-ccf8-45b7-ab60-1a774f08747f@sha256:37f13adf321ab633dabf3fab7789f5649a90b4dbfd45d12280c262ac1be53d5d
+PAYLOAD 15 paths a2dc2fd1bdfbdfcb9f26e7455efdd73ec8f59473b5a7230a5187b54a82b76b89
+RUN ['C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe', '-B', 'C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\validate_llm_research_library.py', '--root', 'C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research', '--strict', '--report', 'C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\st_01a257e1\\markets-baseline-strict.json'] cwd= C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation
+EXIT 1  
+BASELINE 408 Markdown paths; 77 inventory rows missing plus 3 reason errors
+RUN C:\Users\Dell\AppData\Roaming\npm\node_modules\@openai\codex\node_modules\@openai\codex-win32-x64\vendor\x86_64-pc-windows-msvc\bin\codex.exe --codex-run-as-apply-patch argv[2]=exact UTF-8 text of markets-remediation.apply_patch cwd= C:\Users\Dell\AppData\Local\Temp\markets-patch-qa-92ltj1e4
+EXIT 0 Success. Updated the following files:
+M Research/Markets/Fixed Income/Bond duration curve and credit decomposition.md
+M Research/Markets/Fixed Income/Fixed Income.md
+M Research/Markets/Forex/Forex.md
+M Research/Markets/Futures/Futures.md
+M Research/Markets/Options/Implied volatility, variance risk premium and VIX.md
+M Research/Markets/Options/Options.md
+M Research/Markets/Options/Volatility surface Greeks and event variance.md
+M Research/Records/Markets/Commodities/hypothesis-4ad8ba59-6b38-42ad-bd2f-3133950947f6.md
+M Research/Records/Markets/Commodities/method-57c91a5f-44ae-426d-8af1-85469a325a66.md
+M Research/Records/Markets/Fixed Income/hypothesis-f7d591e0-adbc-4f62-ba5a-8d509880e48f.md
+M Research/Records/Markets/Fixed Income/method-8efe65a8-17e5-4f8a-b002-4206a7e245c5.md
+M Research/Records/Markets/Options/hypothesis-38358c86-d2e9-492b-8361-a84a98274be0.md
+M Research/Records/Markets/Options/hypothesis-f054b03c-5f70-45ac-b4b7-527c7d835dbc.md
+M Research/Records/Markets/Options/method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac.md
+M Research/Records/Markets/Options/method-a109fe38-ccf8-45b7-ab60-1a774f08747f.md 
+PATCHED ROUTE Markets/Fixed Income/Bond duration curve and credit decomposition.md -> Records/Markets/Fixed Income/concept-e73a96f8-c2cb-4477-833a-553c0f702d35.md
+PATCHED ROUTE Markets/Fixed Income/Bond duration curve and credit decomposition.md -> Records/Markets/Fixed Income/hypothesis-f7d591e0-adbc-4f62-ba5a-8d509880e48f.md
+PATCHED ROUTE Markets/Fixed Income/Bond duration curve and credit decomposition.md -> Records/Markets/Fixed Income/method-8efe65a8-17e5-4f8a-b002-4206a7e245c5.md
+PATCHED ROUTE Markets/Fixed Income/Fixed Income.md -> Markets/Fixed Income/Bond duration curve and credit decomposition.md
+PATCHED ROUTE Markets/Forex/Forex.md -> Markets/Forex/FX carry and forward parity.md
+PATCHED ROUTE Markets/Futures/Futures.md -> Markets/Futures/Futures roll execution and curve carry.md
+PATCHED ROUTE Markets/Options/Implied volatility, variance risk premium and VIX.md -> Records/Markets/Options/concept-d54b1af5-eefe-4695-8fee-cae16cd82816.md
+PATCHED ROUTE Markets/Options/Implied volatility, variance risk premium and VIX.md -> Records/Markets/Options/hypothesis-f054b03c-5f70-45ac-b4b7-527c7d835dbc.md
+PATCHED ROUTE Markets/Options/Implied volatility, variance risk premium and VIX.md -> Records/Markets/Options/method-a109fe38-ccf8-45b7-ab60-1a774f08747f.md
+PATCHED ROUTE Markets/Options/Options.md -> Markets/Options/Volatility surface Greeks and event variance.md
+PATCHED ROUTE Markets/Options/Volatility surface Greeks and event variance.md -> Records/Markets/Options/concept-b68d6f87-06dd-4e49-a962-505ca0712cbb.md
+PATCHED ROUTE Markets/Options/Volatility surface Greeks and event variance.md -> Records/Markets/Options/hypothesis-38358c86-d2e9-492b-8361-a84a98274be0.md
+PATCHED ROUTE Markets/Options/Volatility surface Greeks and event variance.md -> Records/Markets/Options/method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac.md
+PATCHED ROUTE Records/Markets/Commodities/method-57c91a5f-44ae-426d-8af1-85469a325a66.md -> Markets/Commodities/Storage location inventory and curve mapping.md
+ROUTE COVERAGE 88/88: 14 restored and 74 retained
+RUN ['C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe', '-B', 'C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\validate_llm_research_library.py', '--root', 'C:\\Users\\Dell\\AppData\\Local\\Temp\\markets-patch-qa-92ltj1e4\\Research', '--strict', '--report', 'C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\st_01a257e1\\markets-patched-strict.json'] cwd= C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation
+EXIT 1  
+STRICT DELTA 80 -> 77 diagnostics; no authored-record diagnostics; inventory gaps identical
+RUN ['C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe', '-B', 'C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\validate_llm_research_library.py', '--root', 'C:\\Users\\Dell\\AppData\\Local\\Temp\\markets-patch-qa-92ltj1e4\\Research', '--strict', '--report', 'C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\st_01a257e1\\markets-stale-control.json'] cwd= C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation
+EXIT 1  
+ADVERSARIAL STALE 4 exact stale uses pins rejected with fresh hypothesis hashes
+ADVERSARIAL DUPLICATE multiple reasons for field implementation_locator
+ADVERSARIAL EXISTING DESTINATION Markets/Options/Options.md has no route to Markets/Options/Volatility surface Greeks and event variance.md despite target existence
+ADVERSARIAL EXISTING SHORT LINK Markets/Options/Options.md resolves to Markets/Options/Implied volatility, variance risk premium and VIX.md
+RUN ['C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe', '-B', 'C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\validate_llm_research_library.py', '--root', 'C:\\Users\\Dell\\AppData\\Local\\Temp\\markets-patch-qa-92ltj1e4\\authored-only\\Research', '--strict', '--report', 'C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\st_01a257e1\\markets-authored-only-strict.json'] cwd= C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation
+EXIT 0  
+PROTECTED 408 candidate Markdown files byte-identical; CSV SHA-256 cdcaf3276bb8e5bbf444215f673e2ba06e0c2d27f53f87582666321fb1ca7dea
+MARKETS PATCH QA COMPLETED

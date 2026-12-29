@@ -1,0 +1,53 @@
+*** Begin Patch
+*** Update File: Research/index.md
+@@
+ ### Research and engineering
+ 
+ - [[Research workflow|Research workflow and experiment design]]
++- [[Research/Hypothesis and experiment record templates]]
++- [[Research/LLM research record templates]]
+ - [[Overfitting controls|Overfitting, multiple testing, and selection bias]]
+*** Update File: Research/Records/Engineering/concept-2f493933-1078-42d7-963e-4741d51770bc.md
+@@
+ record_type: "concept"
+-revision_id: "sha256:fbb95ce9b141aebb003e4469134c47219fcb8962f7502571c45a428c3cf5ec5c"
++revision_id: "sha256:593096789f184c40250f53d312831a9015a1ed7ab114ddd0fe3c499d8f0c3dfd"
+@@
+ # Rights-bounded manifest and replay lineage
+ 
++Split from [[Engineering/Manifests tracking security and licensing]].
++
+ ## Manifest boundary
+*** Update File: Research/Records/Engineering/method-03263739-58e7-42eb-add6-83af3543779b.md
+@@
+ record_type: "method"
+-revision_id: "sha256:95b5e8e62750703ac7c5178af136827518fbdb0c446c7095db21acbe1c25914c"
++revision_id: "sha256:3b9f9f7e68899ded011b0687a4c767ccd5f2398a4235ea88e9bfaff0e3666ffd"
+@@
+-relations: ["uses|concept-2f493933-1078-42d7-963e-4741d51770bc@sha256:fbb95ce9b141aebb003e4469134c47219fcb8962f7502571c45a428c3cf5ec5c"]
++relations: ["uses|concept-2f493933-1078-42d7-963e-4741d51770bc@sha256:593096789f184c40250f53d312831a9015a1ed7ab114ddd0fe3c499d8f0c3dfd"]
+*** Update File: Research/Records/Tools/dataset-1c0e462a-ce4e-405d-9e8f-37f1572cb14d.md
+@@
+ record_type: "dataset"
+-revision_id: "sha256:e91f1c6112f6256b5f7daba8bd153cae086798adbeb9e31c4bdd2197878c543b"
++revision_id: "sha256:edb9b15f9706b870aa967735dd606fbbc46a5d220637eab010e14cb2603eb78a"
+@@
+ ## Historical boundary
+ 
+-[[LSE daily series acquisition pilot]] is the actual note basename; the inventory rationale uses a dated link label that does not match that basename. Only its first pilot sections are used here. The subsequent batch sections are excluded. [[LSE catalog coverage review 2026-10-18]] and [[LSE bounded schema sample findings 2026-10-18]] supply context, not additional acquired rows or QC for this collection.
++This record was split from [[Tools/Run LSE daily series sync]]. Only the first sections of [[LSE daily series acquisition pilot]] document this collection. The subsequent batch sections are excluded. [[LSE catalog coverage review 2026-10-18]] and [[LSE bounded schema sample findings 2026-10-18]] supply context, not additional acquired rows or QC for this collection.
+*** Update File: Research/Data/Data dictionary and provenance card.md
+@@
+ | `publication_time` | First public release time | 2025-02-12 08:30:00 America/New_York |
+-| `receipt_time` | When collector received this vintage | 2025-02-12 08:30:02 UTC |
+-| `processing_time` | Feature became validated and usable | 2025-02-12 08:30:05 UTC |
+-| `decision_time` | Latest permitted feature cutoff | 2025-02-12 08:30:04 UTC |
++| `receipt_time` | When collector received this vintage | 2025-02-12 13:30:02 UTC |
++| `processing_time` | Feature became validated and usable | 2025-02-12 13:30:05 UTC |
++| `decision_time` | Latest permitted feature cutoff | 2025-02-12 13:30:04 UTC |
+ | `revision_id` | Exact observed vintage | release-2025-02-12-v1 |
+ 
++On this date, 08:30:00 in New York is 13:30:00 UTC. Receipt is two seconds after release, but this vintage is ineligible for the 13:30:04 UTC decision because the feature is not ready until 13:30:05 UTC.
++
+ For point-in-time use, the exact vintage is eligible only when its documented/publication and actual receipt clocks, plus required processing latency, establish feature-ready time no later than the decision cutoff. Do not collapse these six clocks (reference, event, publication, receipt, processing, decision) into a single timestamp. Record timezone and daylight-saving conversion explicitly. If a clock is unknown, retain that as an explicit limitation and block the dependent point-in-time gate.
+*** End Patch

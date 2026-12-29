@@ -1,0 +1,22 @@
+test_casefold_and_nfc_path_collision_is_reported (__main__.ResearchLibraryTests.test_casefold_and_nfc_path_collision_is_reported) ... ERROR
+
+======================================================================
+ERROR: test_casefold_and_nfc_path_collision_is_reported (__main__.ResearchLibraryTests.test_casefold_and_nfc_path_collision_is_reported)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation\Research\Tests\test_llm_research_library.py", line 489, in test_casefold_and_nfc_path_collision_is_reported
+    _, diagnostics = scan(self.root)
+                     ~~~~^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation\Research\Tools\validate_llm_research_library.py", line 113, in scan
+    collision_map[path_key(relative)].append(relative)
+                  ~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation\Research\Tools\llm_research_record_format.py", line 398, in path_key
+    return unicodedata.normalize("NFC", unicodedata.normalize("NFC", path).casefold())
+                                                                     ^^^^
+NameError: name 'path' is not defined. Did you mean: 'Path'?
+
+----------------------------------------------------------------------
+Ran 1 test in 0.027s
+
+FAILED (errors=1)
+exit_code=1

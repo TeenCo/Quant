@@ -1,0 +1,19 @@
+Invocation: PYTHONIOENCODING=utf-8 python -B C:/Users/Dell/Desktop/quant/.omo/evidence/st_01a257e3/t10-t11-check.py
+Exit: 0 (successful rerun after fixing evidence-script import)
+Selected output lines from the successful run:
+PAYLOAD 5 Markdown updates, all contexts match uniquely: index.md, Records/Engineering/concept-2f493933-1078-42d7-963e-4741d51770bc.md, Records/Engineering/method-03263739-58e7-42eb-add6-83af3543779b.md, Records/Tools/dataset-1c0e462a-ce4e-405d-9e8f-37f1572cb14d.md, Data/Data dictionary and provenance card.md
+T10 Research/Hypothesis and experiment record templates.md inbound before= [] after= ['index.md'] original unchanged
+T10 Research/LLM research record templates.md inbound before= [] after= ['index.md'] original unchanged
+T11 Records/Engineering/concept-2f493933-1078-42d7-963e-4741d51770bc.md direct backlink before=False after=True: Engineering/Manifests tracking security and licensing.md (forward retained)
+T11 Records/Tools/dataset-1c0e462a-ce4e-405d-9e8f-37f1572cb14d.md direct backlink before=False after=True: Tools/Run LSE daily series sync.md (forward retained)
+CLOCK before {'event_time': '2025-02-12T13:29:58+00:00', 'publication_time': '2025-02-12T13:30:00+00:00', 'receipt_time': '2025-02-12T08:30:02+00:00', 'processing_time': '2025-02-12T08:30:05+00:00', 'decision_time': '2025-02-12T08:30:04+00:00'} chronology= False receipt_minus_publication_s= -17998.0 ready_minus_cutoff_s= 1.0 eligible= False
+CLOCK after {'event_time': '2025-02-12T13:29:58+00:00', 'publication_time': '2025-02-12T13:30:00+00:00', 'receipt_time': '2025-02-12T13:30:02+00:00', 'processing_time': '2025-02-12T13:30:05+00:00', 'decision_time': '2025-02-12T13:30:04+00:00'} chronology= True receipt_minus_publication_s= 2.0 ready_minus_cutoff_s= 1.0 eligible= False
+Records/Engineering/concept-2f493933-1078-42d7-963e-4741d51770bc.md sha256:fbb95ce9b141aebb003e4469134c47219fcb8962f7502571c45a428c3cf5ec5c -> sha256:593096789f184c40250f53d312831a9015a1ed7ab114ddd0fe3c499d8f0c3dfd
+Records/Tools/dataset-1c0e462a-ce4e-405d-9e8f-37f1572cb14d.md sha256:e91f1c6112f6256b5f7daba8bd153cae086798adbeb9e31c4bdd2197878c543b -> sha256:edb9b15f9706b870aa967735dd606fbbc46a5d220637eab010e14cb2603eb78a
+Records/Engineering/method-03263739-58e7-42eb-add6-83af3543779b.md sha256:95b5e8e62750703ac7c5178af136827518fbdb0c446c7095db21acbe1c25914c -> sha256:3b9f9f7e68899ded011b0687a4c767ccd5f2398a4235ea88e9bfaff0e3666ffd
+EXACT REFERENCES dataset-1c0e462a-ce4e-405d-9e8f-37f1572cb14d before= [] after= []
+EXACT REFERENCES method-03263739-58e7-42eb-add6-83af3543779b before= [] after= []
+STRICT native scan records= 254 global diagnostics before= 80 after= 80 exact diagnostic equality=True; prior diagnostic list equals current= True
+NEGATIVE original method pin against patched concept: Diagnostic(path='Records/Engineering/method-03263739-58e7-42eb-add6-83af3543779b.md', record_id='method-03263739-58e7-42eb-add6-83af3543779b', field='relations', message='stale_revision: unresolved concept-2f493933-1078-42d7-963e-4741d51770bc@sha256:fbb95ce9b141aebb003e4469134c47219fcb8962f7502571c45a428c3cf5ec5c')
+READ ONLY: candidate edited-path and inventory bytes unchanged; inventory SHA256 cdcaf3276bb8e5bbf444215f673e2ba06e0c2d27f53f87582666321fb1ca7dea
+PASS: all focused checks

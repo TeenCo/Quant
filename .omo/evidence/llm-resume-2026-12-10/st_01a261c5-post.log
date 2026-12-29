@@ -1,0 +1,84 @@
+ROOT_DOCS 245 359ca0ad4277d26e373141e854a1ff7039a2c9c6c31b00309d440bac36b9e032 3b100e25828a5f47a3a2a9ca1134268f0e63fb0640827f99691f2e95d7c79386
+GIT_BEFORE ["54c665de834d17ef08a2bfafd5c1e65f18d7a154", "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"]
+INVENTORY {"case_collisions": [], "duplicates": [], "files": 418, "hash": "d2b22f56fcfad9b2f32db44625e4dec99594b5c2b0ed7235d4997364fd9b6935", "missing": ["Records/Markets/concept-2238e123-edfb-4e35-b23e-6042c335eba5.md", "Records/Markets/concept-3247a960-19a3-47b3-abe5-34c2fdf3e512.md", "Records/Markets/concept-a97eb6b3-fba7-4244-9e34-ff267ca00dd8.md", "Records/Markets/concept-fe2f62c6-6cde-43d3-920e-bf39a4bb582f.md", "Records/Markets/hypothesis-9ef8aaef-4b56-49e6-80b7-66c2e98630ed.md", "Records/Markets/hypothesis-ca0ba6f9-37ef-45c9-a4d5-110087114f29.md", "Records/Markets/hypothesis-f8f9d4a0-f91a-44f3-9fca-87b9139b74a5.md", "Records/Markets/method-85316cff-ee43-44dc-af81-02b6474047be.md", "Records/Markets/method-895d8fe3-c5c5-4bf3-8133-3a7724e2410a.md", "Records/Markets/method-d64beaec-5878-442e-bfd1-0e74d3a0022e.md"], "rows": 408, "stale": [], "statuses": {"blocked": 5, "migrated": 362, "pending": 41}, "unique": 408}
+TYPED 264 DUPLICATE_ID []
+OPEN_ROW 11 60 Data/Exhaustive dataset inventory and transformation protocol.md blocked split Method owns provider-catalog reconciliation, permission-gated acquisition, lineage, coverage/QC, and PIT transformation protocol; no single provider/product snapshot is the dataset represented by this multi-provider note, so withdraw the generic dataset reservation. Task 14 owns reconciliation of dated workspace-status statements; the 2026-10-18 LSE catalog, bounded findings, and pilot remain distinct dated records linked below, not presumed refreshed observations.
+OPEN_ROW 11 64 Data/LSE bounded schema sample findings 2026-10-18.md blocked refresh Refresh the dated operational/provider checkpoint in place from permitted current metadata while preserving historical statements; Provenance and request scope, Observed schema families, Critical options-chain staleness/DTE finding must not be treated as current completeness or fitness evidence.
+OPEN_ROW 11 65 Data/LSE catalog coverage review 2026-10-18.md blocked refresh Refresh the dated operational/provider checkpoint in place from permitted current metadata while preserving historical statements; Snapshot provenance, Catalog count by category, Metadata QC must not be treated as current completeness or fitness evidence.
+OPEN_ROW 11 66 Data/LSE daily series acquisition pilot.md blocked refresh Refresh the dated operational/provider checkpoint in place from permitted current metadata while preserving historical statements; Scope and provenance, Result, Subsequent 1,000-call daily-candle batch must not be treated as current completeness or fitness evidence.
+OPEN_ROW 11 67 Data/London Strategic Edge.md blocked refresh Refresh the dated operational/provider checkpoint in place from permitted current metadata while preserving historical statements; What is needed?, Setup, Step-by-step: obtain and inspect one dataset must not be treated as current completeness or fitness evidence.
+OPEN_ROW 13 103 Markets/Commodities/Commodities.md pending retain 
+OPEN_ROW 13 104 Markets/Commodities/Storage location inventory and curve mapping.md pending split 
+OPEN_ROW 13 105 Markets/Crypto/Crypto.md pending retain 
+OPEN_ROW 13 106 Markets/Crypto/Perpetual funding and venue clocks.md pending split 
+OPEN_ROW 13 107 Markets/ETFs/Daily leveraged ETF reset and path dependence.md pending split 
+OPEN_ROW 13 108 Markets/ETFs/ETF NAV creation and basket mechanics.md pending split 
+OPEN_ROW 13 109 Markets/ETFs/ETFs.md pending retain 
+OPEN_ROW 13 110 Markets/Equities/Corporate actions and filing event clocks.md pending split 
+OPEN_ROW 13 111 Markets/Equities/Equities.md pending retain 
+OPEN_ROW 13-shared 112 Markets/Execution costs and market impact.md pending split 
+TARGET_NOT_REGISTERED 13-shared Markets/Execution costs and market impact.md concept-3247a960-19a3-47b3-abe5-34c2fdf3e512 Records/Markets/concept-3247a960-19a3-47b3-abe5-34c2fdf3e512.md
+TARGET_NOT_REGISTERED 13-shared Markets/Execution costs and market impact.md method-d64beaec-5878-442e-bfd1-0e74d3a0022e Records/Markets/method-d64beaec-5878-442e-bfd1-0e74d3a0022e.md
+TARGET_NOT_REGISTERED 13-shared Markets/Execution costs and market impact.md hypothesis-f8f9d4a0-f91a-44f3-9fca-87b9139b74a5 Records/Markets/hypothesis-f8f9d4a0-f91a-44f3-9fca-87b9139b74a5.md
+OPEN_ROW 13 113 Markets/Fixed Income/Bond duration curve and credit decomposition.md pending split 
+OPEN_ROW 13 114 Markets/Fixed Income/Fixed Income.md pending retain 
+OPEN_ROW 13 115 Markets/Forex/FX carry and forward parity.md pending split 
+OPEN_ROW 13 116 Markets/Forex/Forex.md pending retain 
+OPEN_ROW 13 117 Markets/Futures/Futures roll execution and curve carry.md pending split 
+OPEN_ROW 13 118 Markets/Futures/Futures.md pending retain 
+OPEN_ROW 13-shared 119 Markets/Market microstructure.md pending split 
+TARGET_NOT_REGISTERED 13-shared Markets/Market microstructure.md concept-a97eb6b3-fba7-4244-9e34-ff267ca00dd8 Records/Markets/concept-a97eb6b3-fba7-4244-9e34-ff267ca00dd8.md
+TARGET_NOT_REGISTERED 13-shared Markets/Market microstructure.md method-895d8fe3-c5c5-4bf3-8133-3a7724e2410a Records/Markets/method-895d8fe3-c5c5-4bf3-8133-3a7724e2410a.md
+TARGET_NOT_REGISTERED 13-shared Markets/Market microstructure.md hypothesis-ca0ba6f9-37ef-45c9-a4d5-110087114f29 Records/Markets/hypothesis-ca0ba6f9-37ef-45c9-a4d5-110087114f29.md
+OPEN_ROW 13 120 Markets/Options/Implied volatility, variance risk premium and VIX.md pending split 
+OPEN_ROW 13 121 Markets/Options/Options.md pending retain 
+OPEN_ROW 13 122 Markets/Options/Volatility surface Greeks and event variance.md pending split 
+OPEN_ROW 13-shared 123 Markets/Order book data and event-time reconstruction.md pending split 
+TARGET_NOT_REGISTERED 13-shared Markets/Order book data and event-time reconstruction.md concept-fe2f62c6-6cde-43d3-920e-bf39a4bb582f Records/Markets/concept-fe2f62c6-6cde-43d3-920e-bf39a4bb582f.md
+TARGET_NOT_REGISTERED 13-shared Markets/Order book data and event-time reconstruction.md method-85316cff-ee43-44dc-af81-02b6474047be Records/Markets/method-85316cff-ee43-44dc-af81-02b6474047be.md
+TARGET_NOT_REGISTERED 13-shared Markets/Order book data and event-time reconstruction.md hypothesis-9ef8aaef-4b56-49e6-80b7-66c2e98630ed Records/Markets/hypothesis-9ef8aaef-4b56-49e6-80b7-66c2e98630ed.md
+OPEN_ROW 13-shared 124 Markets/Order flow and event models.md pending split 
+TARGET_NOT_REGISTERED 13-shared Markets/Order flow and event models.md concept-2238e123-edfb-4e35-b23e-6042c335eba5 Records/Markets/concept-2238e123-edfb-4e35-b23e-6042c335eba5.md
+NO_DIRECT_FORWARD 13-shared Markets/Order flow and event models.md Records/Markets/concept-2238e123-edfb-4e35-b23e-6042c335eba5.md unreachable
+ABSENT_ID 13-shared 124 Markets/Order flow and event models.md method-977e3a0f-673e-4752-b545-47f0de2bec3a [] []
+ABSENT_ID 13-shared 124 Markets/Order flow and event models.md hypothesis-6a3e07f5-41ea-40a8-8776-56f56b39a801 [] []
+OPEN_ROW 12 282 Sources/Cboe VIX methodology and data.md pending split 
+OPEN_ROW 12 283 Sources/Cross-market reference prices and public market data.md pending split 
+OPEN_ROW 12 284 Sources/Davis Fuenzalida Taylor 2019.md pending split 
+OPEN_ROW 12 286 Sources/Financial ML field notes.md pending merge 
+OPEN_ROW 12 287 Sources/Fisman Hamao Wang 2014.md pending split 
+OPEN_ROW 12 288 Sources/Forecasting Principles and Practice.md pending split 
+OPEN_ROW 12 289 Sources/Global macro and national statistics sources.md pending split 
+OPEN_ROW 12 291 Sources/Hawkes processes lead.md pending retain 
+OPEN_ROW 12 292 Sources/LSE data SDK.md pending split 
+OPEN_ROW 12 293 Sources/Miyato Dai Goodfellow 2017.md pending split 
+OPEN_ROW 12 294 Sources/Moreira Muir 2017.md pending split 
+OPEN_ROW 12 296 Sources/Obizhaeva Wang 2005.md pending split 
+OPEN_ROW 12 297 Sources/Official alternative-data sources.md pending split 
+OPEN_ROW 12 298 Sources/Official satellite, transport and activity datasets.md pending split 
+OPEN_ROW 12 299 Sources/Rolnick et al 2019.md pending split 
+RETURN_GAP 11 Tools/analyze_lse_catalog.py.md Records/Tools/method-0a810ba8-d9f0-4dae-93a6-f9c911440a80.md indirect_return
+RETURN_GAP 11 Tools/build_lse_sample_plan.py.md Records/Tools/method-0a810ba8-d9f0-4dae-93a6-f9c911440a80.md indirect_return
+RETURN_GAP 11 Tools/inventory_lse_catalog.py.md Records/Tools/method-0a810ba8-d9f0-4dae-93a6-f9c911440a80.md indirect_return
+RETURN_GAP 11 Tools/lse_metadata_preflight.py.md Records/Tools/method-0a810ba8-d9f0-4dae-93a6-f9c911440a80.md indirect_return
+RETURN_GAP 11 Tools/lse_reference_export_queue.py.md Records/Tools/method-cd1599f9-a87a-4f5d-9a67-17d6d259c202.md indirect_return
+RETURN_GAP 11 Tools/normalize_lse_bounded_samples.py.md Records/Tools/method-b63db390-354e-4410-b796-6d85362f7f9f.md indirect_return
+RETURN_GAP 11 Tools/sample_lse_dataset_endpoints.py.md Records/Tools/method-b63db390-354e-4410-b796-6d85362f7f9f.md indirect_return
+TASK 10 {"allocated": 56, "direct_return": 56, "forward": 56, "migrated": 32, "originals": 32, "present": 56, "registered_targets": 56, "revision_ok": 56}
+TASK 11 {"allocated": 41, "blocked": 5, "direct_return": 34, "forward": 41, "indirect_return": 7, "migrated": 31, "originals": 36, "present": 41, "registered_targets": 41, "revision_ok": 41}
+TASK 12 {"allocated": 78, "direct_return": 78, "forward": 78, "migrated": 6, "originals": 21, "pending": 15, "present": 78, "registered_targets": 78, "revision_ok": 78}
+TASK 13 {"allocated": 30, "direct_return": 30, "forward": 30, "originals": 18, "pending": 18, "present": 30, "registered_targets": 30, "revision_ok": 30}
+TASK 13-shared {"ABSENT_ID": 2, "allocated": 12, "direct_return": 10, "forward": 9, "originals": 4, "pending": 4, "present": 10, "revision_ok": 10}
+TASK 9 {"allocated": 58, "direct_return": 58, "forward": 58, "migrated": 39, "originals": 39, "present": 58, "registered_targets": 58, "revision_ok": 58}
+WORKFLOW_TOKEN Research/Research workflow.md Research/Market data True [["Research/Market data.md"], "qualified"]
+WORKSPACE Commodities True True 1 3 [["Markets/Commodities/Storage location inventory and curve mapping.md", true]]
+WORKSPACE Crypto True True 1 3 [["Markets/Crypto/Perpetual funding and venue clocks.md", true]]
+WORKSPACE ETFs True True 2 6 [["Markets/ETFs/Daily leveraged ETF reset and path dependence.md", true], ["Markets/ETFs/ETF NAV creation and basket mechanics.md", true]]
+WORKSPACE Equities True True 1 3 [["Markets/Equities/Corporate actions and filing event clocks.md", true]]
+WORKSPACE Fixed Income True True 1 3 [["Markets/Fixed Income/Bond duration curve and credit decomposition.md", true]]
+WORKSPACE Forex True True 1 3 [["Markets/Forex/FX carry and forward parity.md", true]]
+WORKSPACE Futures True True 1 3 [["Markets/Futures/Futures roll execution and curve carry.md", true]]
+WORKSPACE Options True True 2 6 [["Markets/Options/Implied volatility, variance risk premium and VIX.md", true], ["Markets/Options/Volatility surface Greeks and event variance.md", true]]
+CONTROLS ambiguous bare rejected; qualified control resolves; provenance/embed only not a return link; dropping a real registered file produces a stale row
+GIT_AFTER ["54c665de834d17ef08a2bfafd5c1e65f18d7a154", "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"]
+END_GUARD {"audit_sha256": "6502e00ec6e3dcc3c9437f3cd1fbedc8d1c03114d3fc5459955506461da4f1a7", "input_drift": [], "ledger_drift": false, "plan_drift": false}

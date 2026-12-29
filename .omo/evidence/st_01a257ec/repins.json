@@ -1,0 +1,335 @@
+{
+  "Records/Sources/claim-097f387d-2ea3-4157-838b-932288730cfb.md": {
+    "old": "sha256:7ec1c5fc49eb445ca344dc6630d27c38d900e4a7c698067eefb1626ee5833cf0",
+    "new": "sha256:b797e17ec5cfe99377637409c2768952d6bfb4cc37976234af1d2f0fe0d0d6ee",
+    "link_owner": "Sources/Forecasting Principles and Practice.md",
+    "pin_replacements": {
+      "source_revision-50dbd598-59ab-4269-baac-36231b3282c7@sha256:3c7d5fa15b8ff29c2f8c62ab76a9fd7164679cd53f3ac0425fc968e0497764c5": "source_revision-50dbd598-59ab-4269-baac-36231b3282c7@sha256:4c1f4ee53af25fa3e8c0d54221671e62a981c55e0d3b17145a2e7af8759c6bc6"
+    }
+  },
+  "Records/Sources/claim-115991ee-db1d-4901-be43-83cec3c10589.md": {
+    "old": "sha256:c4197763cae907473713048543a67f4840acad737eb1d130e6caadb41470be12",
+    "new": "sha256:ba71ee99d467fd5d4996f159acec2b114663a5af2bbad02886cc4c43e80e1390",
+    "link_owner": "Sources/Carr Lopez de Prado 2014.md",
+    "pin_replacements": {
+      "source_revision-7125f5ab-e5a8-451b-94bd-8d4afaf9c4e6@sha256:7f7c0de2f7ed12e152e1b38b18772d612a0b671ef5df3dc37ee21aaef3d6a978": "source_revision-7125f5ab-e5a8-451b-94bd-8d4afaf9c4e6@sha256:53317ac0b7e0688392a1ba11532ece8694e2345be7c1cb633f1784aa83ab58ed"
+    }
+  },
+  "Records/Sources/claim-288c7732-821b-47b3-b04a-9e437657404e.md": {
+    "old": "sha256:e1f374d50ad6d01da4421f46008cebf69788cdc8de4f97830dd5a154a372f1fd",
+    "new": "sha256:2882a67fa9f8d85ffa09d9e94ed5d809256d6242cccce13aa39f3bdbb5db65a9",
+    "link_owner": "Sources/Novy-Marx 2015.md",
+    "pin_replacements": {
+      "source_revision-77ab70e1-f959-4930-9761-e7c2cfc1bc95@sha256:c5405bc4e2ca13548ed931ca073ac9a6b6370aa2a08dfe0c447ab59a19d79ccc": "source_revision-77ab70e1-f959-4930-9761-e7c2cfc1bc95@sha256:7c806d2b50cda3ec0e2e5fd3d66615682736e8f86d309f44ead34388b8f919ef"
+    }
+  },
+  "Records/Sources/claim-3134cd3d-a026-4224-ac45-2247c7077777.md": {
+    "old": "sha256:d6a653cfe69c4cdd50f63ccc579cdc2a80792e71498ff2122e749855c690a267",
+    "new": "sha256:c88d2e01ccd03fda1323772ca2275e5bb8b1e7a0c402b5ae979bd93bd54f3cfb",
+    "link_owner": "Sources/Fisman Hamao Wang 2014.md",
+    "pin_replacements": {
+      "source_revision-0f632faf-f200-4698-95bb-53f96038beb9@sha256:9a902ae6e4d3b1ec94ab3b1fd809ec589ca8a61221096b39d3b1b48a97176cf5": "source_revision-0f632faf-f200-4698-95bb-53f96038beb9@sha256:d5d3b16f65cdc0fb5a9077d17d4a5ddd7a83b42fc9b53400630f8657931a68fc"
+    }
+  },
+  "Records/Sources/claim-31e5c9ff-2138-46eb-adc3-bb4ee080f8b1.md": {
+    "old": "sha256:056874bb8797aee5e60b9f274755d67f5d73677798bdd50557eca4074f7f28ff",
+    "new": "sha256:60f7074dd567aff1bdae31a88cb8c623e956eee78b73a4e6b2c2ff5967106b40",
+    "link_owner": "Sources/Cboe VIX methodology and data.md",
+    "pin_replacements": {
+      "source_revision-39f649c4-b9b1-4393-aee1-cccfb4c0a021@sha256:2ad2a2303b9f71d71ac62b50901a177c52de7ccb04a849c6150bbec60a380c47": "source_revision-39f649c4-b9b1-4393-aee1-cccfb4c0a021@sha256:90e968607665bdd546b8523a03355d0e4e88eb04e8a9f3c24c3debcf74f9e022"
+    }
+  },
+  "Records/Sources/claim-49ec75af-a965-48f8-b735-664b583981b2.md": {
+    "old": "sha256:59e9f8488c90ad8119d68348b9d0402ff6d113c31a642205cfd6bfe558241872",
+    "new": "sha256:146ebde921d16fa7ec111ed388578d6ac85c9ba2d63edc015673e15e19f20113",
+    "link_owner": "Sources/Harvey Liu Zhu 2016.md",
+    "pin_replacements": {
+      "source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3@sha256:3be17c627202cb03c1bdef0adddb927ccb4c2fe4650b6f1ea82f71a110b20761": "source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3@sha256:ed62f857f985ceb17253f45a1dfacaf42c9f2352a4beab5098ec9542ab146aca"
+    }
+  },
+  "Records/Sources/claim-b18cde4d-2e20-4815-8319-544f9a302a6e.md": {
+    "old": "sha256:0529296b859b79f76619d57f41f4a0493bd462258ba763ad53e747ef5e237207",
+    "new": "sha256:5c8755bde0f95e9c2c84f4107e5837832216040b5ae1ba185ee5b20318a9e4a0",
+    "link_owner": "Sources/Bacry Mastromatteo Muzy 2015.md",
+    "pin_replacements": {
+      "source_revision-9741af58-e71e-4120-af80-502057ab5048@sha256:f29b94ca26444a81df83e046d749443930846d032deba7ac3f7357af61edfbb4": "source_revision-9741af58-e71e-4120-af80-502057ab5048@sha256:90b0ce8907f47be44488e5521600bb2244049de7fbb6c23e19929547f29637d3"
+    }
+  },
+  "Records/Sources/claim-d74194a1-ea87-4985-895d-dd92ac2dce50.md": {
+    "old": "sha256:6f06feb24d7622e1cdc2fedba1be94425537efd1aba22eca90346f0adc875cea",
+    "new": "sha256:c824b6805e273a0278acbb6aa8e42c28bc7d61dc509f589bd11b5d3f8dc5673f",
+    "link_owner": "Sources/Athey Imbens 2017.md",
+    "pin_replacements": {
+      "source_revision-da74e7f1-b89b-47a5-a799-c5b5af4c197e@sha256:6e4a692d70227a9d4c5df8f253f2b90454b515898e030f8d311e9189ea23b1c4": "source_revision-da74e7f1-b89b-47a5-a799-c5b5af4c197e@sha256:a9d56290c5e1ac9e3a801c9bd836936de1fa353581a2620373fc211b90084a96"
+    }
+  },
+  "Records/Sources/claim-e718aae5-27a3-4cca-9e83-0eda8c925722.md": {
+    "old": "sha256:a55f2a6c1d08aaa081a0df88703c420eb8a40aa6a5730f321abaf3b852725774",
+    "new": "sha256:3d65f5025dd4a7818babb7d5ec6c639c42fa55b7b042e66f89f283ac41330bea",
+    "link_owner": "Sources/Diebold Mariano 1995.md",
+    "pin_replacements": {
+      "source_revision-7210465c-52ae-4268-b749-325e1b0cf970@sha256:c71b3abb29258312ba6681812a2c45c7604c5316f4d125140df1bb08b9a38a81": "source_revision-7210465c-52ae-4268-b749-325e1b0cf970@sha256:55f23982fc133a5ccecf68a00e873190cca5eb7eb4b2546f420a4d6dd5734779"
+    }
+  },
+  "Records/Sources/claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2.md": {
+    "old": "sha256:889ae473a4f81c87fd4d53b21a3da56710d39ce7cf336e0954358cc57fad5dce",
+    "new": "sha256:2d40e1b612e5f657e8535b2d9bf23b44c7d9fa0b14afd2bec6a076cdba33daf8",
+    "link_owner": "Sources/Moreira Muir 2017.md",
+    "pin_replacements": {
+      "source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c@sha256:440add5cac7fc14d1a41dd63dffa674806f2c373e868dea8693546784a3c5192": "source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c@sha256:c2cd00dd96e8b2486ca6a4e71aeea03f3ad1c25dbd10b205d1212af3c6a863d7"
+    }
+  },
+  "Records/Sources/claim-facd2f03-bb83-472c-a128-8c94192a064e.md": {
+    "old": "sha256:981a2c2dc628fdf436a1747d8105c44f05d5dadaff61913d01c97625910fad66",
+    "new": "sha256:bfda76f3cd5335cd7896fd3ca06b07624f70cd381086e0bb5ff558808749196a",
+    "link_owner": "Sources/Davis Fuenzalida Taylor 2019.md",
+    "pin_replacements": {
+      "source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a@sha256:911651ad6679fc975894efd1b3967e68d206f7dbae3822c67070a9eaeb8c9a42": "source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a@sha256:62218e28f923e58a261583930a3fb6f903e863f15ef8c77329885414f3a7ad86"
+    }
+  },
+  "Records/Sources/evidence_assessment-0e8daead-e685-45ae-b9dc-b3938b9768bd.md": {
+    "old": "sha256:299a86cbd03782b1008e9ec996a146456e97c25d4d687f5a50c9073f60e92f8f",
+    "new": "sha256:3365f485f066d1e202fbdd24d4828a3b195b435abc78a049d8f2960623eba17e",
+    "link_owner": "Sources/Moreira Muir 2017.md",
+    "pin_replacements": {
+      "claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2@sha256:889ae473a4f81c87fd4d53b21a3da56710d39ce7cf336e0954358cc57fad5dce": "claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2@sha256:2d40e1b612e5f657e8535b2d9bf23b44c7d9fa0b14afd2bec6a076cdba33daf8",
+      "source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c@sha256:440add5cac7fc14d1a41dd63dffa674806f2c373e868dea8693546784a3c5192": "source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c@sha256:c2cd00dd96e8b2486ca6a4e71aeea03f3ad1c25dbd10b205d1212af3c6a863d7"
+    }
+  },
+  "Records/Sources/evidence_assessment-1a8b32e7-4876-4ae3-96f3-c813bb813adf.md": {
+    "old": "sha256:1dab9b99ccc584ed4eafadf9f42d0d480d0e051ff02fbedd1df4198a013ba9ed",
+    "new": "sha256:638ae640f56c2097394a5470d248e8a3efbfc49536cd94ac80de1d727fbf9217",
+    "link_owner": "Sources/Fisman Hamao Wang 2014.md",
+    "pin_replacements": {
+      "claim-3134cd3d-a026-4224-ac45-2247c7077777@sha256:d6a653cfe69c4cdd50f63ccc579cdc2a80792e71498ff2122e749855c690a267": "claim-3134cd3d-a026-4224-ac45-2247c7077777@sha256:c88d2e01ccd03fda1323772ca2275e5bb8b1e7a0c402b5ae979bd93bd54f3cfb",
+      "source_revision-0f632faf-f200-4698-95bb-53f96038beb9@sha256:9a902ae6e4d3b1ec94ab3b1fd809ec589ca8a61221096b39d3b1b48a97176cf5": "source_revision-0f632faf-f200-4698-95bb-53f96038beb9@sha256:d5d3b16f65cdc0fb5a9077d17d4a5ddd7a83b42fc9b53400630f8657931a68fc"
+    }
+  },
+  "Records/Sources/evidence_assessment-25633674-6d41-44e4-9ee3-00d802941c9f.md": {
+    "old": "sha256:80e4781362a147ab515e462f8554b202cbd42d49388ad61d66d8934ccdd31668",
+    "new": "sha256:2c28b7796655d753d4320d9a2d60dfae5e7de27f498dc7b2f7eddc0b5d5fcfb6",
+    "link_owner": "Sources/Carr Lopez de Prado 2014.md",
+    "pin_replacements": {
+      "claim-115991ee-db1d-4901-be43-83cec3c10589@sha256:c4197763cae907473713048543a67f4840acad737eb1d130e6caadb41470be12": "claim-115991ee-db1d-4901-be43-83cec3c10589@sha256:ba71ee99d467fd5d4996f159acec2b114663a5af2bbad02886cc4c43e80e1390",
+      "source_revision-7125f5ab-e5a8-451b-94bd-8d4afaf9c4e6@sha256:7f7c0de2f7ed12e152e1b38b18772d612a0b671ef5df3dc37ee21aaef3d6a978": "source_revision-7125f5ab-e5a8-451b-94bd-8d4afaf9c4e6@sha256:53317ac0b7e0688392a1ba11532ece8694e2345be7c1cb633f1784aa83ab58ed"
+    }
+  },
+  "Records/Sources/evidence_assessment-4deda9d0-4406-4d3a-9075-e070d87f2cd7.md": {
+    "old": "sha256:e71e8bd6a5aa0ed5ca25fdd917b194d5df203f6f7d1b275a812fa5e5c85b4ba7",
+    "new": "sha256:42cf887adc39a51662510bb1a4bc72562b9a2b481425aa8897ca97769197bf30",
+    "link_owner": "Sources/Bacry Mastromatteo Muzy 2015.md",
+    "pin_replacements": {
+      "claim-b18cde4d-2e20-4815-8319-544f9a302a6e@sha256:0529296b859b79f76619d57f41f4a0493bd462258ba763ad53e747ef5e237207": "claim-b18cde4d-2e20-4815-8319-544f9a302a6e@sha256:5c8755bde0f95e9c2c84f4107e5837832216040b5ae1ba185ee5b20318a9e4a0",
+      "source_revision-9741af58-e71e-4120-af80-502057ab5048@sha256:f29b94ca26444a81df83e046d749443930846d032deba7ac3f7357af61edfbb4": "source_revision-9741af58-e71e-4120-af80-502057ab5048@sha256:90b0ce8907f47be44488e5521600bb2244049de7fbb6c23e19929547f29637d3"
+    }
+  },
+  "Records/Sources/evidence_assessment-5408eeac-6fce-4c63-b1cb-d8be3888796d.md": {
+    "old": "sha256:2217ee8c164a39e6974b4d460ddd0c3199bc6dd0a148066a705a2f3b81c5a11b",
+    "new": "sha256:54df767d6c74c18ad43ca2d152c984b2e356ed925fc0f3226e22f7c1fac226fc",
+    "link_owner": "Sources/Davis Fuenzalida Taylor 2019.md",
+    "pin_replacements": {
+      "claim-facd2f03-bb83-472c-a128-8c94192a064e@sha256:981a2c2dc628fdf436a1747d8105c44f05d5dadaff61913d01c97625910fad66": "claim-facd2f03-bb83-472c-a128-8c94192a064e@sha256:bfda76f3cd5335cd7896fd3ca06b07624f70cd381086e0bb5ff558808749196a",
+      "source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a@sha256:911651ad6679fc975894efd1b3967e68d206f7dbae3822c67070a9eaeb8c9a42": "source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a@sha256:62218e28f923e58a261583930a3fb6f903e863f15ef8c77329885414f3a7ad86"
+    }
+  },
+  "Records/Sources/evidence_assessment-578fca2a-5426-4949-a4e8-406c108512af.md": {
+    "old": "sha256:af6b518f1dad1496d3893e397af8adabffe078fbba1df4e137a3a912cefffe37",
+    "new": "sha256:8f4b00835fbcfe4d1ee6a5a980a5e803098da39c167a926a9adaee65df55152d",
+    "link_owner": "Sources/Diebold Mariano 1995.md",
+    "pin_replacements": {
+      "claim-e718aae5-27a3-4cca-9e83-0eda8c925722@sha256:a55f2a6c1d08aaa081a0df88703c420eb8a40aa6a5730f321abaf3b852725774": "claim-e718aae5-27a3-4cca-9e83-0eda8c925722@sha256:3d65f5025dd4a7818babb7d5ec6c639c42fa55b7b042e66f89f283ac41330bea",
+      "source_revision-7210465c-52ae-4268-b749-325e1b0cf970@sha256:c71b3abb29258312ba6681812a2c45c7604c5316f4d125140df1bb08b9a38a81": "source_revision-7210465c-52ae-4268-b749-325e1b0cf970@sha256:55f23982fc133a5ccecf68a00e873190cca5eb7eb4b2546f420a4d6dd5734779"
+    }
+  },
+  "Records/Sources/evidence_assessment-898e3dac-a8b7-46fe-8f34-c95b9cab7647.md": {
+    "old": "sha256:a544f6e4e3d0252d1eb6fbec4bd7e9ea7fca950537c367be63641e873dcf7e06",
+    "new": "sha256:62a8d0a7e74aa01d2be938344a2061f2ff3a445db0a22d8ff76b82f838a29c43",
+    "link_owner": "Sources/Novy-Marx 2015.md",
+    "pin_replacements": {
+      "claim-288c7732-821b-47b3-b04a-9e437657404e@sha256:e1f374d50ad6d01da4421f46008cebf69788cdc8de4f97830dd5a154a372f1fd": "claim-288c7732-821b-47b3-b04a-9e437657404e@sha256:2882a67fa9f8d85ffa09d9e94ed5d809256d6242cccce13aa39f3bdbb5db65a9",
+      "source_revision-77ab70e1-f959-4930-9761-e7c2cfc1bc95@sha256:c5405bc4e2ca13548ed931ca073ac9a6b6370aa2a08dfe0c447ab59a19d79ccc": "source_revision-77ab70e1-f959-4930-9761-e7c2cfc1bc95@sha256:7c806d2b50cda3ec0e2e5fd3d66615682736e8f86d309f44ead34388b8f919ef"
+    }
+  },
+  "Records/Sources/evidence_assessment-980624f6-6005-4ca8-8682-f04064fbdce4.md": {
+    "old": "sha256:c085c1bc63e2dc12fb8442ea77585e7fc31972a426e3a56f7ed198f01ea5b6d3",
+    "new": "sha256:79c5972536baf37b49ae0a183f5c56ba71a3c1c8a250d53513238ac42a1a6c79",
+    "link_owner": "Sources/Athey Imbens 2017.md",
+    "pin_replacements": {
+      "claim-d74194a1-ea87-4985-895d-dd92ac2dce50@sha256:6f06feb24d7622e1cdc2fedba1be94425537efd1aba22eca90346f0adc875cea": "claim-d74194a1-ea87-4985-895d-dd92ac2dce50@sha256:c824b6805e273a0278acbb6aa8e42c28bc7d61dc509f589bd11b5d3f8dc5673f",
+      "source_revision-da74e7f1-b89b-47a5-a799-c5b5af4c197e@sha256:6e4a692d70227a9d4c5df8f253f2b90454b515898e030f8d311e9189ea23b1c4": "source_revision-da74e7f1-b89b-47a5-a799-c5b5af4c197e@sha256:a9d56290c5e1ac9e3a801c9bd836936de1fa353581a2620373fc211b90084a96"
+    }
+  },
+  "Records/Sources/evidence_assessment-d58f678f-195b-4a70-ad67-55433e66ffde.md": {
+    "old": "sha256:70b1a48267380b5307fcbaec72800bc3b1c80885116ffc07920cc6332a1b5c69",
+    "new": "sha256:71216ae0df13d55088f59834cdd397c7eca409b5804c06a18f2abadb3ffa99ac",
+    "link_owner": "Sources/Forecasting Principles and Practice.md",
+    "pin_replacements": {
+      "claim-097f387d-2ea3-4157-838b-932288730cfb@sha256:7ec1c5fc49eb445ca344dc6630d27c38d900e4a7c698067eefb1626ee5833cf0": "claim-097f387d-2ea3-4157-838b-932288730cfb@sha256:b797e17ec5cfe99377637409c2768952d6bfb4cc37976234af1d2f0fe0d0d6ee",
+      "source_revision-50dbd598-59ab-4269-baac-36231b3282c7@sha256:3c7d5fa15b8ff29c2f8c62ab76a9fd7164679cd53f3ac0425fc968e0497764c5": "source_revision-50dbd598-59ab-4269-baac-36231b3282c7@sha256:4c1f4ee53af25fa3e8c0d54221671e62a981c55e0d3b17145a2e7af8759c6bc6"
+    }
+  },
+  "Records/Sources/evidence_assessment-d6e776ec-61df-44a1-9e5e-09a8fbd22f69.md": {
+    "old": "sha256:e4bce8fba9947c7765e552d097b1da6c343eb4f1e092cc82025d94b15a064811",
+    "new": "sha256:bdd3f32ae552e4955b33977755f9e4cb1348ae4cf818d3097f0412a84f2a4c08",
+    "link_owner": "Sources/Harvey Liu Zhu 2016.md",
+    "pin_replacements": {
+      "claim-49ec75af-a965-48f8-b735-664b583981b2@sha256:59e9f8488c90ad8119d68348b9d0402ff6d113c31a642205cfd6bfe558241872": "claim-49ec75af-a965-48f8-b735-664b583981b2@sha256:146ebde921d16fa7ec111ed388578d6ac85c9ba2d63edc015673e15e19f20113",
+      "source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3@sha256:3be17c627202cb03c1bdef0adddb927ccb4c2fe4650b6f1ea82f71a110b20761": "source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3@sha256:ed62f857f985ceb17253f45a1dfacaf42c9f2352a4beab5098ec9542ab146aca"
+    }
+  },
+  "Records/Sources/evidence_assessment-fd8b01bf-9272-4e6e-b175-b8e8799da945.md": {
+    "old": "sha256:0d3b132e53f17075021a62d5cee95d1a63470214cc3dc73b4f9c1c2053e76ea9",
+    "new": "sha256:9f019e783d59ad428b2834988313c4b23606b7cd296e1e914d93316edd7530d6",
+    "link_owner": "Sources/Cboe VIX methodology and data.md",
+    "pin_replacements": {
+      "claim-31e5c9ff-2138-46eb-adc3-bb4ee080f8b1@sha256:056874bb8797aee5e60b9f274755d67f5d73677798bdd50557eca4074f7f28ff": "claim-31e5c9ff-2138-46eb-adc3-bb4ee080f8b1@sha256:60f7074dd567aff1bdae31a88cb8c623e956eee78b73a4e6b2c2ff5967106b40",
+      "source_revision-39f649c4-b9b1-4393-aee1-cccfb4c0a021@sha256:2ad2a2303b9f71d71ac62b50901a177c52de7ccb04a849c6150bbec60a380c47": "source_revision-39f649c4-b9b1-4393-aee1-cccfb4c0a021@sha256:90e968607665bdd546b8523a03355d0e4e88eb04e8a9f3c24c3debcf74f9e022"
+    }
+  },
+  "Records/Sources/source-19c8905b-355f-42c6-ab91-046023cc4fdb.md": {
+    "old": "sha256:f2486486f2c67d177f4cf0812636071234beecde1f3817a4d02031eda5eac8f5",
+    "new": "sha256:f97aad76a70cb5bc8840a3359d0704bedcfa5f27215557075da2eed3a9365c25",
+    "link_owner": "Sources/Davis Fuenzalida Taylor 2019.md",
+    "pin_replacements": {}
+  },
+  "Records/Sources/source-2cf17971-6e2f-4840-a19f-4237f50bb42c.md": {
+    "old": "sha256:52094a665dd6331b81bdd89f1e7b7d2f3d1f17a686fe3417b2ff9e5e4fa749d2",
+    "new": "sha256:5236a293bcf3725d596e851373bda29730fd2811900a872f27db6bba19a98019",
+    "link_owner": "Sources/Cboe VIX methodology and data.md",
+    "pin_replacements": {}
+  },
+  "Records/Sources/source-40d58f06-c0bb-4431-9446-ce3b4cd5f088.md": {
+    "old": "sha256:f0ab4fe0ca6354fa403c9ae8185cc6847fcc086a3e1cd9bf9b66edb2c42b6c49",
+    "new": "sha256:4b0ed37bc6f5a8c71f427f3572026b6c88cb44de90228f365d54b465c709b25b",
+    "link_owner": "Sources/Fisman Hamao Wang 2014.md",
+    "pin_replacements": {}
+  },
+  "Records/Sources/source-61c4cd58-1522-479c-920b-5dc6af4b521d.md": {
+    "old": "sha256:4b3a619ba1e46b199d9388468d2630ba1adc38dd1174d5f48303aabae44a04e9",
+    "new": "sha256:7c45a8d009666e3d6c913e3d3520cdfadee61598810f671def66f052a1856271",
+    "link_owner": "Sources/Diebold Mariano 1995.md",
+    "pin_replacements": {}
+  },
+  "Records/Sources/source-84eafa40-5e11-497c-9e05-d1c650c282d3.md": {
+    "old": "sha256:a99a72a002e708840456738051545fb28180d0a7788aae2e2c0fdfd6dc5ac8a6",
+    "new": "sha256:cf84af6d18c37640b91f2abe03948d4af02f453c83c4cad920eb4c61f269a906",
+    "link_owner": "Sources/Carr Lopez de Prado 2014.md",
+    "pin_replacements": {}
+  },
+  "Records/Sources/source-8594f1ae-2c17-4479-bd51-eae44aa7f014.md": {
+    "old": "sha256:1a4d34caa5050a1345a0ceb1b71935dac679c720adee7a14df267f48933478aa",
+    "new": "sha256:0d63f1181053acd71fe4d37d6afc899c72709e5ec9ac69fb604ae1ce45d2ccfb",
+    "link_owner": "Sources/Athey Imbens 2017.md",
+    "pin_replacements": {}
+  },
+  "Records/Sources/source-a832409e-d076-4e76-b571-ad2db3367182.md": {
+    "old": "sha256:fb728aefd23eda5e524217a27802ec8382e1de34c9c2610623860fd9f935a482",
+    "new": "sha256:f4c560850bd51f4932a8958e1295379a9eb049486fecff7528258ed8d807aa09",
+    "link_owner": "Sources/Novy-Marx 2015.md",
+    "pin_replacements": {}
+  },
+  "Records/Sources/source-c360f52e-c026-4934-89e6-43f1eda19459.md": {
+    "old": "sha256:bfc43c5ba4a8e09ecdcdf3f951e4cf3a198e68560eb24605c92c18e9136aecd2",
+    "new": "sha256:7c17e0ae1877aa596fc139b48657204f933c76fa8253d886a75f6a9e0c4f62db",
+    "link_owner": "Sources/Moreira Muir 2017.md",
+    "pin_replacements": {}
+  },
+  "Records/Sources/source-dd790fac-6a8a-4d5d-9bdd-134a68e2c5fc.md": {
+    "old": "sha256:2f3fd225d9b0a56777e226217c84021760ebcd98481f6777aff56205ee09e6a5",
+    "new": "sha256:addc773a30e6c62e08a3bad3acbf6b42973f1d0d661889969524c894c1448ea0",
+    "link_owner": "Sources/Harvey Liu Zhu 2016.md",
+    "pin_replacements": {}
+  },
+  "Records/Sources/source-e4c56f6f-99e9-4ff1-b979-aef5fd768098.md": {
+    "old": "sha256:99831ff3cc056c87ac6c62927aafddef4525f3aa3681e1397dd81c03a31a74b4",
+    "new": "sha256:2a5662ce5bb3e0116a143b8ad7a60774dc537c6cdbd3c1e6bad4f3134bea0530",
+    "link_owner": "Sources/Bacry Mastromatteo Muzy 2015.md",
+    "pin_replacements": {}
+  },
+  "Records/Sources/source_revision-0f632faf-f200-4698-95bb-53f96038beb9.md": {
+    "old": "sha256:9a902ae6e4d3b1ec94ab3b1fd809ec589ca8a61221096b39d3b1b48a97176cf5",
+    "new": "sha256:d5d3b16f65cdc0fb5a9077d17d4a5ddd7a83b42fc9b53400630f8657931a68fc",
+    "link_owner": "Sources/Fisman Hamao Wang 2014.md",
+    "pin_replacements": {
+      "source-40d58f06-c0bb-4431-9446-ce3b4cd5f088@sha256:f0ab4fe0ca6354fa403c9ae8185cc6847fcc086a3e1cd9bf9b66edb2c42b6c49": "source-40d58f06-c0bb-4431-9446-ce3b4cd5f088@sha256:4b0ed37bc6f5a8c71f427f3572026b6c88cb44de90228f365d54b465c709b25b"
+    }
+  },
+  "Records/Sources/source_revision-39f649c4-b9b1-4393-aee1-cccfb4c0a021.md": {
+    "old": "sha256:2ad2a2303b9f71d71ac62b50901a177c52de7ccb04a849c6150bbec60a380c47",
+    "new": "sha256:90e968607665bdd546b8523a03355d0e4e88eb04e8a9f3c24c3debcf74f9e022",
+    "link_owner": "Sources/Cboe VIX methodology and data.md",
+    "pin_replacements": {
+      "source-2cf17971-6e2f-4840-a19f-4237f50bb42c@sha256:52094a665dd6331b81bdd89f1e7b7d2f3d1f17a686fe3417b2ff9e5e4fa749d2": "source-2cf17971-6e2f-4840-a19f-4237f50bb42c@sha256:5236a293bcf3725d596e851373bda29730fd2811900a872f27db6bba19a98019"
+    }
+  },
+  "Records/Sources/source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3.md": {
+    "old": "sha256:3be17c627202cb03c1bdef0adddb927ccb4c2fe4650b6f1ea82f71a110b20761",
+    "new": "sha256:ed62f857f985ceb17253f45a1dfacaf42c9f2352a4beab5098ec9542ab146aca",
+    "link_owner": "Sources/Harvey Liu Zhu 2016.md",
+    "pin_replacements": {
+      "source-dd790fac-6a8a-4d5d-9bdd-134a68e2c5fc@sha256:2f3fd225d9b0a56777e226217c84021760ebcd98481f6777aff56205ee09e6a5": "source-dd790fac-6a8a-4d5d-9bdd-134a68e2c5fc@sha256:addc773a30e6c62e08a3bad3acbf6b42973f1d0d661889969524c894c1448ea0"
+    }
+  },
+  "Records/Sources/source_revision-50dbd598-59ab-4269-baac-36231b3282c7.md": {
+    "old": "sha256:3c7d5fa15b8ff29c2f8c62ab76a9fd7164679cd53f3ac0425fc968e0497764c5",
+    "new": "sha256:4c1f4ee53af25fa3e8c0d54221671e62a981c55e0d3b17145a2e7af8759c6bc6",
+    "link_owner": "Sources/Forecasting Principles and Practice.md",
+    "pin_replacements": {}
+  },
+  "Records/Sources/source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a.md": {
+    "old": "sha256:911651ad6679fc975894efd1b3967e68d206f7dbae3822c67070a9eaeb8c9a42",
+    "new": "sha256:62218e28f923e58a261583930a3fb6f903e863f15ef8c77329885414f3a7ad86",
+    "link_owner": "Sources/Davis Fuenzalida Taylor 2019.md",
+    "pin_replacements": {
+      "source-19c8905b-355f-42c6-ab91-046023cc4fdb@sha256:f2486486f2c67d177f4cf0812636071234beecde1f3817a4d02031eda5eac8f5": "source-19c8905b-355f-42c6-ab91-046023cc4fdb@sha256:f97aad76a70cb5bc8840a3359d0704bedcfa5f27215557075da2eed3a9365c25"
+    }
+  },
+  "Records/Sources/source_revision-7125f5ab-e5a8-451b-94bd-8d4afaf9c4e6.md": {
+    "old": "sha256:7f7c0de2f7ed12e152e1b38b18772d612a0b671ef5df3dc37ee21aaef3d6a978",
+    "new": "sha256:53317ac0b7e0688392a1ba11532ece8694e2345be7c1cb633f1784aa83ab58ed",
+    "link_owner": "Sources/Carr Lopez de Prado 2014.md",
+    "pin_replacements": {
+      "source-84eafa40-5e11-497c-9e05-d1c650c282d3@sha256:a99a72a002e708840456738051545fb28180d0a7788aae2e2c0fdfd6dc5ac8a6": "source-84eafa40-5e11-497c-9e05-d1c650c282d3@sha256:cf84af6d18c37640b91f2abe03948d4af02f453c83c4cad920eb4c61f269a906"
+    }
+  },
+  "Records/Sources/source_revision-7210465c-52ae-4268-b749-325e1b0cf970.md": {
+    "old": "sha256:c71b3abb29258312ba6681812a2c45c7604c5316f4d125140df1bb08b9a38a81",
+    "new": "sha256:55f23982fc133a5ccecf68a00e873190cca5eb7eb4b2546f420a4d6dd5734779",
+    "link_owner": "Sources/Diebold Mariano 1995.md",
+    "pin_replacements": {
+      "source-61c4cd58-1522-479c-920b-5dc6af4b521d@sha256:4b3a619ba1e46b199d9388468d2630ba1adc38dd1174d5f48303aabae44a04e9": "source-61c4cd58-1522-479c-920b-5dc6af4b521d@sha256:7c45a8d009666e3d6c913e3d3520cdfadee61598810f671def66f052a1856271"
+    }
+  },
+  "Records/Sources/source_revision-77ab70e1-f959-4930-9761-e7c2cfc1bc95.md": {
+    "old": "sha256:c5405bc4e2ca13548ed931ca073ac9a6b6370aa2a08dfe0c447ab59a19d79ccc",
+    "new": "sha256:7c806d2b50cda3ec0e2e5fd3d66615682736e8f86d309f44ead34388b8f919ef",
+    "link_owner": "Sources/Novy-Marx 2015.md",
+    "pin_replacements": {
+      "source-a832409e-d076-4e76-b571-ad2db3367182@sha256:fb728aefd23eda5e524217a27802ec8382e1de34c9c2610623860fd9f935a482": "source-a832409e-d076-4e76-b571-ad2db3367182@sha256:f4c560850bd51f4932a8958e1295379a9eb049486fecff7528258ed8d807aa09"
+    }
+  },
+  "Records/Sources/source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c.md": {
+    "old": "sha256:440add5cac7fc14d1a41dd63dffa674806f2c373e868dea8693546784a3c5192",
+    "new": "sha256:c2cd00dd96e8b2486ca6a4e71aeea03f3ad1c25dbd10b205d1212af3c6a863d7",
+    "link_owner": "Sources/Moreira Muir 2017.md",
+    "pin_replacements": {
+      "source-c360f52e-c026-4934-89e6-43f1eda19459@sha256:bfc43c5ba4a8e09ecdcdf3f951e4cf3a198e68560eb24605c92c18e9136aecd2": "source-c360f52e-c026-4934-89e6-43f1eda19459@sha256:7c17e0ae1877aa596fc139b48657204f933c76fa8253d886a75f6a9e0c4f62db"
+    }
+  },
+  "Records/Sources/source_revision-9741af58-e71e-4120-af80-502057ab5048.md": {
+    "old": "sha256:f29b94ca26444a81df83e046d749443930846d032deba7ac3f7357af61edfbb4",
+    "new": "sha256:90b0ce8907f47be44488e5521600bb2244049de7fbb6c23e19929547f29637d3",
+    "link_owner": "Sources/Bacry Mastromatteo Muzy 2015.md",
+    "pin_replacements": {
+      "source-e4c56f6f-99e9-4ff1-b979-aef5fd768098@sha256:99831ff3cc056c87ac6c62927aafddef4525f3aa3681e1397dd81c03a31a74b4": "source-e4c56f6f-99e9-4ff1-b979-aef5fd768098@sha256:2a5662ce5bb3e0116a143b8ad7a60774dc537c6cdbd3c1e6bad4f3134bea0530"
+    }
+  },
+  "Records/Sources/source_revision-da74e7f1-b89b-47a5-a799-c5b5af4c197e.md": {
+    "old": "sha256:6e4a692d70227a9d4c5df8f253f2b90454b515898e030f8d311e9189ea23b1c4",
+    "new": "sha256:a9d56290c5e1ac9e3a801c9bd836936de1fa353581a2620373fc211b90084a96",
+    "link_owner": "Sources/Athey Imbens 2017.md",
+    "pin_replacements": {
+      "source-8594f1ae-2c17-4479-bd51-eae44aa7f014@sha256:1a4d34caa5050a1345a0ceb1b71935dac679c720adee7a14df267f48933478aa": "source-8594f1ae-2c17-4479-bd51-eae44aa7f014@sha256:0d63f1181053acd71fe4d37d6afc899c72709e5ec9ac69fb604ae1ce45d2ccfb"
+    }
+  }
+}

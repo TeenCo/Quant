@@ -42,6 +42,17 @@ def endpoint(n):
 def smooth(x,kind,n,other=None):
     if kind=="raw":
         return x
+    import native_v4 as native
+    if native.LIB.exists() and kind!="pca":
+        if kind=="fourier":
+            impulse=np.zeros(n)
+            impulse[-1]=1.
+            weights=np.fft.rfft(impulse)
+            weights[max(2,n//6):]=0
+            return native.smooth(x,n,4,np.fft.irfft(weights,n=n))
+        if kind=="savgol":
+            return native.smooth(x,n,4,endpoint(n))
+        return native.smooth(x,n,("ema","kalman","median","wavelet").index(kind))
     y=np.full(len(x),np.nan)
     if kind in ("ema","kalman"):
         value=x[0]

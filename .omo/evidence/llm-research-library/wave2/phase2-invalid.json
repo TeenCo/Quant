@@ -1,0 +1,29 @@
+{
+  "schema_version": "1",
+  "audit_root": "Research/Tests/fixtures/invalid",
+  "requested_paths": [],
+  "safety_scope": "global",
+  "records": [
+    {
+      "path": "concept.md",
+      "record_id": "concept-00000000-0000-4000-8000-000000000001",
+      "record_type": "concept",
+      "revision_id": "sha256:10dca823547dac5a8ccf17979bd8c5272b18cc6aa2f2caf34de429808c0317e9"
+    }
+  ],
+  "diagnostics": [
+    {
+      "path": "concept.md",
+      "record_id": "concept-00000000-0000-4000-8000-000000000001",
+      "field": "schema_version",
+      "message": "only schema version 1 is supported"
+    },
+    {
+      "path": "concept.md",
+      "record_id": "concept-00000000-0000-4000-8000-000000000001",
+      "field": "revision_id",
+      "message": "content digest mismatch; computed sha256:10dca823547dac5a8ccf17979bd8c5272b18cc6aa2f2caf34de429808c0317e9"
+    }
+  ],
+  "valid": false
+}

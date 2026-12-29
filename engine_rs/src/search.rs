@@ -59,6 +59,48 @@ pub struct Network {
     pub permutations: Vec<Vec<usize>>,
 }
 impl Network {
+    pub fn from_flat(values: &[f64]) -> Self {
+        let mut i = 0;
+        let mut read = |n: usize| {
+            i += n;
+            values[i - n..i].to_vec()
+        };
+        let layers = [(96, 96), (96, 96), (96, 4)].map(|(n, width)| Layer {
+            width,
+            weights: read(n * width),
+            bias: read(width),
+        });
+        Self {
+            layers,
+            permutations: vec![],
+        }
+    }
+    pub fn fit_vectors(&mut self, data: &[f64], epochs: usize, weights: &mut [f64]) {
+        let mut samples: Vec<([f64; 96], [f64; 4])> = data
+            .as_chunks::<100>()
+            .0
+            .iter()
+            .map(|row| (row[..96].try_into().unwrap(), row[96..].try_into().unwrap()))
+            .collect();
+        self.train(&mut samples, epochs);
+        for (target, value) in weights.iter_mut().zip(
+            self.layers
+                .iter()
+                .flat_map(|l| l.weights.iter().chain(&l.bias)),
+        ) {
+            *target = *value
+        }
+    }
+    pub fn infer(&self, data: &[f64], out: &mut [f64]) {
+        for (x, y) in data
+            .as_chunks::<96>()
+            .0
+            .iter()
+            .zip(out.as_chunks_mut::<4>().0.iter_mut())
+        {
+            y.copy_from_slice(&self.predict(x, &mut [0.; 96], &mut [0.; 96]));
+        }
+    }
     pub fn read(root: &Path, seed: usize) -> Self {
         let data = fs::read_to_string(root.join(format!("{seed}.txt"))).unwrap();
         let mut lines = data.lines();
@@ -112,6 +154,9 @@ impl Network {
                     .then(|| (Rule::at(id).features(), [score, -s.risk, s.sr(), s.share()]))
             })
             .collect();
+        self.train(&mut samples, 50);
+    }
+    fn train<const D: usize>(&mut self, samples: &mut [([f64; D], [f64; 4])], epochs: usize) {
         if samples.len() < 2 {
             return;
         }
@@ -125,17 +170,17 @@ impl Network {
                 / n)
                 .sqrt()
                 .max(1e-8);
-            for (_, y) in &mut samples {
+            for (_, y) in samples.iter_mut() {
                 y[j] = (y[j] - mean) / sd
             }
         }
         let mut grad = self.layers.clone();
-        for _ in 0..50 {
+        for _ in 0..epochs {
             for layer in &mut grad {
                 layer.weights.fill(0.);
                 layer.bias.fill(0.)
             }
-            for (x, y) in &samples {
+            for (x, y) in samples.iter() {
                 let (mut h, mut k, mut dh, mut dk) = ([0.; 96], [0.; 96], [0.; 96], [0.; 96]);
                 let mut err = self.predict(x, &mut h, &mut k);
                 for j in 0..4 {

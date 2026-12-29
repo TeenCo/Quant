@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation\Research\Tools\validate_llm_research_library.py", line 440, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation\Research\Tools\validate_llm_research_library.py", line 421, in main
+    records, diagnostics = scan(args.root, args.strict, tuple(args.paths))
+                           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation\Research\Tools\validate_llm_research_library.py", line 113, in scan
+    collision_map[path_key(relative)].append(relative)
+                  ~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation\Research\Tools\llm_research_record_format.py", line 398, in path_key
+    return unicodedata.normalize("NFC", unicodedata.normalize("NFC", path).casefold())
+                                                                     ^^^^
+NameError: name 'path' is not defined. Did you mean: 'Path'?
+exit_code=1
+report_present=no

@@ -1,0 +1,1509 @@
+{
+  "H2-timestamp-validate": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\validate_llm_research_library.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-timestamp",
+      "--report",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-timestamp-validate-validator.json"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "report": {
+      "schema_version": "1",
+      "audit_root": "C:/Users/Dell/Desktop/Quant/.omo/evidence/llm-resume-2026-12-10/st_01a2622a-retry/st_01a2622a-2k2joh06/H2-timestamp",
+      "requested_paths": [],
+      "safety_scope": "global",
+      "records": [
+        {
+          "path": "dataset.md",
+          "record_id": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "dataset",
+          "revision_id": "sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+        },
+        {
+          "path": "source.md",
+          "record_id": "source-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "source",
+          "revision_id": "sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+        },
+        {
+          "path": "source_revision.md",
+          "record_id": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "source_revision",
+          "revision_id": "sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+        },
+        {
+          "path": "variable.md",
+          "record_id": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "variable",
+          "revision_id": "sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7"
+        }
+      ],
+      "diagnostics": [],
+      "valid": true
+    },
+    "dataset_fixture": "---\nrevision_id: \"sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3\"\nschema_version: \"1\"\nrecord_id: \"dataset-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"dataset\"\ntitle: \"QA dataset\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"cites|source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"]\nprovider_product_query: \"Synthetic QA metadata.\"\nsource_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nuniverse_identifiers: \"Synthetic QA metadata.\"\nadvertised_coverage: \"2026-10-19\"\nacquired_coverage: \"2026-10-19\"\nqc_performed: []\nqc_findings: []\nacquisition_state: \"complete\"\nfitness: \"fit\"\nfitness_use: \"Synthetic QA metadata.\"\nschema_keys: \"Synthetic QA metadata.\"\nrevision_policy: \"Synthetic QA metadata.\"\ntime_semantics: \"Observation day 2026-10-19; retrieval timestamp is capture only.\"\nmissingness_biases: []\navailability_precision: \"timestamp|2026-10-19T13:45:00Z\"\n---\nSynthetic fixture dataset.\n"
+  },
+  "H2-timestamp-root": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\build_llm_research_index.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-timestamp",
+      "--out",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-timestamp-root-out",
+      "--record-id",
+      "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+      "--revision",
+      "sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "before": {},
+    "after": {
+      "packets/456b1786e54a2f44fd14f93918bb5eab7966a0203f4bb2eb06f1a3a6ce0d925f.json": "sha256:d6ca2656d217bf4e641fd9140e51fc5cb320b3c853ca033d8313d5edcb645622"
+    },
+    "manifests": {
+      "packets/456b1786e54a2f44fd14f93918bb5eab7966a0203f4bb2eb06f1a3a6ce0d925f.json": {
+        "caveats": [
+          "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3:limitations: No empirical evidence.",
+          "source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f:limitations: No empirical evidence.",
+          "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6:limitations: No empirical evidence."
+        ],
+        "exclusions": [],
+        "packet_id": "sha256:456b1786e54a2f44fd14f93918bb5eab7966a0203f4bb2eb06f1a3a6ce0d925f",
+        "references": [
+          {
+            "from": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3",
+            "relation": "cites",
+            "status": "resolved",
+            "to": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+          },
+          {
+            "from": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6",
+            "relation": "version_of",
+            "status": "resolved",
+            "to": "source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+          }
+        ],
+        "roots": [
+          "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+        ],
+        "snapshots": [
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3\"\nschema_version: \"1\"\nrecord_id: \"dataset-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"dataset\"\ntitle: \"QA dataset\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"cites|source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"]\nprovider_product_query: \"Synthetic QA metadata.\"\nsource_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nuniverse_identifiers: \"Synthetic QA metadata.\"\nadvertised_coverage: \"2026-10-19\"\nacquired_coverage: \"2026-10-19\"\nqc_performed: []\nqc_findings: []\nacquisition_state: \"complete\"\nfitness: \"fit\"\nfitness_use: \"Synthetic QA metadata.\"\nschema_keys: \"Synthetic QA metadata.\"\nrevision_policy: \"Synthetic QA metadata.\"\ntime_semantics: \"Observation day 2026-10-19; retrieval timestamp is capture only.\"\nmissingness_biases: []\navailability_precision: \"timestamp|2026-10-19T13:45:00Z\"\n---\nSynthetic fixture dataset.\n",
+            "path_at_capture": "dataset.md",
+            "record_id": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f\"\nschema_version: \"1\"\nrecord_id: \"source-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"source\"\ntitle: \"QA source\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: []\nauthors: []\nsource_kind: \"Synthetic QA metadata.\"\noriginal_locator: \"Synthetic QA metadata.\"\npublication_info: \"Synthetic QA metadata.\"\n---\nSynthetic fixture source.\n",
+            "path_at_capture": "source.md",
+            "record_id": "source-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"\nschema_version: \"1\"\nrecord_id: \"source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"source_revision\"\ntitle: \"QA source_revision\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"version_of|source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f\"]\noriginal_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nlocator: \"Synthetic QA metadata.\"\nreview_depth: \"full_text\"\nasset_reference: \"Synthetic QA metadata.\"\naccess_limitations: []\nexport_content: \"permitted\"\n---\nSynthetic fixture source_revision.\n",
+            "path_at_capture": "source_revision.md",
+            "record_id": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+          }
+        ]
+      }
+    },
+    "marker_in_artifacts": false
+  },
+  "H2-timestamp-index": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\build_llm_research_index.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-timestamp",
+      "--out",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-timestamp-index-out"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "before": {},
+    "after": {
+      "index.json": "sha256:9874f6d6e9a6ec6c0be2216cff6ea367ae172f875888294411812e510c5c6f46"
+    },
+    "manifests": {
+      "index.json": {
+        "caveats": [
+          "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3:limitations: No empirical evidence.",
+          "source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f:limitations: No empirical evidence.",
+          "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6:limitations: No empirical evidence.",
+          "variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7:limitations: No empirical evidence."
+        ],
+        "exclusions": [],
+        "packet_id": "sha256:5f07ec8d6bf51f2a312f889c2fd038cc5327b3ff6934ce903ab441cc5dbb29ea",
+        "references": [
+          {
+            "from": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3",
+            "relation": "cites",
+            "status": "resolved",
+            "to": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+          },
+          {
+            "from": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6",
+            "relation": "version_of",
+            "status": "resolved",
+            "to": "source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+          },
+          {
+            "from": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7",
+            "relation": "derived_from",
+            "status": "resolved",
+            "to": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+          }
+        ],
+        "roots": [],
+        "snapshots": [
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3\"\nschema_version: \"1\"\nrecord_id: \"dataset-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"dataset\"\ntitle: \"QA dataset\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"cites|source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"]\nprovider_product_query: \"Synthetic QA metadata.\"\nsource_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nuniverse_identifiers: \"Synthetic QA metadata.\"\nadvertised_coverage: \"2026-10-19\"\nacquired_coverage: \"2026-10-19\"\nqc_performed: []\nqc_findings: []\nacquisition_state: \"complete\"\nfitness: \"fit\"\nfitness_use: \"Synthetic QA metadata.\"\nschema_keys: \"Synthetic QA metadata.\"\nrevision_policy: \"Synthetic QA metadata.\"\ntime_semantics: \"Observation day 2026-10-19; retrieval timestamp is capture only.\"\nmissingness_biases: []\navailability_precision: \"timestamp|2026-10-19T13:45:00Z\"\n---\nSynthetic fixture dataset.\n",
+            "path_at_capture": "dataset.md",
+            "record_id": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f\"\nschema_version: \"1\"\nrecord_id: \"source-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"source\"\ntitle: \"QA source\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: []\nauthors: []\nsource_kind: \"Synthetic QA metadata.\"\noriginal_locator: \"Synthetic QA metadata.\"\npublication_info: \"Synthetic QA metadata.\"\n---\nSynthetic fixture source.\n",
+            "path_at_capture": "source.md",
+            "record_id": "source-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"\nschema_version: \"1\"\nrecord_id: \"source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"source_revision\"\ntitle: \"QA source_revision\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"version_of|source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f\"]\noriginal_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nlocator: \"Synthetic QA metadata.\"\nreview_depth: \"full_text\"\nasset_reference: \"Synthetic QA metadata.\"\naccess_limitations: []\nexport_content: \"permitted\"\n---\nSynthetic fixture source_revision.\n",
+            "path_at_capture": "source_revision.md",
+            "record_id": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7\"\nschema_version: \"1\"\nrecord_id: \"variable-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"variable\"\ntitle: \"QA variable\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"derived_from|dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3\"]\ndefinition: \"Synthetic QA metadata.\"\nkey_granularity: \"Synthetic QA metadata.\"\nunits_currency: \"Synthetic QA metadata.\"\nvalid_domain: \"Synthetic QA metadata.\"\nnull_policy: \"Synthetic QA metadata.\"\nnative_frequency: \"Synthetic QA metadata.\"\nreference_time: \"Synthetic QA metadata.\"\nevent_time: \"Synthetic QA metadata.\"\npublication_time: \"Synthetic QA metadata.\"\nreceipt_time: \"Synthetic QA metadata.\"\nprocessing_time: \"Synthetic QA metadata.\"\ndecision_time: \"Synthetic QA metadata.\"\ntimezone_calendar: \"Synthetic QA metadata.\"\navailability_cutoff: \"Synthetic QA metadata.\"\nrevision_policy: \"Synthetic QA metadata.\"\nadjustment_policy: \"Synthetic QA metadata.\"\n---\nSynthetic fixture variable.\n",
+            "path_at_capture": "variable.md",
+            "record_id": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7"
+          }
+        ]
+      }
+    },
+    "marker_in_artifacts": false
+  },
+  "H2-timestamp-dep": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\build_llm_research_index.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-timestamp",
+      "--out",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-timestamp-dep-out",
+      "--record-id",
+      "variable-72461310-8aa1-40c1-ad12-b440f991ab2c",
+      "--revision",
+      "sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "before": {},
+    "after": {
+      "packets/ab80286ff6ebf61c3c712803a3290223adb2de1bb4bf1239de5908d7a3375c2e.json": "sha256:e28659891d9c156ff7756d42daa77c26df95f29ca54b66f2bcdbed361956239c"
+    },
+    "manifests": {
+      "packets/ab80286ff6ebf61c3c712803a3290223adb2de1bb4bf1239de5908d7a3375c2e.json": {
+        "caveats": [
+          "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3:limitations: No empirical evidence.",
+          "source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f:limitations: No empirical evidence.",
+          "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6:limitations: No empirical evidence.",
+          "variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7:limitations: No empirical evidence."
+        ],
+        "exclusions": [],
+        "packet_id": "sha256:ab80286ff6ebf61c3c712803a3290223adb2de1bb4bf1239de5908d7a3375c2e",
+        "references": [
+          {
+            "from": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3",
+            "relation": "cites",
+            "status": "resolved",
+            "to": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+          },
+          {
+            "from": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6",
+            "relation": "version_of",
+            "status": "resolved",
+            "to": "source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+          },
+          {
+            "from": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7",
+            "relation": "derived_from",
+            "status": "resolved",
+            "to": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+          }
+        ],
+        "roots": [
+          "variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7"
+        ],
+        "snapshots": [
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3\"\nschema_version: \"1\"\nrecord_id: \"dataset-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"dataset\"\ntitle: \"QA dataset\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"cites|source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"]\nprovider_product_query: \"Synthetic QA metadata.\"\nsource_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nuniverse_identifiers: \"Synthetic QA metadata.\"\nadvertised_coverage: \"2026-10-19\"\nacquired_coverage: \"2026-10-19\"\nqc_performed: []\nqc_findings: []\nacquisition_state: \"complete\"\nfitness: \"fit\"\nfitness_use: \"Synthetic QA metadata.\"\nschema_keys: \"Synthetic QA metadata.\"\nrevision_policy: \"Synthetic QA metadata.\"\ntime_semantics: \"Observation day 2026-10-19; retrieval timestamp is capture only.\"\nmissingness_biases: []\navailability_precision: \"timestamp|2026-10-19T13:45:00Z\"\n---\nSynthetic fixture dataset.\n",
+            "path_at_capture": "dataset.md",
+            "record_id": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f\"\nschema_version: \"1\"\nrecord_id: \"source-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"source\"\ntitle: \"QA source\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: []\nauthors: []\nsource_kind: \"Synthetic QA metadata.\"\noriginal_locator: \"Synthetic QA metadata.\"\npublication_info: \"Synthetic QA metadata.\"\n---\nSynthetic fixture source.\n",
+            "path_at_capture": "source.md",
+            "record_id": "source-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"\nschema_version: \"1\"\nrecord_id: \"source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"source_revision\"\ntitle: \"QA source_revision\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"version_of|source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f\"]\noriginal_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nlocator: \"Synthetic QA metadata.\"\nreview_depth: \"full_text\"\nasset_reference: \"Synthetic QA metadata.\"\naccess_limitations: []\nexport_content: \"permitted\"\n---\nSynthetic fixture source_revision.\n",
+            "path_at_capture": "source_revision.md",
+            "record_id": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7\"\nschema_version: \"1\"\nrecord_id: \"variable-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"variable\"\ntitle: \"QA variable\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"derived_from|dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3\"]\ndefinition: \"Synthetic QA metadata.\"\nkey_granularity: \"Synthetic QA metadata.\"\nunits_currency: \"Synthetic QA metadata.\"\nvalid_domain: \"Synthetic QA metadata.\"\nnull_policy: \"Synthetic QA metadata.\"\nnative_frequency: \"Synthetic QA metadata.\"\nreference_time: \"Synthetic QA metadata.\"\nevent_time: \"Synthetic QA metadata.\"\npublication_time: \"Synthetic QA metadata.\"\nreceipt_time: \"Synthetic QA metadata.\"\nprocessing_time: \"Synthetic QA metadata.\"\ndecision_time: \"Synthetic QA metadata.\"\ntimezone_calendar: \"Synthetic QA metadata.\"\navailability_cutoff: \"Synthetic QA metadata.\"\nrevision_policy: \"Synthetic QA metadata.\"\nadjustment_policy: \"Synthetic QA metadata.\"\n---\nSynthetic fixture variable.\n",
+            "path_at_capture": "variable.md",
+            "record_id": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7"
+          }
+        ]
+      }
+    },
+    "marker_in_artifacts": false
+  },
+  "H2-timestamp-approval-validate": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\validate_llm_research_library.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-timestamp-complete-chain",
+      "--report",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-timestamp-approval-validate-validator.json"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "report": {
+      "schema_version": "1",
+      "audit_root": "C:/Users/Dell/Desktop/Quant/.omo/evidence/llm-resume-2026-12-10/st_01a2622a-retry/st_01a2622a-2k2joh06/H2-timestamp-complete-chain",
+      "requested_paths": [],
+      "safety_scope": "global",
+      "records": [
+        {
+          "path": "approval.md",
+          "record_id": "approval-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "approval",
+          "revision_id": "sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1"
+        },
+        {
+          "path": "claim.md",
+          "record_id": "claim-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "claim",
+          "revision_id": "sha256:77171a6e7877b5e65828dda2de71c89bbc29b18e66727356a67f59d42730fd5f"
+        },
+        {
+          "path": "concept.md",
+          "record_id": "concept-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "concept",
+          "revision_id": "sha256:524587ba1944453cc7e12d1677925859d4c126593f10b60a963d167c5e9441ca"
+        },
+        {
+          "path": "dataset.md",
+          "record_id": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "dataset",
+          "revision_id": "sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+        },
+        {
+          "path": "evidence_assessment.md",
+          "record_id": "evidence_assessment-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "evidence_assessment",
+          "revision_id": "sha256:83ee843161b21d7726f7ab84611538bafa99506a7f58f78c32296808b7d8437b"
+        },
+        {
+          "path": "experiment_specification.md",
+          "record_id": "experiment_specification-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "experiment_specification",
+          "revision_id": "sha256:8016d724dcda1c1ff82a912ae189b02d7664d537b6206aff9b6f6100b8224e58"
+        },
+        {
+          "path": "hypothesis.md",
+          "record_id": "hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "hypothesis",
+          "revision_id": "sha256:6b6c3e44c76624592887d3a79345c659757829d948eceef37909b1b873c2849e"
+        },
+        {
+          "path": "method.md",
+          "record_id": "method-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "method",
+          "revision_id": "sha256:fc55b4802f216964391d6a028a50dcb135cfe694bef9e227d3d5f24aa96ee50a"
+        },
+        {
+          "path": "run_result.md",
+          "record_id": "run_result-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "run_result",
+          "revision_id": "sha256:8910d282a4f274448c5383b3337a14a17d77d1100e8c5dbf527581387279acc2"
+        },
+        {
+          "path": "source.md",
+          "record_id": "source-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "source",
+          "revision_id": "sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+        },
+        {
+          "path": "source_revision.md",
+          "record_id": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "source_revision",
+          "revision_id": "sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+        },
+        {
+          "path": "transformation.md",
+          "record_id": "transformation-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "transformation",
+          "revision_id": "sha256:e44e28c33a66ec4777ed65fac508b7b4e4e15555d4ac6107a263db29f8dad5fb"
+        },
+        {
+          "path": "variable.md",
+          "record_id": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "variable",
+          "revision_id": "sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7"
+        }
+      ],
+      "diagnostics": [],
+      "valid": true
+    }
+  },
+  "H2-timestamp-approval-packet": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\build_llm_research_index.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-timestamp-complete-chain",
+      "--out",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-timestamp-approval-packet-out",
+      "--record-id",
+      "approval-72461310-8aa1-40c1-ad12-b440f991ab2c",
+      "--revision",
+      "sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "before": {},
+    "after": {
+      "packets/b4090f0f2aa2a9fb85a0cf3b5371d77b700bbf198bd9e69dc82cf09d6f4cb56f.json": "sha256:061b3e8595a59c6aebc57bac961d94a29d88d2a2ad4b79224c08e4e2216e430a"
+    },
+    "manifests": {
+      "packets/b4090f0f2aa2a9fb85a0cf3b5371d77b700bbf198bd9e69dc82cf09d6f4cb56f.json": {
+        "caveats": [
+          "approval-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1:limitations: No empirical evidence.",
+          "claim-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:77171a6e7877b5e65828dda2de71c89bbc29b18e66727356a67f59d42730fd5f:limitations: No empirical evidence.",
+          "concept-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:524587ba1944453cc7e12d1677925859d4c126593f10b60a963d167c5e9441ca:limitations: No empirical evidence.",
+          "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3:limitations: No empirical evidence.",
+          "evidence_assessment-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:83ee843161b21d7726f7ab84611538bafa99506a7f58f78c32296808b7d8437b:limitations: No empirical evidence.",
+          "experiment_specification-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8016d724dcda1c1ff82a912ae189b02d7664d537b6206aff9b6f6100b8224e58:limitations: No empirical evidence.",
+          "hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:6b6c3e44c76624592887d3a79345c659757829d948eceef37909b1b873c2849e:limitations: No empirical evidence.",
+          "method-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:fc55b4802f216964391d6a028a50dcb135cfe694bef9e227d3d5f24aa96ee50a:limitations: No empirical evidence.",
+          "run_result-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8910d282a4f274448c5383b3337a14a17d77d1100e8c5dbf527581387279acc2:limitations: No empirical evidence.",
+          "source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f:limitations: No empirical evidence.",
+          "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6:limitations: No empirical evidence.",
+          "transformation-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:e44e28c33a66ec4777ed65fac508b7b4e4e15555d4ac6107a263db29f8dad5fb:limitations: No empirical evidence.",
+          "variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7:limitations: No empirical evidence."
+        ],
+        "exclusions": [],
+        "packet_id": "sha256:b4090f0f2aa2a9fb85a0cf3b5371d77b700bbf198bd9e69dc82cf09d6f4cb56f",
+        "references": [
+          {
+            "from": "approval-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1",
+            "relation": "approves",
+            "status": "resolved",
+            "to": "hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:6b6c3e44c76624592887d3a79345c659757829d948eceef37909b1b873c2849e"
+          },
+          {
+            "from": "approval-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1",
+            "relation": "reviewed_revisions",
+            "status": "resolved",
+            "to": "claim-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:77171a6e7877b5e65828dda2de71c89bbc29b18e66727356a67f59d42730fd5f"
+          },
+          {
+            "from": "approval-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1",
+            "relation": "reviewed_revisions",
+            "status": "resolved",
+            "to": "concept-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:524587ba1944453cc7e12d1677925859d4c126593f10b60a963d167c5e9441ca"
+          },
+          {
+            "from": "approval-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1",
+            "relation": "reviewed_revisions",
+            "status": "resolved",
+            "to": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+          },
+          {
+            "from": "approval-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1",
+            "relation": "reviewed_revisions",
+            "status": "resolved",
+            "to": "evidence_assessment-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:83ee843161b21d7726f7ab84611538bafa99506a7f58f78c32296808b7d8437b"
+          },
+          {
+            "from": "approval-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1",
+            "relation": "reviewed_revisions",
+            "status": "resolved",
+            "to": "experiment_specification-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8016d724dcda1c1ff82a912ae189b02d7664d537b6206aff9b6f6100b8224e58"
+          },
+          {
+            "from": "approval-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1",
+            "relation": "reviewed_revisions",
+            "status": "resolved",
+            "to": "hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:6b6c3e44c76624592887d3a79345c659757829d948eceef37909b1b873c2849e"
+          },
+          {
+            "from": "approval-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1",
+            "relation": "reviewed_revisions",
+            "status": "resolved",
+            "to": "method-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:fc55b4802f216964391d6a028a50dcb135cfe694bef9e227d3d5f24aa96ee50a"
+          },
+          {
+            "from": "approval-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1",
+            "relation": "reviewed_revisions",
+            "status": "resolved",
+            "to": "run_result-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8910d282a4f274448c5383b3337a14a17d77d1100e8c5dbf527581387279acc2"
+          },
+          {
+            "from": "approval-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1",
+            "relation": "reviewed_revisions",
+            "status": "resolved",
+            "to": "source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+          },
+          {
+            "from": "approval-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1",
+            "relation": "reviewed_revisions",
+            "status": "resolved",
+            "to": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+          },
+          {
+            "from": "approval-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1",
+            "relation": "reviewed_revisions",
+            "status": "resolved",
+            "to": "transformation-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:e44e28c33a66ec4777ed65fac508b7b4e4e15555d4ac6107a263db29f8dad5fb"
+          },
+          {
+            "from": "approval-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1",
+            "relation": "reviewed_revisions",
+            "status": "resolved",
+            "to": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7"
+          },
+          {
+            "from": "claim-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:77171a6e7877b5e65828dda2de71c89bbc29b18e66727356a67f59d42730fd5f",
+            "relation": "cites",
+            "status": "resolved",
+            "to": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+          },
+          {
+            "from": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3",
+            "relation": "cites",
+            "status": "resolved",
+            "to": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+          },
+          {
+            "from": "evidence_assessment-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:83ee843161b21d7726f7ab84611538bafa99506a7f58f78c32296808b7d8437b",
+            "relation": "assesses",
+            "status": "resolved",
+            "to": "claim-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:77171a6e7877b5e65828dda2de71c89bbc29b18e66727356a67f59d42730fd5f"
+          },
+          {
+            "from": "evidence_assessment-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:83ee843161b21d7726f7ab84611538bafa99506a7f58f78c32296808b7d8437b",
+            "relation": "based_on",
+            "status": "resolved",
+            "to": "run_result-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8910d282a4f274448c5383b3337a14a17d77d1100e8c5dbf527581387279acc2"
+          },
+          {
+            "from": "evidence_assessment-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:83ee843161b21d7726f7ab84611538bafa99506a7f58f78c32296808b7d8437b",
+            "relation": "supports",
+            "status": "resolved",
+            "to": "claim-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:77171a6e7877b5e65828dda2de71c89bbc29b18e66727356a67f59d42730fd5f"
+          },
+          {
+            "from": "experiment_specification-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8016d724dcda1c1ff82a912ae189b02d7664d537b6206aff9b6f6100b8224e58",
+            "relation": "tests",
+            "status": "resolved",
+            "to": "hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:6b6c3e44c76624592887d3a79345c659757829d948eceef37909b1b873c2849e"
+          },
+          {
+            "from": "experiment_specification-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8016d724dcda1c1ff82a912ae189b02d7664d537b6206aff9b6f6100b8224e58",
+            "relation": "uses",
+            "status": "resolved",
+            "to": "method-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:fc55b4802f216964391d6a028a50dcb135cfe694bef9e227d3d5f24aa96ee50a"
+          },
+          {
+            "from": "experiment_specification-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8016d724dcda1c1ff82a912ae189b02d7664d537b6206aff9b6f6100b8224e58",
+            "relation": "uses",
+            "status": "resolved",
+            "to": "transformation-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:e44e28c33a66ec4777ed65fac508b7b4e4e15555d4ac6107a263db29f8dad5fb"
+          },
+          {
+            "from": "hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:6b6c3e44c76624592887d3a79345c659757829d948eceef37909b1b873c2849e",
+            "relation": "uses",
+            "status": "resolved",
+            "to": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7"
+          },
+          {
+            "from": "method-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:fc55b4802f216964391d6a028a50dcb135cfe694bef9e227d3d5f24aa96ee50a",
+            "relation": "uses",
+            "status": "resolved",
+            "to": "concept-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:524587ba1944453cc7e12d1677925859d4c126593f10b60a963d167c5e9441ca"
+          },
+          {
+            "from": "run_result-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8910d282a4f274448c5383b3337a14a17d77d1100e8c5dbf527581387279acc2",
+            "relation": "executes",
+            "status": "resolved",
+            "to": "experiment_specification-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8016d724dcda1c1ff82a912ae189b02d7664d537b6206aff9b6f6100b8224e58"
+          },
+          {
+            "from": "run_result-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8910d282a4f274448c5383b3337a14a17d77d1100e8c5dbf527581387279acc2",
+            "relation": "tests",
+            "status": "resolved",
+            "to": "hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:6b6c3e44c76624592887d3a79345c659757829d948eceef37909b1b873c2849e"
+          },
+          {
+            "from": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6",
+            "relation": "version_of",
+            "status": "resolved",
+            "to": "source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+          },
+          {
+            "from": "transformation-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:e44e28c33a66ec4777ed65fac508b7b4e4e15555d4ac6107a263db29f8dad5fb",
+            "relation": "derived_from",
+            "status": "resolved",
+            "to": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7"
+          },
+          {
+            "from": "transformation-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:e44e28c33a66ec4777ed65fac508b7b4e4e15555d4ac6107a263db29f8dad5fb",
+            "relation": "produces",
+            "status": "resolved",
+            "to": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+          },
+          {
+            "from": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7",
+            "relation": "derived_from",
+            "status": "resolved",
+            "to": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+          }
+        ],
+        "roots": [
+          "approval-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1"
+        ],
+        "snapshots": [
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1\"\nschema_version: \"1\"\nrecord_id: \"approval-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"approval\"\ntitle: \"QA approval\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"approves|hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:6b6c3e44c76624592887d3a79345c659757829d948eceef37909b1b873c2849e\"]\napprover: \"Fictional reviewer\"\napprover_role: \"Synthetic research reviewer\"\ndecision: \"approved\"\ndecided_at: \"2026-10-21T00:00:00Z\"\nrationale: \"Synthetic QA metadata.\"\nreviewed_revisions: [\"claim-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:77171a6e7877b5e65828dda2de71c89bbc29b18e66727356a67f59d42730fd5f\", \"concept-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:524587ba1944453cc7e12d1677925859d4c126593f10b60a963d167c5e9441ca\", \"dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3\", \"evidence_assessment-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:83ee843161b21d7726f7ab84611538bafa99506a7f58f78c32296808b7d8437b\", \"experiment_specification-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8016d724dcda1c1ff82a912ae189b02d7664d537b6206aff9b6f6100b8224e58\", \"hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:6b6c3e44c76624592887d3a79345c659757829d948eceef37909b1b873c2849e\", \"method-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:fc55b4802f216964391d6a028a50dcb135cfe694bef9e227d3d5f24aa96ee50a\", \"run_result-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8910d282a4f274448c5383b3337a14a17d77d1100e8c5dbf527581387279acc2\", \"source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f\", \"source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\", \"transformation-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:e44e28c33a66ec4777ed65fac508b7b4e4e15555d4ac6107a263db29f8dad5fb\", \"variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7\"]\ngate_findings: [\"data|passed|run_result-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8910d282a4f274448c5383b3337a14a17d77d1100e8c5dbf527581387279acc2\", \"signal|passed|run_result-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8910d282a4f274448c5383b3337a14a17d77d1100e8c5dbf527581387279acc2\", \"robustness|passed|run_result-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8910d282a4f274448c5383b3337a14a17d77d1100e8c5dbf527581387279acc2\", \"implementation|passed|run_result-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8910d282a4f274448c5383b3337a14a17d77d1100e8c5dbf527581387279acc2\", \"monitoring|passed|run_result-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8910d282a4f274448c5383b3337a14a17d77d1100e8c5dbf527581387279acc2\"]\nreview_conditions: \"Synthetic QA metadata.\"\napproval_validity: \"current\"\n---\nSynthetic fixture approval.\n",
+            "path_at_capture": "approval.md",
+            "record_id": "approval-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:f0a26708e93f9d55910b724d44e07e2d05060c40f3a7a795779b33777a3c82c1"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:77171a6e7877b5e65828dda2de71c89bbc29b18e66727356a67f59d42730fd5f\"\nschema_version: \"1\"\nrecord_id: \"claim-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"claim\"\ntitle: \"QA claim\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"cites|source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"]\nstatement: \"Synthetic QA metadata.\"\npopulation: \"Synthetic QA metadata.\"\nsample_scope: \"Synthetic QA metadata.\"\nconditions: []\nmeasurable_meaning: \"Synthetic QA metadata.\"\nclaim_state: \"reported\"\n---\nSynthetic fixture claim.\n",
+            "path_at_capture": "claim.md",
+            "record_id": "claim-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:77171a6e7877b5e65828dda2de71c89bbc29b18e66727356a67f59d42730fd5f"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:524587ba1944453cc7e12d1677925859d4c126593f10b60a963d167c5e9441ca\"\nschema_version: \"1\"\nrecord_id: \"concept-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"concept\"\ntitle: \"QA concept\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: []\ndefinition: \"Synthetic QA metadata.\"\nassumptions: []\nexclusions: []\n---\nSynthetic fixture concept.\n",
+            "path_at_capture": "concept.md",
+            "record_id": "concept-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:524587ba1944453cc7e12d1677925859d4c126593f10b60a963d167c5e9441ca"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3\"\nschema_version: \"1\"\nrecord_id: \"dataset-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"dataset\"\ntitle: \"QA dataset\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"cites|source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"]\nprovider_product_query: \"Synthetic QA metadata.\"\nsource_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nuniverse_identifiers: \"Synthetic QA metadata.\"\nadvertised_coverage: \"2026-10-19\"\nacquired_coverage: \"2026-10-19\"\nqc_performed: []\nqc_findings: []\nacquisition_state: \"complete\"\nfitness: \"fit\"\nfitness_use: \"Synthetic QA metadata.\"\nschema_keys: \"Synthetic QA metadata.\"\nrevision_policy: \"Synthetic QA metadata.\"\ntime_semantics: \"Observation day 2026-10-19; retrieval timestamp is capture only.\"\nmissingness_biases: []\navailability_precision: \"timestamp|2026-10-19T13:45:00Z\"\n---\nSynthetic fixture dataset.\n",
+            "path_at_capture": "dataset.md",
+            "record_id": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:83ee843161b21d7726f7ab84611538bafa99506a7f58f78c32296808b7d8437b\"\nschema_version: \"1\"\nrecord_id: \"evidence_assessment-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"evidence_assessment\"\ntitle: \"QA evidence_assessment\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"assesses|claim-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:77171a6e7877b5e65828dda2de71c89bbc29b18e66727356a67f59d42730fd5f\", \"based_on|run_result-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8910d282a4f274448c5383b3337a14a17d77d1100e8c5dbf527581387279acc2\", \"supports|claim-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:77171a6e7877b5e65828dda2de71c89bbc29b18e66727356a67f59d42730fd5f\"]\nassessment_state: \"assessed\"\nassessment_relation: \"supports\"\nassessor: \"Synthetic QA metadata.\"\nassessed_at: \"2026-10-21T00:00:00Z\"\nlocator: \"Synthetic QA metadata.\"\nreview_depth: \"full_text\"\nevidence_grade: \"5\"\nrubric_version: \"Synthetic QA metadata.\"\nrationale: \"Synthetic QA metadata.\"\nrecency: \"Synthetic QA metadata.\"\nnovelty: \"Synthetic QA metadata.\"\nevidence_dependence: \"Synthetic QA metadata.\"\n---\nSynthetic fixture evidence_assessment.\n",
+            "path_at_capture": "evidence_assessment.md",
+            "record_id": "evidence_assessment-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:83ee843161b21d7726f7ab84611538bafa99506a7f58f78c32296808b7d8437b"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:8016d724dcda1c1ff82a912ae189b02d7664d537b6206aff9b6f6100b8224e58\"\nschema_version: \"1\"\nrecord_id: \"experiment_specification-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"experiment_specification\"\ntitle: \"QA experiment_specification\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"tests|hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:6b6c3e44c76624592887d3a79345c659757829d948eceef37909b1b873c2849e\", \"uses|transformation-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:e44e28c33a66ec4777ed65fac508b7b4e4e15555d4ac6107a263db29f8dad5fb\", \"uses|method-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:fc55b4802f216964391d6a028a50dcb135cfe694bef9e227d3d5f24aa96ee50a\"]\nspecification_state: \"frozen\"\nestimand_universe: \"Synthetic QA metadata.\"\nbaseline: \"Synthetic QA metadata.\"\nchronological_splits: \"Synthetic QA metadata.\"\ndependence_controls: \"Synthetic QA metadata.\"\nselection_controls: \"Synthetic QA metadata.\"\nexposure_history: []\nholdout_policy: \"Untouched reserved holdout; exploration is forbidden.\"\nparameters: \"Synthetic QA metadata.\"\ncosts: \"Synthetic QA metadata.\"\nuncertainty_method: \"Synthetic QA metadata.\"\nfalsifier_equivalence: \"Synthetic QA metadata.\"\ndecision_gates: [\"signal|p_test|primary|0.05|positive\"]\nstopping_monitoring: \"Synthetic QA metadata.\"\n---\nSynthetic fixture experiment_specification.\n",
+            "path_at_capture": "experiment_specification.md",
+            "record_id": "experiment_specification-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:8016d724dcda1c1ff82a912ae189b02d7664d537b6206aff9b6f6100b8224e58"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:6b6c3e44c76624592887d3a79345c659757829d948eceef37909b1b873c2849e\"\nschema_version: \"1\"\nrecord_id: \"hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"hypothesis\"\ntitle: \"QA hypothesis\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"uses|variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7\"]\nresearch_stage: \"validated_edge\"\nmechanism: \"Synthetic QA metadata.\"\nprediction: \"Synthetic QA metadata.\"\nuniverse: \"Synthetic QA metadata.\"\ndecision_rule_time: \"Synthetic QA metadata.\"\nhorizon: \"Synthetic QA metadata.\"\ntarget_estimand: \"Synthetic QA metadata.\"\nbaseline: \"Synthetic QA metadata.\"\nfalsifier: \"Synthetic QA metadata.\"\ndata_requirements: []\navailability_constraints: \"Synthetic QA metadata.\"\ncost_capacity: \"Synthetic QA metadata.\"\nvalidation_design: \"Synthetic QA metadata.\"\nstop_rules: []\n---\nSynthetic fixture hypothesis.\n",
+            "path_at_capture": "hypothesis.md",
+            "record_id": "hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:6b6c3e44c76624592887d3a79345c659757829d948eceef37909b1b873c2849e"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:fc55b4802f216964391d6a028a50dcb135cfe694bef9e227d3d5f24aa96ee50a\"\nschema_version: \"1\"\nrecord_id: \"method-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"method\"\ntitle: \"QA method\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"uses|concept-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:524587ba1944453cc7e12d1677925859d4c126593f10b60a963d167c5e9441ca\"]\nobjective: \"Synthetic QA metadata.\"\ninputs: []\noutputs: []\nassumptions: []\nsteps: []\napplicability: \"Synthetic QA metadata.\"\nfailure_modes: []\nvalidation_checks: []\nimplementation_locator: \"Synthetic QA metadata.\"\n---\nSynthetic fixture method.\n",
+            "path_at_capture": "method.md",
+            "record_id": "method-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:fc55b4802f216964391d6a028a50dcb135cfe694bef9e227d3d5f24aa96ee50a"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:8910d282a4f274448c5383b3337a14a17d77d1100e8c5dbf527581387279acc2\"\nschema_version: \"1\"\nrecord_id: \"run_result-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"run_result\"\ntitle: \"QA run_result\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"executes|experiment_specification-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:8016d724dcda1c1ff82a912ae189b02d7664d537b6206aff9b6f6100b8224e58\", \"tests|hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:6b6c3e44c76624592887d3a79345c659757829d948eceef37909b1b873c2849e\"]\nrun_subtype: \"Synthetic QA metadata.\"\ncode_configuration: \"Synthetic QA metadata.\"\nenvironment: \"Synthetic QA metadata.\"\nstarted_at: \"2026-10-21T00:00:00Z\"\nended_at: \"2026-10-21T00:00:00Z\"\nexecution_state: \"succeeded\"\nerrors: []\nartifacts: []\nmetrics_uncertainty: \"Synthetic QA metadata.\"\nbenchmarks: \"Synthetic QA metadata.\"\nscientific_outcome: \"supportive\"\nexposure_history: []\ngate_findings: [\"signal|p_test|primary|0.01|positive\"]\nreproducibility: \"Synthetic QA metadata.\"\n---\nSynthetic fixture run_result.\n",
+            "path_at_capture": "run_result.md",
+            "record_id": "run_result-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:8910d282a4f274448c5383b3337a14a17d77d1100e8c5dbf527581387279acc2"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f\"\nschema_version: \"1\"\nrecord_id: \"source-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"source\"\ntitle: \"QA source\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: []\nauthors: []\nsource_kind: \"Synthetic QA metadata.\"\noriginal_locator: \"Synthetic QA metadata.\"\npublication_info: \"Synthetic QA metadata.\"\n---\nSynthetic fixture source.\n",
+            "path_at_capture": "source.md",
+            "record_id": "source-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"\nschema_version: \"1\"\nrecord_id: \"source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"source_revision\"\ntitle: \"QA source_revision\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"version_of|source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f\"]\noriginal_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nlocator: \"Synthetic QA metadata.\"\nreview_depth: \"full_text\"\nasset_reference: \"Synthetic QA metadata.\"\naccess_limitations: []\nexport_content: \"permitted\"\n---\nSynthetic fixture source_revision.\n",
+            "path_at_capture": "source_revision.md",
+            "record_id": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:e44e28c33a66ec4777ed65fac508b7b4e4e15555d4ac6107a263db29f8dad5fb\"\nschema_version: \"1\"\nrecord_id: \"transformation-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"transformation\"\ntitle: \"QA transformation\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"derived_from|variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7\", \"produces|dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3\"]\nproducer: \"Synthetic QA metadata.\"\nconsumer: \"Synthetic QA metadata.\"\nformula_code_digest: \"Synthetic QA metadata.\"\nparameters: \"Synthetic QA metadata.\"\nenvironment: \"Synthetic QA metadata.\"\nkey_order: \"Synthetic QA metadata.\"\nunits: \"Synthetic QA metadata.\"\ntime_cutoff_logic: \"Synthetic QA metadata.\"\ninvariants: []\nvalidation_results: []\nfailure_disposition: \"Synthetic QA metadata.\"\n---\nSynthetic fixture transformation.\n",
+            "path_at_capture": "transformation.md",
+            "record_id": "transformation-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:e44e28c33a66ec4777ed65fac508b7b4e4e15555d4ac6107a263db29f8dad5fb"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7\"\nschema_version: \"1\"\nrecord_id: \"variable-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"variable\"\ntitle: \"QA variable\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"derived_from|dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3\"]\ndefinition: \"Synthetic QA metadata.\"\nkey_granularity: \"Synthetic QA metadata.\"\nunits_currency: \"Synthetic QA metadata.\"\nvalid_domain: \"Synthetic QA metadata.\"\nnull_policy: \"Synthetic QA metadata.\"\nnative_frequency: \"Synthetic QA metadata.\"\nreference_time: \"Synthetic QA metadata.\"\nevent_time: \"Synthetic QA metadata.\"\npublication_time: \"Synthetic QA metadata.\"\nreceipt_time: \"Synthetic QA metadata.\"\nprocessing_time: \"Synthetic QA metadata.\"\ndecision_time: \"Synthetic QA metadata.\"\ntimezone_calendar: \"Synthetic QA metadata.\"\navailability_cutoff: \"Synthetic QA metadata.\"\nrevision_policy: \"Synthetic QA metadata.\"\nadjustment_policy: \"Synthetic QA metadata.\"\n---\nSynthetic fixture variable.\n",
+            "path_at_capture": "variable.md",
+            "record_id": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7"
+          }
+        ]
+      }
+    },
+    "marker_in_artifacts": false
+  },
+  "H2-date-only-validate": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\validate_llm_research_library.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-date-only",
+      "--report",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-date-only-validate-validator.json"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "report": {
+      "schema_version": "1",
+      "audit_root": "C:/Users/Dell/Desktop/Quant/.omo/evidence/llm-resume-2026-12-10/st_01a2622a-retry/st_01a2622a-2k2joh06/H2-date-only",
+      "requested_paths": [],
+      "safety_scope": "global",
+      "records": [
+        {
+          "path": "dataset.md",
+          "record_id": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "dataset",
+          "revision_id": "sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8"
+        },
+        {
+          "path": "source.md",
+          "record_id": "source-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "source",
+          "revision_id": "sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+        },
+        {
+          "path": "source_revision.md",
+          "record_id": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "source_revision",
+          "revision_id": "sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+        },
+        {
+          "path": "variable.md",
+          "record_id": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "variable",
+          "revision_id": "sha256:47965aef92ace3df91b22503c58b4b70e6de351bf2575b5fd808959671c07bce"
+        }
+      ],
+      "diagnostics": [],
+      "valid": true
+    },
+    "dataset_fixture": "---\nrevision_id: \"sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8\"\nschema_version: \"1\"\nrecord_id: \"dataset-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"dataset\"\ntitle: \"QA dataset\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"cites|source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"]\nprovider_product_query: \"Synthetic QA metadata.\"\nsource_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nuniverse_identifiers: \"Synthetic QA metadata.\"\nadvertised_coverage: \"2026-10-19\"\nacquired_coverage: \"2026-10-19\"\nqc_performed: []\nqc_findings: []\nacquisition_state: \"complete\"\nfitness: \"fit\"\nfitness_use: \"Synthetic QA metadata.\"\nschema_keys: \"Synthetic QA metadata.\"\nrevision_policy: \"Synthetic QA metadata.\"\ntime_semantics: \"Observation day 2026-10-19; retrieval timestamp is capture only.\"\nmissingness_biases: []\navailability_precision: \"date_only\"\n---\nSynthetic fixture dataset.\n"
+  },
+  "H2-date-only-root": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\build_llm_research_index.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-date-only",
+      "--out",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-date-only-root-out",
+      "--record-id",
+      "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+      "--revision",
+      "sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8"
+    ],
+    "exit": 1,
+    "stdout": "{\"error\": \"excluded_availability_precision: dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8\"}\n",
+    "stderr": "",
+    "before": {},
+    "after": {},
+    "manifests": {},
+    "marker_in_artifacts": false
+  },
+  "H2-date-only-index": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\build_llm_research_index.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-date-only",
+      "--out",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-date-only-index-out"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "before": {},
+    "after": {
+      "index.json": "sha256:e992b2c250f84d4985696302cba8bd15bca882bfbd87abc275d5cd41855d737d"
+    },
+    "manifests": {
+      "index.json": {
+        "caveats": [
+          "source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f:limitations: No empirical evidence.",
+          "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6:limitations: No empirical evidence.",
+          "variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:47965aef92ace3df91b22503c58b4b70e6de351bf2575b5fd808959671c07bce:limitations: No empirical evidence.",
+          "variable.md:derived_from: excluded_availability_precision: dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8"
+        ],
+        "exclusions": [
+          "excluded_availability_precision: dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8",
+          "variable.md:derived_from: excluded_availability_precision: dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8"
+        ],
+        "packet_id": "sha256:72ca13a700c36654fd506c1b1fae354b120b7bb15461fc939be3182ce40273a1",
+        "references": [
+          {
+            "from": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6",
+            "relation": "version_of",
+            "status": "resolved",
+            "to": "source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+          },
+          {
+            "from": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:47965aef92ace3df91b22503c58b4b70e6de351bf2575b5fd808959671c07bce",
+            "relation": "derived_from",
+            "status": "excluded",
+            "to": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8"
+          }
+        ],
+        "roots": [],
+        "snapshots": [
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f\"\nschema_version: \"1\"\nrecord_id: \"source-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"source\"\ntitle: \"QA source\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: []\nauthors: []\nsource_kind: \"Synthetic QA metadata.\"\noriginal_locator: \"Synthetic QA metadata.\"\npublication_info: \"Synthetic QA metadata.\"\n---\nSynthetic fixture source.\n",
+            "path_at_capture": "source.md",
+            "record_id": "source-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"\nschema_version: \"1\"\nrecord_id: \"source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"source_revision\"\ntitle: \"QA source_revision\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"version_of|source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f\"]\noriginal_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nlocator: \"Synthetic QA metadata.\"\nreview_depth: \"full_text\"\nasset_reference: \"Synthetic QA metadata.\"\naccess_limitations: []\nexport_content: \"permitted\"\n---\nSynthetic fixture source_revision.\n",
+            "path_at_capture": "source_revision.md",
+            "record_id": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:47965aef92ace3df91b22503c58b4b70e6de351bf2575b5fd808959671c07bce\"\nschema_version: \"1\"\nrecord_id: \"variable-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"variable\"\ntitle: \"QA variable\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"derived_from|dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8\"]\ndefinition: \"Synthetic QA metadata.\"\nkey_granularity: \"Synthetic QA metadata.\"\nunits_currency: \"Synthetic QA metadata.\"\nvalid_domain: \"Synthetic QA metadata.\"\nnull_policy: \"Synthetic QA metadata.\"\nnative_frequency: \"Synthetic QA metadata.\"\nreference_time: \"Synthetic QA metadata.\"\nevent_time: \"Synthetic QA metadata.\"\npublication_time: \"Synthetic QA metadata.\"\nreceipt_time: \"Synthetic QA metadata.\"\nprocessing_time: \"Synthetic QA metadata.\"\ndecision_time: \"Synthetic QA metadata.\"\ntimezone_calendar: \"Synthetic QA metadata.\"\navailability_cutoff: \"Synthetic QA metadata.\"\nrevision_policy: \"Synthetic QA metadata.\"\nadjustment_policy: \"Synthetic QA metadata.\"\n---\nSynthetic fixture variable.\n",
+            "path_at_capture": "variable.md",
+            "record_id": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:47965aef92ace3df91b22503c58b4b70e6de351bf2575b5fd808959671c07bce"
+          }
+        ]
+      }
+    },
+    "marker_in_artifacts": false
+  },
+  "H2-date-only-dep": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\build_llm_research_index.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-date-only",
+      "--out",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-date-only-dep-out",
+      "--record-id",
+      "variable-72461310-8aa1-40c1-ad12-b440f991ab2c",
+      "--revision",
+      "sha256:47965aef92ace3df91b22503c58b4b70e6de351bf2575b5fd808959671c07bce"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "before": {},
+    "after": {
+      "packets/e49dea032fe79fe8527d2cc8f571908e04af0887b236dfb8eebff1bdb71acd37.json": "sha256:cfe5197f947fe292d11dc5ce4d8cb0e9b768857739e56f87dc0668e5f514acae"
+    },
+    "manifests": {
+      "packets/e49dea032fe79fe8527d2cc8f571908e04af0887b236dfb8eebff1bdb71acd37.json": {
+        "caveats": [
+          "variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:47965aef92ace3df91b22503c58b4b70e6de351bf2575b5fd808959671c07bce:limitations: No empirical evidence.",
+          "variable.md:derived_from: excluded_availability_precision: dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8"
+        ],
+        "exclusions": [
+          "variable.md:derived_from: excluded_availability_precision: dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8"
+        ],
+        "packet_id": "sha256:e49dea032fe79fe8527d2cc8f571908e04af0887b236dfb8eebff1bdb71acd37",
+        "references": [
+          {
+            "from": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:47965aef92ace3df91b22503c58b4b70e6de351bf2575b5fd808959671c07bce",
+            "relation": "derived_from",
+            "status": "excluded",
+            "to": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8"
+          }
+        ],
+        "roots": [
+          "variable-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:47965aef92ace3df91b22503c58b4b70e6de351bf2575b5fd808959671c07bce"
+        ],
+        "snapshots": [
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:47965aef92ace3df91b22503c58b4b70e6de351bf2575b5fd808959671c07bce\"\nschema_version: \"1\"\nrecord_id: \"variable-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"variable\"\ntitle: \"QA variable\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"derived_from|dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8\"]\ndefinition: \"Synthetic QA metadata.\"\nkey_granularity: \"Synthetic QA metadata.\"\nunits_currency: \"Synthetic QA metadata.\"\nvalid_domain: \"Synthetic QA metadata.\"\nnull_policy: \"Synthetic QA metadata.\"\nnative_frequency: \"Synthetic QA metadata.\"\nreference_time: \"Synthetic QA metadata.\"\nevent_time: \"Synthetic QA metadata.\"\npublication_time: \"Synthetic QA metadata.\"\nreceipt_time: \"Synthetic QA metadata.\"\nprocessing_time: \"Synthetic QA metadata.\"\ndecision_time: \"Synthetic QA metadata.\"\ntimezone_calendar: \"Synthetic QA metadata.\"\navailability_cutoff: \"Synthetic QA metadata.\"\nrevision_policy: \"Synthetic QA metadata.\"\nadjustment_policy: \"Synthetic QA metadata.\"\n---\nSynthetic fixture variable.\n",
+            "path_at_capture": "variable.md",
+            "record_id": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:47965aef92ace3df91b22503c58b4b70e6de351bf2575b5fd808959671c07bce"
+          }
+        ]
+      }
+    },
+    "marker_in_artifacts": false
+  },
+  "H2-date-only-approval-validate": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\validate_llm_research_library.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-date-only-complete-chain",
+      "--report",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-date-only-approval-validate-validator.json"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "",
+    "report": {
+      "schema_version": "1",
+      "audit_root": "C:/Users/Dell/Desktop/Quant/.omo/evidence/llm-resume-2026-12-10/st_01a2622a-retry/st_01a2622a-2k2joh06/H2-date-only-complete-chain",
+      "requested_paths": [],
+      "safety_scope": "global",
+      "records": [
+        {
+          "path": "approval.md",
+          "record_id": "approval-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "approval",
+          "revision_id": "sha256:ffa49efe8e6dcba293d64197b874243147a4b0465f8eea52101510df51399661"
+        },
+        {
+          "path": "claim.md",
+          "record_id": "claim-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "claim",
+          "revision_id": "sha256:77171a6e7877b5e65828dda2de71c89bbc29b18e66727356a67f59d42730fd5f"
+        },
+        {
+          "path": "concept.md",
+          "record_id": "concept-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "concept",
+          "revision_id": "sha256:524587ba1944453cc7e12d1677925859d4c126593f10b60a963d167c5e9441ca"
+        },
+        {
+          "path": "dataset.md",
+          "record_id": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "dataset",
+          "revision_id": "sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8"
+        },
+        {
+          "path": "evidence_assessment.md",
+          "record_id": "evidence_assessment-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "evidence_assessment",
+          "revision_id": "sha256:a0b69863576809bec59b9df5d455e840696698da0ef9920526aba23009d62d20"
+        },
+        {
+          "path": "experiment_specification.md",
+          "record_id": "experiment_specification-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "experiment_specification",
+          "revision_id": "sha256:e941b68d5582d9eef28f92be44070bd48c2dc01ec84bcf4094839d95b785df6c"
+        },
+        {
+          "path": "hypothesis.md",
+          "record_id": "hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "hypothesis",
+          "revision_id": "sha256:3211667390754155b0151301cfec3b5195076faf5d8e7d6bb3e35501b2f0b107"
+        },
+        {
+          "path": "method.md",
+          "record_id": "method-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "method",
+          "revision_id": "sha256:fc55b4802f216964391d6a028a50dcb135cfe694bef9e227d3d5f24aa96ee50a"
+        },
+        {
+          "path": "run_result.md",
+          "record_id": "run_result-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "run_result",
+          "revision_id": "sha256:1d970cc4aef5a860365d2f8085fda82f46d04b9e91592b5706485716f05f44e3"
+        },
+        {
+          "path": "source.md",
+          "record_id": "source-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "source",
+          "revision_id": "sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+        },
+        {
+          "path": "source_revision.md",
+          "record_id": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "source_revision",
+          "revision_id": "sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+        },
+        {
+          "path": "transformation.md",
+          "record_id": "transformation-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "transformation",
+          "revision_id": "sha256:784c55153b470099a86a69756af5f62754a2cac6de6bb6c3e0590f9655e9b712"
+        },
+        {
+          "path": "variable.md",
+          "record_id": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "variable",
+          "revision_id": "sha256:47965aef92ace3df91b22503c58b4b70e6de351bf2575b5fd808959671c07bce"
+        }
+      ],
+      "diagnostics": [
+        {
+          "path": "approval.md",
+          "record_id": "approval-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "field": "reviewed_revisions",
+          "message": "excluded_availability_precision: ineligible current approval dependency: dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8",
+          "cause": "excluded_availability_precision"
+        },
+        {
+          "path": "hypothesis.md",
+          "record_id": "hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "field": "research_stage",
+          "message": "validated_edge requires a current approval satisfying all gates and pinned to this exact hypothesis revision",
+          "cause": "excluded_availability_precision"
+        }
+      ],
+      "valid": false
+    }
+  },
+  "H2-date-only-approval-packet": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\build_llm_research_index.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-date-only-complete-chain",
+      "--out",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-date-only-approval-packet-out",
+      "--record-id",
+      "approval-72461310-8aa1-40c1-ad12-b440f991ab2c",
+      "--revision",
+      "sha256:ffa49efe8e6dcba293d64197b874243147a4b0465f8eea52101510df51399661"
+    ],
+    "exit": 1,
+    "stdout": "{\"error\": \"approval.md:reviewed_revisions: excluded_availability_precision: dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8\"}\n",
+    "stderr": "",
+    "before": {},
+    "after": {},
+    "manifests": {},
+    "marker_in_artifacts": false
+  },
+  "H2-legacy-validate": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\validate_llm_research_library.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-legacy",
+      "--report",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-legacy-validate-validator.json"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "report": {
+      "schema_version": "1",
+      "audit_root": "C:/Users/Dell/Desktop/Quant/.omo/evidence/llm-resume-2026-12-10/st_01a2622a-retry/st_01a2622a-2k2joh06/H2-legacy",
+      "requested_paths": [],
+      "safety_scope": "global",
+      "records": [
+        {
+          "path": "dataset.md",
+          "record_id": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "dataset",
+          "revision_id": "sha256:c199d0dd554d2724439e383f1a1256c7703958ccf71538c3011373d76e08aab7"
+        },
+        {
+          "path": "source.md",
+          "record_id": "source-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "source",
+          "revision_id": "sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+        },
+        {
+          "path": "source_revision.md",
+          "record_id": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "source_revision",
+          "revision_id": "sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+        },
+        {
+          "path": "variable.md",
+          "record_id": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "variable",
+          "revision_id": "sha256:0e150d9ef06a8d98bd0a98cdd1994505b5455825ad68ee1e1f78dd312422da57"
+        }
+      ],
+      "diagnostics": [],
+      "valid": true
+    },
+    "dataset_fixture": "---\nrevision_id: \"sha256:c199d0dd554d2724439e383f1a1256c7703958ccf71538c3011373d76e08aab7\"\nschema_version: \"1\"\nrecord_id: \"dataset-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"dataset\"\ntitle: \"QA dataset\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"cites|source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"]\nprovider_product_query: \"Synthetic QA metadata.\"\nsource_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nuniverse_identifiers: \"Synthetic QA metadata.\"\nadvertised_coverage: \"2026-10-19\"\nacquired_coverage: \"2026-10-19\"\nqc_performed: []\nqc_findings: []\nacquisition_state: \"complete\"\nfitness: \"fit\"\nfitness_use: \"Synthetic QA metadata.\"\nschema_keys: \"Synthetic QA metadata.\"\nrevision_policy: \"Synthetic QA metadata.\"\ntime_semantics: \"Observation day 2026-10-19; retrieval timestamp is capture only.\"\nmissingness_biases: []\n---\nSynthetic fixture dataset.\n"
+  },
+  "H2-legacy-root": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\build_llm_research_index.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-legacy",
+      "--out",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-legacy-root-out",
+      "--record-id",
+      "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+      "--revision",
+      "sha256:c199d0dd554d2724439e383f1a1256c7703958ccf71538c3011373d76e08aab7"
+    ],
+    "exit": 1,
+    "stdout": "{\"error\": \"excluded_availability_precision: dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:c199d0dd554d2724439e383f1a1256c7703958ccf71538c3011373d76e08aab7\"}\n",
+    "stderr": "",
+    "before": {},
+    "after": {},
+    "manifests": {},
+    "marker_in_artifacts": false
+  },
+  "H2-retrieval-as-availability-validate": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\validate_llm_research_library.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-retrieval-as-availability",
+      "--report",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-retrieval-as-availability-validate-validator.json"
+    ],
+    "exit": 1,
+    "stdout": "",
+    "stderr": "",
+    "report": {
+      "schema_version": "1",
+      "audit_root": "C:/Users/Dell/Desktop/Quant/.omo/evidence/llm-resume-2026-12-10/st_01a2622a-retry/st_01a2622a-2k2joh06/H2-retrieval-as-availability",
+      "requested_paths": [],
+      "safety_scope": "global",
+      "records": [
+        {
+          "path": "dataset.md",
+          "record_id": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "dataset",
+          "revision_id": "sha256:8515803bf05e1ae71b0058c9edaadc2a9592048ff32c363af8a432af4de6756e"
+        },
+        {
+          "path": "source.md",
+          "record_id": "source-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "source",
+          "revision_id": "sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+        },
+        {
+          "path": "source_revision.md",
+          "record_id": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "source_revision",
+          "revision_id": "sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+        },
+        {
+          "path": "variable.md",
+          "record_id": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "variable",
+          "revision_id": "sha256:c67e5d7c68b9065a032f4d4619c8ba2a2551eb39f3023531e88557b6e3754d02"
+        }
+      ],
+      "diagnostics": [
+        {
+          "path": "dataset.md",
+          "record_id": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "field": "availability_precision",
+          "message": "expected date_only, unknown, or timestamp|YYYY-MM-DDTHH:MM:SSZ with an independent availability instant",
+          "cause": null
+        }
+      ],
+      "valid": false
+    },
+    "dataset_fixture": "---\nrevision_id: \"sha256:8515803bf05e1ae71b0058c9edaadc2a9592048ff32c363af8a432af4de6756e\"\nschema_version: \"1\"\nrecord_id: \"dataset-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"dataset\"\ntitle: \"QA dataset\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"cites|source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"]\nprovider_product_query: \"Synthetic QA metadata.\"\nsource_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nuniverse_identifiers: \"Synthetic QA metadata.\"\nadvertised_coverage: \"2026-10-19\"\nacquired_coverage: \"2026-10-19\"\nqc_performed: []\nqc_findings: []\nacquisition_state: \"complete\"\nfitness: \"fit\"\nfitness_use: \"Synthetic QA metadata.\"\nschema_keys: \"Synthetic QA metadata.\"\nrevision_policy: \"Synthetic QA metadata.\"\ntime_semantics: \"Observation day 2026-10-19; retrieval timestamp is capture only.\"\nmissingness_biases: []\navailability_precision: \"timestamp|2026-10-21T00:00:00Z\"\n---\nSynthetic fixture dataset.\n"
+  },
+  "H2-retrieval-as-availability-root": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\build_llm_research_index.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-retrieval-as-availability",
+      "--out",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-retrieval-as-availability-root-out",
+      "--record-id",
+      "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+      "--revision",
+      "sha256:8515803bf05e1ae71b0058c9edaadc2a9592048ff32c363af8a432af4de6756e"
+    ],
+    "exit": 1,
+    "stdout": "{\"error\": \"invalid_record: dataset.md:availability_precision: expected date_only, unknown, or timestamp|YYYY-MM-DDTHH:MM:SSZ with an independent availability instant\"}\n",
+    "stderr": "",
+    "before": {},
+    "after": {},
+    "manifests": {},
+    "marker_in_artifacts": false
+  },
+  "H2-unknown-rights-validate": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\validate_llm_research_library.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-unknown-rights",
+      "--report",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-unknown-rights-validate-validator.json"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "report": {
+      "schema_version": "1",
+      "audit_root": "C:/Users/Dell/Desktop/Quant/.omo/evidence/llm-resume-2026-12-10/st_01a2622a-retry/st_01a2622a-2k2joh06/H2-unknown-rights",
+      "requested_paths": [],
+      "safety_scope": "global",
+      "records": [
+        {
+          "path": "dataset.md",
+          "record_id": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "dataset",
+          "revision_id": "sha256:79081227d07b539f2dc0f4cf4cfebf5a11966664e3f18f0d78c3fdee4c9b20cd"
+        },
+        {
+          "path": "source.md",
+          "record_id": "source-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "source",
+          "revision_id": "sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+        },
+        {
+          "path": "source_revision.md",
+          "record_id": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "source_revision",
+          "revision_id": "sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+        },
+        {
+          "path": "variable.md",
+          "record_id": "variable-72461310-8aa1-40c1-ad12-b440f991ab2c",
+          "record_type": "variable",
+          "revision_id": "sha256:93f90bcc5062e7fc8371b46513bf397b4fa41abbf2a8c2d50e18f37e7c6bcf5b"
+        }
+      ],
+      "diagnostics": [],
+      "valid": true
+    },
+    "dataset_fixture": "---\nrevision_id: \"sha256:79081227d07b539f2dc0f4cf4cfebf5a11966664e3f18f0d78c3fdee4c9b20cd\"\nschema_version: \"1\"\nrecord_id: \"dataset-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"dataset\"\ntitle: \"QA dataset\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"unknown\"\nrights_basis: \"unknown\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: [\"access|unknown|QA unknown access.\", \"rights_basis|unknown|QA unknown rights.\"]\nrelations: [\"cites|source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"]\nprovider_product_query: \"Synthetic QA metadata.\"\nsource_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nuniverse_identifiers: \"Synthetic QA metadata.\"\nadvertised_coverage: \"2026-10-19\"\nacquired_coverage: \"2026-10-19\"\nqc_performed: []\nqc_findings: []\nacquisition_state: \"complete\"\nfitness: \"fit\"\nfitness_use: \"Synthetic QA metadata.\"\nschema_keys: \"Synthetic QA metadata.\"\nrevision_policy: \"Synthetic QA metadata.\"\ntime_semantics: \"Observation day 2026-10-19; retrieval timestamp is capture only.\"\nmissingness_biases: []\navailability_precision: \"timestamp|2026-10-19T13:45:00Z\"\n---\nSynthetic fixture dataset.\n"
+  },
+  "H2-unknown-rights-root": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\build_llm_research_index.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-unknown-rights",
+      "--out",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\H2-unknown-rights-root-out",
+      "--record-id",
+      "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+      "--revision",
+      "sha256:79081227d07b539f2dc0f4cf4cfebf5a11966664e3f18f0d78c3fdee4c9b20cd"
+    ],
+    "exit": 1,
+    "stdout": "{\"error\": \"excluded_access: dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:79081227d07b539f2dc0f4cf4cfebf5a11966664e3f18f0d78c3fdee4c9b20cd\"}\n",
+    "stderr": "",
+    "before": {},
+    "after": {},
+    "manifests": {},
+    "marker_in_artifacts": false
+  },
+  "H2-precise-to-date-seed": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\build_llm_research_index.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\precise-to-date",
+      "--out",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\precise-to-date-out",
+      "--record-id",
+      "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+      "--revision",
+      "sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": "",
+    "before": {},
+    "after": {
+      "packets/456b1786e54a2f44fd14f93918bb5eab7966a0203f4bb2eb06f1a3a6ce0d925f.json": "sha256:d6ca2656d217bf4e641fd9140e51fc5cb320b3c853ca033d8313d5edcb645622"
+    },
+    "manifests": {
+      "packets/456b1786e54a2f44fd14f93918bb5eab7966a0203f4bb2eb06f1a3a6ce0d925f.json": {
+        "caveats": [
+          "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3:limitations: No empirical evidence.",
+          "source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f:limitations: No empirical evidence.",
+          "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6:limitations: No empirical evidence."
+        ],
+        "exclusions": [],
+        "packet_id": "sha256:456b1786e54a2f44fd14f93918bb5eab7966a0203f4bb2eb06f1a3a6ce0d925f",
+        "references": [
+          {
+            "from": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3",
+            "relation": "cites",
+            "status": "resolved",
+            "to": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+          },
+          {
+            "from": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6",
+            "relation": "version_of",
+            "status": "resolved",
+            "to": "source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+          }
+        ],
+        "roots": [
+          "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+        ],
+        "snapshots": [
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3\"\nschema_version: \"1\"\nrecord_id: \"dataset-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"dataset\"\ntitle: \"QA dataset\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"cites|source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"]\nprovider_product_query: \"Synthetic QA metadata.\"\nsource_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nuniverse_identifiers: \"Synthetic QA metadata.\"\nadvertised_coverage: \"2026-10-19\"\nacquired_coverage: \"2026-10-19\"\nqc_performed: []\nqc_findings: []\nacquisition_state: \"complete\"\nfitness: \"fit\"\nfitness_use: \"Synthetic QA metadata.\"\nschema_keys: \"Synthetic QA metadata.\"\nrevision_policy: \"Synthetic QA metadata.\"\ntime_semantics: \"Observation day 2026-10-19; retrieval timestamp is capture only.\"\nmissingness_biases: []\navailability_precision: \"timestamp|2026-10-19T13:45:00Z\"\n---\nSynthetic fixture dataset.\n",
+            "path_at_capture": "dataset.md",
+            "record_id": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f\"\nschema_version: \"1\"\nrecord_id: \"source-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"source\"\ntitle: \"QA source\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: []\nauthors: []\nsource_kind: \"Synthetic QA metadata.\"\noriginal_locator: \"Synthetic QA metadata.\"\npublication_info: \"Synthetic QA metadata.\"\n---\nSynthetic fixture source.\n",
+            "path_at_capture": "source.md",
+            "record_id": "source-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"\nschema_version: \"1\"\nrecord_id: \"source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"source_revision\"\ntitle: \"QA source_revision\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"version_of|source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f\"]\noriginal_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nlocator: \"Synthetic QA metadata.\"\nreview_depth: \"full_text\"\nasset_reference: \"Synthetic QA metadata.\"\naccess_limitations: []\nexport_content: \"permitted\"\n---\nSynthetic fixture source_revision.\n",
+            "path_at_capture": "source_revision.md",
+            "record_id": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+          }
+        ]
+      }
+    },
+    "marker_in_artifacts": false
+  },
+  "H2-precise-to-date-old": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\build_llm_research_index.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\precise-to-date",
+      "--out",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\precise-to-date-out",
+      "--record-id",
+      "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+      "--revision",
+      "sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+    ],
+    "exit": 1,
+    "stdout": "{\"error\": \"excluded_availability_precision: dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3\"}\n",
+    "stderr": "",
+    "before": {
+      "packets/456b1786e54a2f44fd14f93918bb5eab7966a0203f4bb2eb06f1a3a6ce0d925f.json": "sha256:d6ca2656d217bf4e641fd9140e51fc5cb320b3c853ca033d8313d5edcb645622"
+    },
+    "after": {
+      "packets/456b1786e54a2f44fd14f93918bb5eab7966a0203f4bb2eb06f1a3a6ce0d925f.json": "sha256:d6ca2656d217bf4e641fd9140e51fc5cb320b3c853ca033d8313d5edcb645622"
+    },
+    "manifests": {
+      "packets/456b1786e54a2f44fd14f93918bb5eab7966a0203f4bb2eb06f1a3a6ce0d925f.json": {
+        "caveats": [
+          "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3:limitations: No empirical evidence.",
+          "source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f:limitations: No empirical evidence.",
+          "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6:limitations: No empirical evidence."
+        ],
+        "exclusions": [],
+        "packet_id": "sha256:456b1786e54a2f44fd14f93918bb5eab7966a0203f4bb2eb06f1a3a6ce0d925f",
+        "references": [
+          {
+            "from": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3",
+            "relation": "cites",
+            "status": "resolved",
+            "to": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+          },
+          {
+            "from": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6",
+            "relation": "version_of",
+            "status": "resolved",
+            "to": "source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+          }
+        ],
+        "roots": [
+          "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+        ],
+        "snapshots": [
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3\"\nschema_version: \"1\"\nrecord_id: \"dataset-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"dataset\"\ntitle: \"QA dataset\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"cites|source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"]\nprovider_product_query: \"Synthetic QA metadata.\"\nsource_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nuniverse_identifiers: \"Synthetic QA metadata.\"\nadvertised_coverage: \"2026-10-19\"\nacquired_coverage: \"2026-10-19\"\nqc_performed: []\nqc_findings: []\nacquisition_state: \"complete\"\nfitness: \"fit\"\nfitness_use: \"Synthetic QA metadata.\"\nschema_keys: \"Synthetic QA metadata.\"\nrevision_policy: \"Synthetic QA metadata.\"\ntime_semantics: \"Observation day 2026-10-19; retrieval timestamp is capture only.\"\nmissingness_biases: []\navailability_precision: \"timestamp|2026-10-19T13:45:00Z\"\n---\nSynthetic fixture dataset.\n",
+            "path_at_capture": "dataset.md",
+            "record_id": "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f\"\nschema_version: \"1\"\nrecord_id: \"source-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"source\"\ntitle: \"QA source\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: []\nauthors: []\nsource_kind: \"Synthetic QA metadata.\"\noriginal_locator: \"Synthetic QA metadata.\"\npublication_info: \"Synthetic QA metadata.\"\n---\nSynthetic fixture source.\n",
+            "path_at_capture": "source.md",
+            "record_id": "source-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f"
+          },
+          {
+            "access_at_capture": "shareable",
+            "content": "---\nrevision_id: \"sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"\nschema_version: \"1\"\nrecord_id: \"source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c\"\nrecord_type: \"source_revision\"\ntitle: \"QA source_revision\"\nstatus: \"draft\"\ncreated_at: \"2026-10-21T00:00:00Z\"\nupdated_at: \"2026-10-21T00:00:00Z\"\ncurator: \"synthetic-author\"\norigin: \"record_synthesis\"\naccess: \"shareable\"\nrights_basis: \"Original synthetic example; permitted for sharing.\"\nscope: \"Synthetic documentation only.\"\nlimitations: [\"No empirical evidence.\"]\nunknowns: []\nrelations: [\"version_of|source-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f\"]\noriginal_version: \"Synthetic QA metadata.\"\nretrieved_at: \"2026-10-21T00:00:00Z\"\nlocator: \"Synthetic QA metadata.\"\nreview_depth: \"full_text\"\nasset_reference: \"Synthetic QA metadata.\"\naccess_limitations: []\nexport_content: \"permitted\"\n---\nSynthetic fixture source_revision.\n",
+            "path_at_capture": "source_revision.md",
+            "record_id": "source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c",
+            "revision_id": "sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6"
+          }
+        ]
+      }
+    },
+    "marker_in_artifacts": false
+  },
+  "H2-date-to-precise-seed": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\build_llm_research_index.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\date-to-precise",
+      "--out",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\date-to-precise-out",
+      "--record-id",
+      "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+      "--revision",
+      "sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8"
+    ],
+    "exit": 1,
+    "stdout": "{\"error\": \"excluded_availability_precision: dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8\"}\n",
+    "stderr": "",
+    "before": {},
+    "after": {},
+    "manifests": {},
+    "marker_in_artifacts": false
+  },
+  "H2-date-to-precise-old": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\build_llm_research_index.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\date-to-precise",
+      "--out",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\date-to-precise-out",
+      "--record-id",
+      "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+      "--revision",
+      "sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8"
+    ],
+    "exit": 1,
+    "stdout": "{\"error\": \"stale_revision: dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:585e6aab40c6bd1ae23d64485f4070e18214919dbbf64127cb2fd14ffa9d8ea8\"}\n",
+    "stderr": "",
+    "before": {},
+    "after": {},
+    "manifests": {},
+    "marker_in_artifacts": false
+  },
+  "H2-legacy-to-precise-seed": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\build_llm_research_index.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\legacy-to-precise",
+      "--out",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\legacy-to-precise-out",
+      "--record-id",
+      "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+      "--revision",
+      "sha256:c199d0dd554d2724439e383f1a1256c7703958ccf71538c3011373d76e08aab7"
+    ],
+    "exit": 1,
+    "stdout": "{\"error\": \"excluded_availability_precision: dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:c199d0dd554d2724439e383f1a1256c7703958ccf71538c3011373d76e08aab7\"}\n",
+    "stderr": "",
+    "before": {},
+    "after": {},
+    "manifests": {},
+    "marker_in_artifacts": false
+  },
+  "H2-legacy-to-precise-old": {
+    "argv": [
+      "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "-B",
+      "C:\\Users\\Dell\\Desktop\\quant-wt\\llm-research-library-remediation\\Research\\Tools\\build_llm_research_index.py",
+      "--root",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\legacy-to-precise",
+      "--out",
+      "C:\\Users\\Dell\\Desktop\\Quant\\.omo\\evidence\\llm-resume-2026-12-10\\st_01a2622a-retry\\st_01a2622a-2k2joh06\\legacy-to-precise-out",
+      "--record-id",
+      "dataset-72461310-8aa1-40c1-ad12-b440f991ab2c",
+      "--revision",
+      "sha256:c199d0dd554d2724439e383f1a1256c7703958ccf71538c3011373d76e08aab7"
+    ],
+    "exit": 1,
+    "stdout": "{\"error\": \"stale_revision: dataset-72461310-8aa1-40c1-ad12-b440f991ab2c@sha256:c199d0dd554d2724439e383f1a1256c7703958ccf71538c3011373d76e08aab7\"}\n",
+    "stderr": "",
+    "before": {},
+    "after": {},
+    "manifests": {},
+    "marker_in_artifacts": false
+  }
+}

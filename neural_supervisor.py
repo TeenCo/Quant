@@ -49,4 +49,5 @@ class NeuralNetwork:
             for weight, bias, inputs, grad in [(w,b,x,dh), (v,c,h,dk), (u,d,k,error)]:
                 weight -= 0.04 * (inputs.T @ grad)
                 bias -= 0.04 * grad.sum(0)
-        return dict(sam
+        return dict(samples=len(rows), epochs=epochs, mse_before=before,
+                    mse_after=float(np.mean((self.forward(x)[-1] - y)**2)))

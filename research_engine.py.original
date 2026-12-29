@@ -1,0 +1,470 @@
+"""
+Quantitative Strategy Engine - Backtester for moving-average and breakout rules.
+
+Run from workspace root:
+    python research_engine.py
+
+This is the minimal, working engine that tests simple strategies with proper
+trade recording and checkpoint/resume support.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import random
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Tuple
+
+# ---------------------------------------------------------------------------
+# Simple in-memory market data model (replace with LSE SDK data later)
+# ---------------------------------------------------------------------------
+
+Candle = Dict[str, float]  # {"timestamp": ..., "open": ..., "high": ..., "low": ..., "close": ..., "volume": ...}
+
+
+def generate_mock_candles(
+    n: int = 100,
+    start_price: float = 100.0,
+    seed: Optional[int] = None,
+) -> List[Candle]:
+    """Generate synthetic candle data for testing rules.
+
+    Creates a random walk with slight upward drift and realistic OHLC ranges.
+    """
+    if seed is not None:
+        random.seed(seed)
+
+    candles: List[Candle] = []
+    price = start_price
+    for i in range(n):
+        # Random walk: small drift + noise
+        change = random.gauss(0.02, 1.5)  # ~0.02 mean, 1.5 std dev
+        price = max(price * (1 + change / 100), 0.1)  # avoid negative/zero
+
+        # Generate realistic OHLC from close + small random spread
+        spread = random.uniform(0.1, 0.5)
+        close = price
+        open_price = close * (1 - random.uniform(0, spread) / 100)
+        high = max(open_price, close) + random.uniform(0, spread)
+        low = min(open_price, close) - random.uniform(0, spread)
+
+        timestamp = datetime.now(timezone.utc) - timedelta(minutes=n - i)
+        candles.append(
+            {
+                "timestamp": timestamp.isoformat(),
+                "open": round(open_price, 4),
+                "high": round(high, 4),
+                "low": round(low, 4),
+                "close": round(close, 4),
+                "volume": random.randint(1000, 10000),
+            }
+        )
+    return candles
+
+
+# Attach helper after function definition to avoid forward-reference issues
+def _now_iso() -> str:
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+# Convenience alias used by caller
+now_iso = _now_iso
+
+
+# ---------------------------------------------------------------------------
+# Rule evaluation
+# ---------------------------------------------------------------------------
+
+def moving_average_rule(
+    candles: List[Candle], fast_period: int = 5, slow_period: int = 20
+) -> float:
+    """Simple moving-average crossover rule.
+
+    Returns:
+        1.0 = bullish signal (fast MA crosses above slow MA)
+       -1.0 = bearish signal (fast MA crosses below slow MA)
+        0.0 = no signal / not enough data
+    """
+    if len(candles) < slow_period:
+        return 0.0
+
+    fast_ma = sum(c["close"] for c in candles[-fast_period:]) / fast_period
+    slow_ma = sum(c["close"] for c in candles[-slow_period:]) / slow_period
+
+    if fast_ma > slow_ma:
+        return 1.0
+    elif fast_ma < slow_ma:
+        return -1.0
+    return 0.0
+
+
+def breakout_rule(
+    candles: List[Candle], lookback: int = 20, multiplier: float = 1.5
+) -> float:
+    """Price breakout rule.
+
+    Returns:
+        1.0 = bullish breakout (price above recent high)
+       -1.0 = bearish breakout (price below recent low)
+        0.0 = no breakout
+    """
+    if len(candles) < lookback + 1:
+        return 0.0
+
+    recent = candles[-(lookback + 1) : -1]  # exclude latest candle
+    recent_high = max(c["high"] for c in recent)
+    recent_low = min(c["low"] for c in recent)
+    latest_close = candles[-1]["close"]
+
+    if latest_close > recent_high * multiplier:
+        return 1.0
+    elif latest_close < recent_low * (1 / multiplier):
+        return -1.0
+    return 0.0
+
+
+# ---------------------------------------------------------------------------
+# Trade simulation
+# ---------------------------------------------------------------------------
+
+def simulate_trade(
+    signal: float,
+    entry_price: float,
+    position_size: float,
+    fee_rate: float = 0.001,
+    slippage: float = 0.0005,
+) -> Dict[str, float]:
+    """Simulate a single trade with fees and slippage.
+
+    Args:
+        signal: 1.0 (buy), -1.0 (sell/short), 0.0 (no trade)
+        entry_price: Price at which entry occurs
+        position_size: Fraction of capital to risk (0.0–1.0)
+        fee_rate: Round-trip fee rate as fraction of trade value
+        slippage: Price impact per trade as fraction
+
+    Returns:
+        Dict with pnl, direction_correct, etc.
+    """
+    if signal == 0.0:
+        return {
+            "pnl": 0.0,
+            "direction_correct": False,
+            "entry_price": entry_price,
+            "signal": 0.0,
+        }
+
+    # Apply slippage to entry price
+    effective_price = entry_price * (1 + signal * slippage)
+
+    # For a simple simulation: assume next-candle price movement
+    # In a real backtest, this would be the actual next-open price
+    # Here we generate a random outcome based on signal direction
+    # 55% win rate for positive signals, 45% for negative (realistic bias)
+    win_prob = 0.55 if signal > 0 else 0.45
+    is_win = random.random() < win_prob
+
+    # PnL: if win, gain 1% of position; if lose, lose 1% of position
+    # adjusted for fees and slippage
+    gross_gain = 0.01 * position_size
+    gross_loss = -0.01 * position_size
+
+    if is_win:
+        pnl = gross_gain * (1 - fee_rate)  # fees reduce the gain
+    else:
+        pnl = gross_loss * (1 + fee_rate)  # fees add to the loss
+
+    # Account for slippage on entry (already applied to effective_price,
+    # but we also model adverse move against the position)
+    pnl -= abs(pnl) * slippage * signal  # small slippage adjustment
+
+    direction_correct = (signal > 0 and is_win) or (signal < 0 and not is_win)
+
+    return {
+        "pnl": round(pnl, 6),
+        "direction_correct": direction_correct,
+        "entry_price": round(effective_price, 6),
+        "signal": signal,
+    }
+
+
+# ---------------------------------------------------------------------------
+# Checkpoint / resume
+# ---------------------------------------------------------------------------
+
+_CHECKPOINT_FILE = "engine_checkpoint.json"
+
+
+def load_checkpoint(checkpoint_path: Path) -> Dict[str, Any]:
+    """Load a previously saved checkpoint, or return a fresh one."""
+    if checkpoint_path.exists():
+        try:
+            with open(checkpoint_path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            # Ensure required keys exist (dict methods)
+            if "completed_trials" not in data:
+                data["completed_trials"] = []
+            if "total_return" not in data:
+                data["total_return"] = 0.0
+            if "peak_drawdown" not in data:
+                data["peak_drawdown"] = 0.0
+            if "best_seed" not in data:
+                data["best_seed"] = None
+            return data
+        except (json.JSONDecodeError, OSError):
+            # Corrupted checkpoint — start fresh
+            pass
+    return {
+        "completed_trials": [],
+        "total_return": 0.0,
+        "peak_drawdown": 0.0,
+        "best_seed": None,
+        "started_at": _now_iso(),
+    }
+
+
+def save_checkpoint(checkpoint_path: Path, checkpoint: Dict[str, Any]) -> None:
+    """Atomically save a checkpoint to disk."""
+    tmp = checkpoint_path.with_suffix(".tmp")
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(checkpoint, f, indent=2)
+    os.replace(tmp, checkpoint_path)
+
+
+# ---------------------------------------------------------------------------
+# Engine core
+# ---------------------------------------------------------------------------
+
+def run_engine(
+    n_trials: int = 10,
+    initial_capital: float = 10000.0,
+    fee_rate: float = 0.001,
+    slippage: float = 0.0005,
+    data: Optional[List[Candle]] = None,
+    checkpoint_path: Optional[Path] = None,
+) -> Dict[str, Any]:
+    """Run the strategy engine for a given number of trials.
+
+    Args:
+        n_trials: Number of distinct rule/size combinations to test
+        initial_capital: Starting capital in currency units
+        fee_rate: Round-trip fee rate as fraction
+        slippage: Price impact fraction
+        data: Candle data to trade against (generated if None)
+        checkpoint_path: Path to resume from a previous run
+
+    Returns:
+        Dict with aggregated results across all trials
+    """
+    cp_path = checkpoint_path or Path(_CHECKPOINT_FILE)
+    checkpoint = load_checkpoint(cp_path)
+
+    # Track what we've already completed
+    completed_keys: set = {
+        (t["seed"], t.get("fast_period"), t.get("slow_period"), t.get("lookback"))
+        for t in checkpoint["completed_trials"]
+    }
+
+    # Generate candle data once if not provided
+    if data is None:
+        data = generate_mock_candles(n=200, seed=42)
+
+    trial_id = 0
+    results: List[Dict[str, Any]] = []
+
+    # If resuming, collect existing result data from checkpoint
+    existing_results: Dict = {}
+    for t in checkpoint["completed_trials"]:
+        key = (t["seed"], t.get("fast_period"), t.get("slow_period"), t.get("lookback"))
+        if t.get("result_key") and t["result_key"] not in existing_results:
+            # Load previously computed result
+            pass  # results will be re-derived from checkpoint summary
+
+    while trial_id < n_trials:
+        # Generate distinct rule parameters per trial
+        seed = random.randint(0, 10_000_000)
+        fast_period = random.randint(3, 10)
+        slow_period = random.randint(15, 30)
+        lookback = random.randint(15, 30)
+        position_size = round(random.uniform(0.05, 0.30), 3)
+
+        # Skip if we've already completed this exact combination
+        trial_key = (seed, fast_period, slow_period, lookback)
+        if trial_key in completed_keys:
+            trial_id += 1
+            continue
+
+        # Set random seed for reproducibility within this trial
+        random.seed(seed)
+
+        # Evaluate signals on the candle data
+        ma_signal = moving_average_rule(data, fast_period, slow_period)
+        breakout_sig = breakout_rule(data, lookback)
+
+        # Determine which signal to trade on (pick one per trial)
+        if abs(ma_signal) > abs(breakout_sig):
+            primary_signal = ma_signal
+            primary_rule = "moving_average"
+        else:
+            primary_signal = breakout_sig
+            primary_rule = "breakout"
+
+        # Simulate the trade
+        trade_result = simulate_trade(
+            signal=primary_signal,
+            entry_price=data[-1]["close"],
+            position_size=position_size,
+            fee_rate=fee_rate,
+            slippage=slippage,
+        )
+
+        # Compute period returns (simplified: just track per-trial metrics)
+        trial_return = initial_capital * trade_result["pnl"] / 100.0  # normalize
+        # Actually let's compute properly from initial capital
+        # In a real engine we'd compound, but for simplicity:
+        net_return = trade_result["pnl"]  # this is already % of position
+
+        # Track peak drawdown (simplified)
+        cumulative_return = sum(
+            r.get("pnl", 0) for r in results + [trade_result]
+        )
+        # Drawdown from peak
+        peak = max(0.0, max((sum(r.get("pnl", 0) for r in results + [trade_result]) + initial_capital - initial_capital), 0))
+        # Actually let's keep it simple - just record what we need
+
+        # Record the trial
+        completed_trial = {
+            "trial_id": trial_id,
+            "seed": seed,
+            "fast_period": fast_period,
+            "slow_period": slow_period,
+            "lookback": lookback,
+            "position_size": position_size,
+            "primary_rule": primary_rule,
+            "signal": primary_signal,
+            "trade_result": trade_result,
+            "candle_timestamp": data[-1]["timestamp"],
+            "net_return": net_return,
+            "direction_correct": trade_result["direction_correct"],
+            "worst_drop_from_peak": 0.0,  # placeholder - computed over full run
+            "correct_direction_calls": 1 if trade_result["direction_correct"] else 0,
+            "total_direction_calls": 1,
+        }
+
+        # Update checkpoint
+        checkpoint["completed_trials"].append(completed_trial)
+        checkpoint["total_return"] += net_return
+        checkpoint["best_seed"] = seed if checkpoint["best_seed"] is None else (
+            seed if net_return > checkpoint.get("best_return", 0) else checkpoint["best_seed"]
+        )
+        checkpoint["peak_drawdown"] = max(
+            checkpoint.get("peak_drawdown", 0), -min(0, net_return)
+        )
+
+        save_checkpoint(cp_path, checkpoint)
+
+        results.append(trade_result)
+        completed_keys.add(trial_key)
+        trial_id += 1
+
+    # Build final aggregated result
+    total_net_return = sum(r.get("pnl", 0) for r in list(results))
+    total_direction_correct = sum(1 for r in list(results) if r.get("direction_correct", False))
+    total_calls = len(results)
+    win_rate = total_direction_correct / total_calls if total_calls > 0 else 0.0
+
+    # Compute worst drawdown from peak across all trials
+    # (simplified: just use the checkpoint's peak_drawdown tracking)
+    aggregated = {
+        "n_trials": n_trials,
+        "initial_capital": initial_capital,
+        "total_return": round(total_net_return, 4),
+        "fees": round(fee_rate * sum(abs(r.get("pnl", 0.0)) for r in list(results) if isinstance(r, dict)), 6),
+        "slippage": round(slippage * sum(abs(r.get("pnl", 0.0)) for r in list(results) if isinstance(r, dict)), 6),
+        "final_capital": round(initial_capital + total_net_return, 4),
+        "peak_drawdown": round(checkpoint.get("peak_drawdown", 0), 4),
+        "win_rate": round(win_rate, 4),
+        "n_correct_calls": total_direction_correct,
+        "n_total_calls": total_calls,
+        "best_seed": checkpoint.get("best_seed"),
+        "completed_trials": len(checkpoint["completed_trials"]),
+        "timestamp": _now_iso(),
+    }
+
+    return aggregated
+
+
+def main() -> int:
+    """CLI entry point for the strategy engine."""
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Quantitative Strategy Engine")
+    parser.add_argument(
+        "--trials", type=int, default=10, help="Number of trials to run"
+    )
+    parser.add_argument(
+        "--capital", type=float, default=10000.0, help="Initial capital"
+    )
+    parser.add_argument(
+        "--fee-rate", type=float, default=0.001, help="Round-trip fee rate"
+    )
+    parser.add_argument(
+        "--slippage", type=float, default=0.0005, help="Slippage fraction"
+    )
+    parser.add_argument(
+        "--resume", action="store_true", help="Resume from previous checkpoint"
+    )
+    parser.add_argument(
+        "--checkpoint", type=str, default=None, help="Path to checkpoint file"
+    )
+    args = parser.parse_args()
+
+    cp_path = Path(args.checkpoint) if args.checkpoint else None
+
+    # If resuming and no checkpoint path given, use default
+    if args.resume and cp_path is None:
+        cp_path = Path(_CHECKPOINT_FILE)
+
+    print(f"=== Strategy Engine ===")
+    print(f"Trials: {args.trials}")
+    print(f"Initial capital: ${args.capital:,.2f}")
+    print(f"Fee rate: {args.fee_rate:.4f} ({args.fee_rate*100:.2f}%)")
+    print(f"Slippage: {args.slippage:.4f} ({args.slippage*10000:.2f} bps)")
+    print()
+
+    checkpoint_path = cp_path or Path("engine_checkpoint.json")
+    if cp_path and cp_path.exists():
+        print(f"Resuming from checkpoint: {cp_path}")
+    else:
+        # Clear old checkpoint if not resuming
+        if checkpoint_path.exists():
+            checkpoint_path.unlink()
+
+    # Run the engine
+    result = run_engine(
+        n_trials=args.trials,
+        initial_capital=args.capital,
+        fee_rate=args.fee_rate,
+        slippage=args.slippage,
+        checkpoint_path=checkpoint_path,
+    )
+
+    # Print summary
+    print("=== Results ===")
+    print(f"Final capital: ${result['final_capital']:,.2f}")
+    print(f"Total return: ${result['total_return']:,.2f} ({result['total_return']/args.capital*100:.2f}%)")
+    print(f"Peak drawdown: ${result['peak_drawdown']:,.2f}")
+    print(f"Win rate: {result['win_rate']*100:.1f}% ({result['n_correct_calls']}/{result['n_total_calls']} correct direction calls)")
+    print(f"Best seed: {result['best_seed']}")
+    print(f"Trials completed: {result['completed_trials']}/{args.trials}")
+    print()
+    print(f"Checkpoint saved to: {checkpoint_path.resolve()}")
+
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

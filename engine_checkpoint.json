@@ -1,0 +1,140 @@
+{
+  "completed_trials": [
+    {
+      "trial_id": 0,
+      "seed": 5448705,
+      "fast_period": 5,
+      "slow_period": 29,
+      "lookback": 26,
+      "position_size": 0.072,
+      "primary_rule": "moving_average",
+      "signal": 1.0,
+      "trade_result": {
+        "pnl": -0.000721,
+        "direction_correct": false,
+        "entry_price": 100.574462,
+        "signal": 1.0
+      },
+      "candle_timestamp": "2026-12-25T15:32:20.346535+00:00",
+      "net_return": -0.000721,
+      "direction_correct": false,
+      "worst_drop_from_peak": 0.0,
+      "correct_direction_calls": 0,
+      "total_direction_calls": 1
+    },
+    {
+      "trial_id": 1,
+      "seed": 244384,
+      "fast_period": 5,
+      "slow_period": 30,
+      "lookback": 21,
+      "position_size": 0.244,
+      "primary_rule": "moving_average",
+      "signal": 1.0,
+      "trade_result": {
+        "pnl": 0.002436,
+        "direction_correct": true,
+        "entry_price": 100.574462,
+        "signal": 1.0
+      },
+      "candle_timestamp": "2026-12-25T15:32:20.346535+00:00",
+      "net_return": 0.002436,
+      "direction_correct": true,
+      "worst_drop_from_peak": 0.0,
+      "correct_direction_calls": 1,
+      "total_direction_calls": 1
+    },
+    {
+      "trial_id": 2,
+      "seed": 1863297,
+      "fast_period": 9,
+      "slow_period": 20,
+      "lookback": 15,
+      "position_size": 0.151,
+      "primary_rule": "moving_average",
+      "signal": 1.0,
+      "trade_result": {
+        "pnl": -0.001512,
+        "direction_correct": false,
+        "entry_price": 100.574462,
+        "signal": 1.0
+      },
+      "candle_timestamp": "2026-12-25T15:32:20.346535+00:00",
+      "net_return": -0.001512,
+      "direction_correct": false,
+      "worst_drop_from_peak": 0.0,
+      "correct_direction_calls": 0,
+      "total_direction_calls": 1
+    },
+    {
+      "trial_id": 1,
+      "seed": 1776088,
+      "fast_period": 6,
+      "slow_period": 28,
+      "lookback": 27,
+      "position_size": 0.181,
+      "primary_rule": "moving_average",
+      "signal": 1.0,
+      "trade_result": {
+        "pnl": -0.001813,
+        "direction_correct": false,
+        "entry_price": 100.574462,
+        "signal": 1.0
+      },
+      "candle_timestamp": "2026-12-25T15:45:04.848191+00:00",
+      "net_return": -0.001813,
+      "direction_correct": false,
+      "worst_drop_from_peak": 0.0,
+      "correct_direction_calls": 0,
+      "total_direction_calls": 1
+    },
+    {
+      "trial_id": 2,
+      "seed": 340559,
+      "fast_period": 4,
+      "slow_period": 17,
+      "lookback": 15,
+      "position_size": 0.061,
+      "primary_rule": "moving_average",
+      "signal": 1.0,
+      "trade_result": {
+        "pnl": -0.000611,
+        "direction_correct": false,
+        "entry_price": 100.574462,
+        "signal": 1.0
+      },
+      "candle_timestamp": "2026-12-25T15:45:04.848191+00:00",
+      "net_return": -0.000611,
+      "direction_correct": false,
+      "worst_drop_from_peak": 0.0,
+      "correct_direction_calls": 0,
+      "total_direction_calls": 1
+    },
+    {
+      "trial_id": 2,
+      "seed": 6639863,
+      "fast_period": 7,
+      "slow_period": 25,
+      "lookback": 22,
+      "position_size": 0.133,
+      "primary_rule": "moving_average",
+      "signal": 1.0,
+      "trade_result": {
+        "pnl": 0.001328,
+        "direction_correct": true,
+        "entry_price": 100.574462,
+        "signal": 1.0
+      },
+      "candle_timestamp": "2026-12-25T15:54:55.412478+00:00",
+      "net_return": 0.001328,
+      "direction_correct": true,
+      "worst_drop_from_peak": 0.0,
+      "correct_direction_calls": 1,
+      "total_direction_calls": 1
+    }
+  ],
+  "total_return": -0.0008929999999999999,
+  "peak_drawdown": 0.001813,
+  "best_seed": 6639863,
+  "started_at": "2026-12-25T15:33:20+00:00"
+}

@@ -1,0 +1,72 @@
+{
+  "task": 7,
+  "unittest": {
+    "command": "python -B -m unittest discover -s Research/Tests -p \"test_*.py\" -v",
+    "exit_code": 0,
+    "tests": 58,
+    "elapsed_seconds": 5.051,
+    "original_validator_tests": 43,
+    "new_packet_tests": 15
+  },
+  "index_repeat": {
+    "outputs": ["builder-a/index.json", "builder-b/index.json"],
+    "sha256_bytes": "dba17d21da17784f83b0cdbbc9e1d555ed7593e2f8c59d3a462b9dc9a7ceff6a",
+    "equal": true,
+    "authored_snapshots": 0,
+    "exit_code": 0
+  },
+  "valid_cli_packet": {
+    "path": "packet-valid/packets/e3f1bac2065f3db7ac495eb46b30161be575f5a08c6c6efeb3d43e4c2191c917.json",
+    "packet_id": "sha256:e3f1bac2065f3db7ac495eb46b30161be575f5a08c6c6efeb3d43e4c2191c917",
+    "root": "concept-00000000-0000-4000-8000-000000000001@sha256:d908cab9fd6e4faa68fdeb17ba5f9a56a7f8471857752f7b14b44ce8cba296e7",
+    "snapshots": 1,
+    "exit_code": 0
+  },
+  "stale_cli": {
+    "exit_code": 1,
+    "error": "stale_revision: concept-00000000-0000-4000-8000-000000000001@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "restricted_cli": {
+    "test": "test_cli_emits_packet_and_rejects_stale_and_restricted_roots",
+    "exit_code": 1,
+    "error_cause_asserted": "excluded_access"
+  },
+  "contrary_packet_inspected": {
+    "packet_id": "sha256:6aea92fdaeced51ba525b8b4b9cce58ca8e0ed36481eb89f7f7e19c6ca221871",
+    "snapshots": 13,
+    "references": 19,
+    "assessment_directions": ["supports", "refutes"],
+    "all_reference_statuses": "resolved",
+    "locator_and_limitation_fields_inspected": true
+  },
+  "archive_integrity_review_fix": {
+    "review_report": "task-7-review.md",
+    "review_report_edited": false,
+    "reviewer_artifact": "task-7-independent-malformed/packets/d28f98dee5ef2cd7ea84032550b9717d8c940a1b51233c4c826c57f845e0e669.json",
+    "cli_exit_before_fix": 0,
+    "cli_exit_after_fix": 1,
+    "cli_error_after_fix": "corrupt_packet: roots must contain sorted unique strings",
+    "digest_and_filename_recomputed_regression_mutations": 26,
+    "valid_exact_archive_cli_exit_code": 0,
+    "repeat_index_cli_and_cmp_exit_code": 0,
+    "historical_snapshot_and_rights_tests": "pass",
+    "pure_loc_builder": 229,
+    "pure_loc_tests": 220
+  },
+  "duplicate_object_member_review_fix": {
+    "review_report": "task-7-review-current.md",
+    "review_report_edited": false,
+    "reviewer_artifact": "task-7-independent-json-duplicate/packets/c39024d55cae7faae596d015d132c40303c3668a556ccdcd1dec4b008d782a54.json",
+    "cli_exit_before_fix": 0,
+    "cli_exit_after_fix": 1,
+    "cli_error_after_fix": "corrupt_packet: duplicate JSON object member",
+    "regression_depths": ["top_level", "nested_snapshot"],
+    "regression_parsed_digest_and_filename_valid": true,
+    "valid_exact_archive_cli_exit_code": 0,
+    "pure_loc_builder": 236,
+    "pure_loc_tests": 241
+  },
+  "git_diff_check_exit_code": 0,
+  "python_lsp": "unavailable: basedpyright-langserver is not installed",
+  "adversarial_verdict": "pass"
+}

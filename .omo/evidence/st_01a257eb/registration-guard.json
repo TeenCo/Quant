@@ -1,0 +1,24 @@
+{
+  "target": "Research/Data/LLM research library inventory.csv",
+  "preimage": {
+    "sha256": "cdcaf3276bb8e5bbf444215f673e2ba06e0c2d27f53f87582666321fb1ca7dea",
+    "bytes": 169468,
+    "rows": 331
+  },
+  "postimage": {
+    "sha256": "d2b22f56fcfad9b2f32db44625e4dec99594b5c2b0ed7235d4997364fd9b6935",
+    "bytes": 195771,
+    "rows": 408
+  },
+  "patch": {
+    "file": "register-77.apply_patch",
+    "sha256": "badb7d16a2c52972ffe38425194acc7b294ecdf508f67eb556c02db5e7e4145b"
+  },
+  "added": {
+    "market-derived": 24,
+    "source-derived": 50,
+    "source-recovered": 3
+  },
+  "encoding": "UTF-8 without BOM; LF; final LF",
+  "scope": "CSV registration only"
+}

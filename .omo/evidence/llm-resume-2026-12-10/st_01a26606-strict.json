@@ -1,0 +1,349 @@
+{
+  "schema_version": "1",
+  "audit_root": "Research",
+  "requested_paths": [
+    "Research/Research",
+    "Research/Records/Research"
+  ],
+  "safety_scope": "global",
+  "records": [
+    {
+      "path": "Records/Research/concept-0a79de11-6609-4d35-b0a7-a3ee93eebb88.md",
+      "record_id": "concept-0a79de11-6609-4d35-b0a7-a3ee93eebb88",
+      "record_type": "concept",
+      "revision_id": "sha256:c725f5ca1f2694ea19770b2de7f3d83541c0fd4e0e55b1032dfff374569ef512"
+    },
+    {
+      "path": "Records/Research/concept-0ff215c3-9646-48c5-8ad5-d69a1645b59a.md",
+      "record_id": "concept-0ff215c3-9646-48c5-8ad5-d69a1645b59a",
+      "record_type": "concept",
+      "revision_id": "sha256:8a1b3aaa73d484809babcc89a1d8a1f9fe1edbd645a5427d8b3f9dc81e75cf1e"
+    },
+    {
+      "path": "Records/Research/concept-140eee86-4914-41ef-a1ad-4365039e2d30.md",
+      "record_id": "concept-140eee86-4914-41ef-a1ad-4365039e2d30",
+      "record_type": "concept",
+      "revision_id": "sha256:a546b32d00711d0468ea3cf4b98caa669a46d8d076cafd936f8b36af9c942614"
+    },
+    {
+      "path": "Records/Research/concept-27cf8572-52e0-4a68-a4ac-47ac2237d6a2.md",
+      "record_id": "concept-27cf8572-52e0-4a68-a4ac-47ac2237d6a2",
+      "record_type": "concept",
+      "revision_id": "sha256:edd51631e696ba415803239470feaa80fa94cabf6571c7a92fac42b96790fd22"
+    },
+    {
+      "path": "Records/Research/concept-4f9251a2-be70-4dcd-b9fb-74e75622d876.md",
+      "record_id": "concept-4f9251a2-be70-4dcd-b9fb-74e75622d876",
+      "record_type": "concept",
+      "revision_id": "sha256:e4affd99ee01a0c8033aabb81c27325f8946c44333ae1be2ec43107d2593fd52"
+    },
+    {
+      "path": "Records/Research/concept-556c2fa1-2d31-4051-bc6d-4cab87c20a5e.md",
+      "record_id": "concept-556c2fa1-2d31-4051-bc6d-4cab87c20a5e",
+      "record_type": "concept",
+      "revision_id": "sha256:122ba782efa533155f6fcae72232e88968acad1337363bacc902d30cbac6d756"
+    },
+    {
+      "path": "Records/Research/concept-720d8f05-0f0b-40d0-87a2-df475803b11d.md",
+      "record_id": "concept-720d8f05-0f0b-40d0-87a2-df475803b11d",
+      "record_type": "concept",
+      "revision_id": "sha256:6af2fc04e1bbab4e9446e0f15e062a11a86b60e5b34e035640ac085e29fa5a27"
+    },
+    {
+      "path": "Records/Research/concept-7d9a7568-670c-4af7-a031-96de5b13b7d2.md",
+      "record_id": "concept-7d9a7568-670c-4af7-a031-96de5b13b7d2",
+      "record_type": "concept",
+      "revision_id": "sha256:7834e86948d76a45052b39ce886f4d16305eb11a8d8fb6931fcb477cc1d151d5"
+    },
+    {
+      "path": "Records/Research/concept-801cd04d-6bfd-4b84-9350-f73691ac81c8.md",
+      "record_id": "concept-801cd04d-6bfd-4b84-9350-f73691ac81c8",
+      "record_type": "concept",
+      "revision_id": "sha256:4ac7d6cacbd5794566ebff235c3956929b0d1bad6e9d64329f490422a65f4551"
+    },
+    {
+      "path": "Records/Research/concept-932c7bf2-783b-4ec5-9ef7-25e94acb36cb.md",
+      "record_id": "concept-932c7bf2-783b-4ec5-9ef7-25e94acb36cb",
+      "record_type": "concept",
+      "revision_id": "sha256:2a338f56d9c0e733e1dc480d15e2f0ec805ba266c8b62e30e7ff0460536254ed"
+    },
+    {
+      "path": "Records/Research/concept-9d6e94f9-3b45-466f-a659-eaffb7f47b04.md",
+      "record_id": "concept-9d6e94f9-3b45-466f-a659-eaffb7f47b04",
+      "record_type": "concept",
+      "revision_id": "sha256:8e9e43d0754305e0340437a06915a96f9636312cd452e2bca8d786f8cf931bcb"
+    },
+    {
+      "path": "Records/Research/concept-c09eb021-4941-412f-9e3c-618a5a45a042.md",
+      "record_id": "concept-c09eb021-4941-412f-9e3c-618a5a45a042",
+      "record_type": "concept",
+      "revision_id": "sha256:bd05ddf9578096e250471960b7b312a2dc700d90955af881694b7ceafb91836a"
+    },
+    {
+      "path": "Records/Research/concept-d387b24a-935e-47aa-9b68-f7c57e3118f9.md",
+      "record_id": "concept-d387b24a-935e-47aa-9b68-f7c57e3118f9",
+      "record_type": "concept",
+      "revision_id": "sha256:6b800852821d6afaa7f58ab7c81e719b452dacfe9a361aaf821f4e1abdbafe91"
+    },
+    {
+      "path": "Records/Research/concept-d46b1ae2-6530-432b-be28-86a90a12f6f7.md",
+      "record_id": "concept-d46b1ae2-6530-432b-be28-86a90a12f6f7",
+      "record_type": "concept",
+      "revision_id": "sha256:7001a7bb7f2d4d11ddfa66cb9d20197cfaa5ee956eb5d63843b94cb19e0815a9"
+    },
+    {
+      "path": "Records/Research/concept-dc034249-f662-48e8-93ec-12bad9834db1.md",
+      "record_id": "concept-dc034249-f662-48e8-93ec-12bad9834db1",
+      "record_type": "concept",
+      "revision_id": "sha256:d7cf340d4a763a6128afdaaa4d3ae0eb0eae4e3400a289491210d37da939579a"
+    },
+    {
+      "path": "Records/Research/concept-dcfd23b5-8166-49b6-b274-0786fbb0358e.md",
+      "record_id": "concept-dcfd23b5-8166-49b6-b274-0786fbb0358e",
+      "record_type": "concept",
+      "revision_id": "sha256:7827bb8fad134a7c27626a3c8626af5e28b7ea971471f8ac76153846358fc689"
+    },
+    {
+      "path": "Records/Research/concept-e38bfcb0-2d00-418a-8e00-24f17de6574e.md",
+      "record_id": "concept-e38bfcb0-2d00-418a-8e00-24f17de6574e",
+      "record_type": "concept",
+      "revision_id": "sha256:0e10a0505e1f22ffba31bbf1b0dc77b85da76605b66cc978fb294dfa3c81fee5"
+    },
+    {
+      "path": "Records/Research/concept-ed37dd8e-f8aa-40bf-bf87-95b897d7bd47.md",
+      "record_id": "concept-ed37dd8e-f8aa-40bf-bf87-95b897d7bd47",
+      "record_type": "concept",
+      "revision_id": "sha256:a26bde46ee45ff5ee2aaca6a2911191cbd7b9fc256871c03fbb1f3b1a3827d1e"
+    },
+    {
+      "path": "Records/Research/concept-f459a60f-7817-4cbc-9d68-602f5de9203d.md",
+      "record_id": "concept-f459a60f-7817-4cbc-9d68-602f5de9203d",
+      "record_type": "concept",
+      "revision_id": "sha256:b9a13fcbfc60953d50ed6da91618d78ca393cd3053bd20000ad7b3e0ca33c67b"
+    },
+    {
+      "path": "Records/Research/concept-f5c4f933-267b-475d-b117-f0250f58ad2a.md",
+      "record_id": "concept-f5c4f933-267b-475d-b117-f0250f58ad2a",
+      "record_type": "concept",
+      "revision_id": "sha256:957aaa1856ced60e86efb4ea9bafc8c2c92fa41ccccb636ff0fa56a6d783fee7"
+    },
+    {
+      "path": "Records/Research/concept-fd2b1c8f-d62c-4f95-999e-5768581eb48c.md",
+      "record_id": "concept-fd2b1c8f-d62c-4f95-999e-5768581eb48c",
+      "record_type": "concept",
+      "revision_id": "sha256:09d1c76f10576773107872d6c86b9affafad06c5d1716a451eda8e228c7a7968"
+    },
+    {
+      "path": "Records/Research/experiment_specification-31a1b549-098d-4649-bea0-a842ce85405e.md",
+      "record_id": "experiment_specification-31a1b549-098d-4649-bea0-a842ce85405e",
+      "record_type": "experiment_specification",
+      "revision_id": "sha256:4c995c027493e04068e2b2d83f127717a9ceffd5489d09136db731ab42286b7b"
+    },
+    {
+      "path": "Records/Research/experiment_specification-786326d1-984f-41aa-92e8-71760def2947.md",
+      "record_id": "experiment_specification-786326d1-984f-41aa-92e8-71760def2947",
+      "record_type": "experiment_specification",
+      "revision_id": "sha256:d958703c4058ad8f18fd0fa6e1063c3bb74edaec2855d81afcac6030dbb2deb0"
+    },
+    {
+      "path": "Records/Research/experiment_specification-98b11475-49d0-478c-b618-218a7c6f2c94.md",
+      "record_id": "experiment_specification-98b11475-49d0-478c-b618-218a7c6f2c94",
+      "record_type": "experiment_specification",
+      "revision_id": "sha256:46b179d79bb5c0a8da5fac3ffce17c7cdcad9a13705dcb2e9094775574925de1"
+    },
+    {
+      "path": "Records/Research/experiment_specification-ece48aad-c98c-46f5-8630-b7ec0e88da14.md",
+      "record_id": "experiment_specification-ece48aad-c98c-46f5-8630-b7ec0e88da14",
+      "record_type": "experiment_specification",
+      "revision_id": "sha256:f9c4fd1168b3a24a792191143d22ec49ba96d15544fcfb4866cd742c0c61d10c"
+    },
+    {
+      "path": "Records/Research/experiment_specification-fed715d5-357e-4e4b-af2e-7d3104bb444d.md",
+      "record_id": "experiment_specification-fed715d5-357e-4e4b-af2e-7d3104bb444d",
+      "record_type": "experiment_specification",
+      "revision_id": "sha256:a0d4d2b8d67c90cf4fd85d755e9949928b6b030021de2227c1bb4eb10027c454"
+    },
+    {
+      "path": "Records/Research/hypothesis-2b3fcc45-1fa4-4cb9-931b-a5dca3ddcac3.md",
+      "record_id": "hypothesis-2b3fcc45-1fa4-4cb9-931b-a5dca3ddcac3",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:5c27163fcc19dfb0f9ef0d0709f99cf96563e8d931848bad9a56222222e85f88"
+    },
+    {
+      "path": "Records/Research/hypothesis-6ff20b87-487c-4fe2-856c-8b1c77bd37df.md",
+      "record_id": "hypothesis-6ff20b87-487c-4fe2-856c-8b1c77bd37df",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:32d8890ef648656d3736228cfa0cf3c5766908d94e2100210dee7e25189cea57"
+    },
+    {
+      "path": "Records/Research/hypothesis-7bdc39c0-7c1d-45f5-9e82-b86ab0b5e906.md",
+      "record_id": "hypothesis-7bdc39c0-7c1d-45f5-9e82-b86ab0b5e906",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:3a40c957b43416d9305bf789732768a30a8cc8925465e9084f3b64b3178a4605"
+    },
+    {
+      "path": "Records/Research/hypothesis-9ff1a611-f21c-4515-ac4a-29a904301914.md",
+      "record_id": "hypothesis-9ff1a611-f21c-4515-ac4a-29a904301914",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:7d228c197b62aae0f6f98cbc12d29032ad42397d47087d2e8b3fabf8e915b6d5"
+    },
+    {
+      "path": "Records/Research/hypothesis-c1959ffa-3099-4fa3-b184-0bffb48d30a0.md",
+      "record_id": "hypothesis-c1959ffa-3099-4fa3-b184-0bffb48d30a0",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:44d44cd41d17f77529dc558b5905f6b3f1a5bac2265301c75fa8c06808c0df7e"
+    },
+    {
+      "path": "Records/Research/hypothesis-e64ec372-1be0-40b2-b77f-0c9a677e3ede.md",
+      "record_id": "hypothesis-e64ec372-1be0-40b2-b77f-0c9a677e3ede",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:38181b81d912fb939eb300a8b50dd2f3f276a8dda7148511c5ff53da07ba05ff"
+    },
+    {
+      "path": "Records/Research/hypothesis-fc16385b-9f8a-4a7f-a602-931beb019f97.md",
+      "record_id": "hypothesis-fc16385b-9f8a-4a7f-a602-931beb019f97",
+      "record_type": "hypothesis",
+      "revision_id": "sha256:bc79a8a87e3a33a975404334d2b5a3680ccf9fb5778829e127bb7b769085c26c"
+    },
+    {
+      "path": "Records/Research/method-0ca4627d-db33-4fef-901f-bf344afa4c78.md",
+      "record_id": "method-0ca4627d-db33-4fef-901f-bf344afa4c78",
+      "record_type": "method",
+      "revision_id": "sha256:a24053d2e60fd8760c0e02540624ea1c0e1824f8c597e03bef66d8a20ac17b35"
+    },
+    {
+      "path": "Records/Research/method-154a2f56-8459-4b03-b635-42475c6a4479.md",
+      "record_id": "method-154a2f56-8459-4b03-b635-42475c6a4479",
+      "record_type": "method",
+      "revision_id": "sha256:d48461d4b92549eeb5291bea4887d542099a83c2e34c0369e1cd5d2d621dc813"
+    },
+    {
+      "path": "Records/Research/method-16b04243-d039-4bad-9435-3c2a38de45dd.md",
+      "record_id": "method-16b04243-d039-4bad-9435-3c2a38de45dd",
+      "record_type": "method",
+      "revision_id": "sha256:359acabd7cdcd7c0522fe8f22299c74a2985f7ba2be89ca9f9457efbbc178b37"
+    },
+    {
+      "path": "Records/Research/method-1fd78abd-ac81-4ec0-8c92-e914fa3650a6.md",
+      "record_id": "method-1fd78abd-ac81-4ec0-8c92-e914fa3650a6",
+      "record_type": "method",
+      "revision_id": "sha256:50ac8425f7ea2c4301c00453336d0f12ab1f19c01a17c5b1c5cfe66063d2c4d2"
+    },
+    {
+      "path": "Records/Research/method-24d9af43-dc32-4e15-9b6f-354af77c4643.md",
+      "record_id": "method-24d9af43-dc32-4e15-9b6f-354af77c4643",
+      "record_type": "method",
+      "revision_id": "sha256:e1f9ca9f2c4355dea8f7fafe8833106443077a277c03d0681e6e749cc12d6a80"
+    },
+    {
+      "path": "Records/Research/method-396f07f1-3d3a-419b-815a-f404b44db4a4.md",
+      "record_id": "method-396f07f1-3d3a-419b-815a-f404b44db4a4",
+      "record_type": "method",
+      "revision_id": "sha256:2e249a74f76558f1660c4cb6132609247e19daf7bd1d9565c11e9036c4a27592"
+    },
+    {
+      "path": "Records/Research/method-3ffefe86-c99f-4870-8046-0a1f26733dea.md",
+      "record_id": "method-3ffefe86-c99f-4870-8046-0a1f26733dea",
+      "record_type": "method",
+      "revision_id": "sha256:6dd7129f49bab5b2c3501aad9e0f3a3d178acd0ce12c8c92737c91b7c73d1506"
+    },
+    {
+      "path": "Records/Research/method-4a96bb69-4bc4-4b6e-a1f4-27afde1149b4.md",
+      "record_id": "method-4a96bb69-4bc4-4b6e-a1f4-27afde1149b4",
+      "record_type": "method",
+      "revision_id": "sha256:0f979d6f2a833f6e1dd4ab4c75d8459ca647aa36a5d0845aaf34fae1b884d981"
+    },
+    {
+      "path": "Records/Research/method-563a3a89-630c-4849-afdd-c6789379b2d2.md",
+      "record_id": "method-563a3a89-630c-4849-afdd-c6789379b2d2",
+      "record_type": "method",
+      "revision_id": "sha256:68013a058e5f97cf16be1fd672e1b56be928f4eb468c77d2c324446e0c75ddac"
+    },
+    {
+      "path": "Records/Research/method-62224731-9c47-4554-9b1b-ce7b3d2b69b7.md",
+      "record_id": "method-62224731-9c47-4554-9b1b-ce7b3d2b69b7",
+      "record_type": "method",
+      "revision_id": "sha256:7be1aceee19b71709963994b66b78eff756b04a699e5d41bed8a58facea9cf2f"
+    },
+    {
+      "path": "Records/Research/method-67ca493f-5884-4249-93dd-b13370c9c227.md",
+      "record_id": "method-67ca493f-5884-4249-93dd-b13370c9c227",
+      "record_type": "method",
+      "revision_id": "sha256:9a5ca924237e8530175d8b6db0c594ce659528aab9f9944f93b25062bff9d8db"
+    },
+    {
+      "path": "Records/Research/method-687ebc78-d63f-4822-bbcf-57e8abad76f4.md",
+      "record_id": "method-687ebc78-d63f-4822-bbcf-57e8abad76f4",
+      "record_type": "method",
+      "revision_id": "sha256:55fa75ff2dfe49d0490a65832fc5ce8371d2d0a2b6a3641b69ca64f9ba7054a0"
+    },
+    {
+      "path": "Records/Research/method-6f93fe65-1f7f-4965-9c9e-a13660da8b08.md",
+      "record_id": "method-6f93fe65-1f7f-4965-9c9e-a13660da8b08",
+      "record_type": "method",
+      "revision_id": "sha256:a927c9f24742ea0886c919df1c89b11fa1c71000411714381f049331696eaefc"
+    },
+    {
+      "path": "Records/Research/method-7c3eee08-ca56-4dba-8190-4bd10ba9d69d.md",
+      "record_id": "method-7c3eee08-ca56-4dba-8190-4bd10ba9d69d",
+      "record_type": "method",
+      "revision_id": "sha256:28e0e8e55ca9d91899210e3832ab9f3d033a1d0e9680da2322d285071a869b2b"
+    },
+    {
+      "path": "Records/Research/method-8fd0f907-ed62-4336-97b2-b0d99e71aeb8.md",
+      "record_id": "method-8fd0f907-ed62-4336-97b2-b0d99e71aeb8",
+      "record_type": "method",
+      "revision_id": "sha256:03b7405e31a7bdbba3b9aca78c02b2fac44ceda66d6e694e38a9fd44958f5d03"
+    },
+    {
+      "path": "Records/Research/method-98ed515c-96e2-48fa-b0c5-046e869193d2.md",
+      "record_id": "method-98ed515c-96e2-48fa-b0c5-046e869193d2",
+      "record_type": "method",
+      "revision_id": "sha256:a263028437324599d1fa5abd6b6e8c4a1ef09848dcc188b8237e600178c88e33"
+    },
+    {
+      "path": "Records/Research/method-b3fc9159-4b8c-4b4a-9583-35f34106ac94.md",
+      "record_id": "method-b3fc9159-4b8c-4b4a-9583-35f34106ac94",
+      "record_type": "method",
+      "revision_id": "sha256:7f2f28043e01c746ac9bc60f8100413ae832eb22279adbec3034972d2ff6863e"
+    },
+    {
+      "path": "Records/Research/method-b6d0b9e0-aafb-46d7-9cd9-992e2ad66a7c.md",
+      "record_id": "method-b6d0b9e0-aafb-46d7-9cd9-992e2ad66a7c",
+      "record_type": "method",
+      "revision_id": "sha256:6ee7e27fe17578894ef8e8b4e396fd0550920f8ecb52fcb438df247b1b3c2e82"
+    },
+    {
+      "path": "Records/Research/method-c13e0999-cea2-45ab-9661-3ec5f8f56727.md",
+      "record_id": "method-c13e0999-cea2-45ab-9661-3ec5f8f56727",
+      "record_type": "method",
+      "revision_id": "sha256:84061ff855936ee8c435f78ae508406b0992ecd9e757f60e34fde232bac2239b"
+    },
+    {
+      "path": "Records/Research/method-ce5e8180-0756-4441-8208-4942782c713f.md",
+      "record_id": "method-ce5e8180-0756-4441-8208-4942782c713f",
+      "record_type": "method",
+      "revision_id": "sha256:3cc8b3aa89a83b2a46c8abc7d7ab0b90c43ad79c5a814240c1aa90bb0423985d"
+    },
+    {
+      "path": "Records/Research/method-ced95ca7-5505-4fe9-8046-f2284ce97ad9.md",
+      "record_id": "method-ced95ca7-5505-4fe9-8046-f2284ce97ad9",
+      "record_type": "method",
+      "revision_id": "sha256:edb2e8d00877b9be671d207e802a3495eabe90d8732c94c29fbfd58d85418653"
+    },
+    {
+      "path": "Records/Research/method-d9ede102-5a6b-427a-9b6a-86dec0a99bab.md",
+      "record_id": "method-d9ede102-5a6b-427a-9b6a-86dec0a99bab",
+      "record_type": "method",
+      "revision_id": "sha256:d6d48dbdf7cc0c0f01f5453ea44cab7a3beef5edc0500f7399977d514d6c4197"
+    },
+    {
+      "path": "Records/Research/method-e6b76f27-83fe-4981-b9ac-cf49e1d2821f.md",
+      "record_id": "method-e6b76f27-83fe-4981-b9ac-cf49e1d2821f",
+      "record_type": "method",
+      "revision_id": "sha256:47b2d3384ac3167318f273d20440d1601547fc52557e65bc8b357f141803db70"
+    }
+  ],
+  "diagnostics": [],
+  "valid": true
+}

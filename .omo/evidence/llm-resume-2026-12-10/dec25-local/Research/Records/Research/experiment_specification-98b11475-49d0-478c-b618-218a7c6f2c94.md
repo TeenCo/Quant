@@ -1,0 +1,39 @@
+---
+schema_version: "1"
+record_id: "experiment_specification-98b11475-49d0-478c-b618-218a7c6f2c94"
+record_type: "experiment_specification"
+title: "Chronological test of top-of-book depth imbalance"
+status: "draft"
+created_at: "2026-10-28T00:00:00Z"
+updated_at: "2026-10-28T00:00:00Z"
+curator: "project author via OmO"
+origin: "record_synthesis"
+access: "shareable"
+rights_basis: "Original project-authored prospective test specification derived from Exercise 3; no external text or market observations reproduced."
+scope: "Unexecuted, not frozen protocol for the single top-of-book imbalance hypothesis; exact market and data feasibility remain unresolved."
+limitations: ["No authorized dataset, venue/instrument, sample dates, executable cost calibration, prior trial inventory, run, or observed result is established.","The primary outcome is predictive midpoint change; execution profitability is outside this specification's demonstrated scope."]
+unknowns: []
+relations: ["tests|hypothesis-9ff1a611-f21c-4515-ac4a-29a904301914@sha256:7d228c197b62aae0f6f98cbc12d29032ad42397d47087d2e8b3fabf8e915b6d5"]
+specification_state: "draft"
+estimand_universe: "For one venue/instrument selected using predeclared rights and feed-quality feasibility criteria, estimate out-of-sample signed mid-price change and incremental predictive loss versus a zero-change baseline for eligible decisions with the frozen signed best-level imbalance feature. This is not a causal estimand or net-P&L estimate."
+baseline: "Zero predicted mid-price change, with any intercept estimated exclusively in training. A separately registered persistence comparator may be reported but cannot replace the primary baseline after outcomes are seen."
+chronological_splits: "After rights and feed-feasibility review but before outcome inspection, freeze the eligible calendar span and use earliest 60% for training, next 20% for validation, and final 20% once for confirmation. Purge events whose 10-valid-update labels cross split boundaries and embargo at least that horizon. If the assigned confirmation period has previously been inspected, mark it exploratory and reserve a later untouched period."
+dependence_controls: "Treat overlapping event labels and clustered book events as dependent. Use session/day block or cluster uncertainty selected and justified before confirmation; report effective block count and mark underpowered results inconclusive. Preserve gaps, halts, and session boundaries; do not let labels cross them."
+selection_controls: "Primary family is one signed best-level size imbalance, one instrument/venue, one fixed 10-valid-update event-time horizon, and the declared baseline. Log all prior and prospective feature, depth, venue, horizon, and model variants. No confirmation-driven tuning; if prior exploration exceeds this family, disclose it and use selection-aware inference or a new untouched sample."
+exposure_history: ["This migration records no observed outcomes, data access, model fit, or holdout inspection.","Whether this specific feature, venue, horizon, or related result has previously been explored by the project is unresolved and must be inventoried before freezing."]
+holdout_policy: "Keep confirmation-period target values and performance summaries inaccessible during feature, parameter, split, and cost selection. Freeze input revisions, event filters, feature calculation, delays, baseline, uncertainty procedure, falsifier, and search ledger before a single confirmation evaluation; any prior exposure retires that sample as confirmatory."
+parameters: "Candidate feature I=(best-bid displayed size - best-ask displayed size)/(sum of those sizes), computed from the latest sequence-valid synchronized book state. Candidate target is the mid-price difference from decision state to the state 10 valid updates later. Require positive denominator, non-crossed valid quotes, eligible session, and known arrival/processing before cutoff. Do not silently carry stale levels over sequence gaps. Declare submission delay before testing; stress an additional one-update delay. Freeze all choices after feed semantics and coverage review but before outcome inspection."
+costs: "For predictive evaluation, report midpoint target and separately report executable-side sensitivity at bid/ask with fees and a conservative spread-crossing assumption. Include latency and slippage stress; do not infer fills from midpoint movement. Without historical executable quotes, depth/queue assumptions, fee schedule, and validated cost model, mark net execution value not evaluated."
+uncertainty_method: "Use a predeclared session/day block bootstrap or equivalent cluster-robust interval, with block length and minimum effective blocks justified using training only and frozen before confirmation. Report signed forecast improvement, uncertainty interval, sample and effective-block counts, and all exclusions. Apply selection-aware inference if the logged search family or exposure requires it; otherwise declare inconclusive."
+falsifier_equivalence: "The directional prediction is contradicted when the selection- and dependence-aware one-sided 95% upper confidence bound for signed out-of-sample predictive improvement is at or below zero on untouched confirmation data. An interval crossing zero is inconclusive. No equivalence margin is specified; do not claim equivalence without a separately justified, pre-registered economically meaningful bound and adequate power."
+decision_gates: ["Data gate: verify rights, exact source revision, venue/instrument identifiers, event/receipt/processing clocks, sequence completeness, session calendar, coverage and QC; no record-level input revisions currently exist, so testing cannot begin.","Signal gate: calculate only the frozen feature from available book state, compare to the locked baseline, preserve nulls and disclose all trial exposure.","Robustness gate: test predeclared delay/spread stresses, session/day dependence, sequence-gap exclusions, and any registered negative controls; do not retune on confirmation.","Execution gate: midpoint predictability does not pass net economics; require executable bid/ask, fees, latency, slippage, queue/fill assumptions and capacity before any trading-value conclusion."]
+stopping_monitoring: "Do not execute until data rights and timestamp/sequence gates pass and exact dataset, variable, transformation, code, environment, split, search ledger, parameters, uncertainty, and cost revisions are frozen. Stop or mark inconclusive for invalid clocks, insufficient coverage/effective blocks, or contaminated holdout. Preserve every trial and null; this draft is not a run, result, approval, or validated edge."
+revision_id: "sha256:46b179d79bb5c0a8da5fac3ffce17c7cdcad9a13705dcb2e9094775574925de1"
+---
+# Chronological test of top-of-book depth imbalance
+
+This prospective protocol tests the exact hypothesis revision pinned above and is not executed. It translates only Exercise 3 of [[Microstructure exercises]]; Exercises 1-2 and 4-6 remain in that source note.
+
+Use separate event/reference, feed-publication, receipt, feature-ready, decision, submission, and outcome clocks. Event-time ordering alone does not prove information was available to a decision. Reject or explicitly exclude sequence gaps, crossed states, stale quotes, session transitions, and labels that overlap a split boundary. Keep all timestamps and source revisions needed to reproduce the eligibility decision.
+
+The feature and horizon are candidate fixed choices, not findings. If prior variants or the proposed confirmation sample have been inspected, disclose that exposure and designate an untouched later sample. Midpoint predictability does not establish realizable fills or profitable execution; cost and capacity gates remain open.

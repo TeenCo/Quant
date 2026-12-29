@@ -1,0 +1,77 @@
+{
+  "before": {
+    "head": "54c665de834d17ef08a2bfafd5c1e65f18d7a154",
+    "index": "87ed2612a6965664bb694720d64a210d273ce8695c1d900fba08d67d071e55a9",
+    "status": "27276a64b99000314ff4463c4e2d094e6f5d639b337df5c24b64f1227665a343",
+    "diff": "bd3f0fe00579f568cd207ab8f2ab7592c9e2d1a968d47e34f8e419b1dbd4bb78"
+  },
+  "argv": [
+    "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "Research/Tools/validate_llm_research_library.py",
+    "--root",
+    "C:\\Users\\Dell\\AppData\\Local\\Temp\\t10-40k58_75\\incomplete",
+    "--report",
+    "C:\\Users\\Dell\\AppData\\Local\\Temp\\t10-40k58_75\\incomplete.json"
+  ],
+  "exit": 1,
+  "stdout": "",
+  "stderr": "",
+  "reportExact": "{\r\n  \"schema_version\": \"1\",\r\n  \"audit_root\": \"C:/Users/Dell/AppData/Local/Temp/t10-40k58_75/incomplete\",\r\n  \"requested_paths\": [],\r\n  \"safety_scope\": \"global\",\r\n  \"records\": [\r\n    {\r\n      \"path\": \"approval.md\",\r\n      \"record_id\": \"approval-72461310-8aa1-40c1-ad12-b440f991ab2c\",\r\n      \"record_type\": \"approval\",\r\n      \"revision_id\": \"sha256:8cf4d54f889f7908faac71fcf2475c09c77363d8f7d110a0c21b436cb6a12590\"\r\n    },\r\n    {\r\n      \"path\": \"claim.md\",\r\n      \"record_id\": \"claim-72461310-8aa1-40c1-ad12-b440f991ab2c\",\r\n      \"record_type\": \"claim\",\r\n      \"revision_id\": \"sha256:77171a6e7877b5e65828dda2de71c89bbc29b18e66727356a67f59d42730fd5f\"\r\n    },\r\n    {\r\n      \"path\": \"concept.md\",\r\n      \"record_id\": \"concept-72461310-8aa1-40c1-ad12-b440f991ab2c\",\r\n      \"record_type\": \"concept\",\r\n      \"revision_id\": \"sha256:524587ba1944453cc7e12d1677925859d4c126593f10b60a963d167c5e9441ca\"\r\n    },\r\n    {\r\n      \"path\": \"dataset.md\",\r\n      \"record_id\": \"dataset-72461310-8aa1-40c1-ad12-b440f991ab2c\",\r\n      \"record_type\": \"dataset\",\r\n      \"revision_id\": \"sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3\"\r\n    },\r\n    {\r\n      \"path\": \"evidence_assessment.md\",\r\n      \"record_id\": \"evidence_assessment-72461310-8aa1-40c1-ad12-b440f991ab2c\",\r\n      \"record_type\": \"evidence_assessment\",\r\n      \"revision_id\": \"sha256:deafa41f2b9c1003f29fc9766ebd197ef1b0f1acd28835785ed5a7ebb218edf8\"\r\n    },\r\n    {\r\n      \"path\": \"experiment_specification.md\",\r\n      \"record_id\": \"experiment_specification-72461310-8aa1-40c1-ad12-b440f991ab2c\",\r\n      \"record_type\": \"experiment_specification\",\r\n      \"revision_id\": \"sha256:c4613e0c12f770b6db6bb58cd42dbb939398278235b153516603791b4592a136\"\r\n    },\r\n    {\r\n      \"path\": \"hypothesis.md\",\r\n      \"record_id\": \"hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c\",\r\n      \"record_type\": \"hypothesis\",\r\n      \"revision_id\": \"sha256:0f340e85107cf97251bbd2f7eb6541e1a689f663719dcb80088eef762daafff6\"\r\n    },\r\n    {\r\n      \"path\": \"method.md\",\r\n      \"record_id\": \"method-72461310-8aa1-40c1-ad12-b440f991ab2c\",\r\n      \"record_type\": \"method\",\r\n      \"revision_id\": \"sha256:fc55b4802f216964391d6a028a50dcb135cfe694bef9e227d3d5f24aa96ee50a\"\r\n    },\r\n    {\r\n      \"path\": \"run_result.md\",\r\n      \"record_id\": \"run_result-72461310-8aa1-40c1-ad12-b440f991ab2c\",\r\n      \"record_type\": \"run_result\",\r\n      \"revision_id\": \"sha256:635f625bc83f7a666b8d9abb2ed72a24fe0b20678a2a5de23b8119ce27499444\"\r\n    },\r\n    {\r\n      \"path\": \"source.md\",\r\n      \"record_id\": \"source-72461310-8aa1-40c1-ad12-b440f991ab2c\",\r\n      \"record_type\": \"source\",\r\n      \"revision_id\": \"sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f\"\r\n    },\r\n    {\r\n      \"path\": \"source_revision.md\",\r\n      \"record_id\": \"source_revision-72461310-8aa1-40c1-ad12-b440f991ab2c\",\r\n      \"record_type\": \"source_revision\",\r\n      \"revision_id\": \"sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6\"\r\n    },\r\n    {\r\n      \"path\": \"transformation.md\",\r\n      \"record_id\": \"transformation-72461310-8aa1-40c1-ad12-b440f991ab2c\",\r\n      \"record_type\": \"transformation\",\r\n      \"revision_id\": \"sha256:e44e28c33a66ec4777ed65fac508b7b4e4e15555d4ac6107a263db29f8dad5fb\"\r\n    },\r\n    {\r\n      \"path\": \"variable.md\",\r\n      \"record_id\": \"variable-72461310-8aa1-40c1-ad12-b440f991ab2c\",\r\n      \"record_type\": \"variable\",\r\n      \"revision_id\": \"sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7\"\r\n    }\r\n  ],\r\n  \"diagnostics\": [\r\n    {\r\n      \"path\": \"hypothesis.md\",\r\n      \"record_id\": \"hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c\",\r\n      \"field\": \"falsifier\",\r\n      \"message\": \"required field is missing\",\r\n      \"cause\": null\r\n    },\r\n    {\r\n      \"path\": \"hypothesis.md\",\r\n      \"record_id\": \"hypothesis-72461310-8aa1-40c1-ad12-b440f991ab2c\",\r\n      \"field\": \"research_stage\",\r\n      \"message\": \"validated_edge requires a current approval satisfying all gates and pinned to this exact hypothesis revision\",\r\n      \"cause\": null\r\n    }\r\n  ],\r\n  \"valid\": false\r\n}\r\n",
+  "change": "Remove only falsifier, then recalculate exact pins and self revisions",
+  "old": {
+    "approval.md": "sha256:3c357f4e399a5f455047d9bddf4d43f176386b7929875db826769e8a7b9a990b",
+    "claim.md": "sha256:77171a6e7877b5e65828dda2de71c89bbc29b18e66727356a67f59d42730fd5f",
+    "concept.md": "sha256:524587ba1944453cc7e12d1677925859d4c126593f10b60a963d167c5e9441ca",
+    "dataset.md": "sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3",
+    "evidence_assessment.md": "sha256:583ef26808bc80c14cf0affc1c528f3f54f9a963d1e823d6e3b19f69e8e0e26a",
+    "experiment_specification.md": "sha256:8016d724dcda1c1ff82a912ae189b02d7664d537b6206aff9b6f6100b8224e58",
+    "hypothesis.md": "sha256:6b6c3e44c76624592887d3a79345c659757829d948eceef37909b1b873c2849e",
+    "method.md": "sha256:fc55b4802f216964391d6a028a50dcb135cfe694bef9e227d3d5f24aa96ee50a",
+    "run_result.md": "sha256:6517c86688e32ba1a348d58913f3b5f9b7a802c03773669295e39a76c19c5c34",
+    "source.md": "sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f",
+    "source_revision.md": "sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6",
+    "transformation.md": "sha256:e44e28c33a66ec4777ed65fac508b7b4e4e15555d4ac6107a263db29f8dad5fb",
+    "variable.md": "sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7"
+  },
+  "new": {
+    "approval.md": "sha256:8cf4d54f889f7908faac71fcf2475c09c77363d8f7d110a0c21b436cb6a12590",
+    "claim.md": "sha256:77171a6e7877b5e65828dda2de71c89bbc29b18e66727356a67f59d42730fd5f",
+    "concept.md": "sha256:524587ba1944453cc7e12d1677925859d4c126593f10b60a963d167c5e9441ca",
+    "dataset.md": "sha256:324e6c984507519f871a41e339459f803ce5d29e856bdcb3f7445d6d17c4dfd3",
+    "evidence_assessment.md": "sha256:deafa41f2b9c1003f29fc9766ebd197ef1b0f1acd28835785ed5a7ebb218edf8",
+    "experiment_specification.md": "sha256:c4613e0c12f770b6db6bb58cd42dbb939398278235b153516603791b4592a136",
+    "hypothesis.md": "sha256:0f340e85107cf97251bbd2f7eb6541e1a689f663719dcb80088eef762daafff6",
+    "method.md": "sha256:fc55b4802f216964391d6a028a50dcb135cfe694bef9e227d3d5f24aa96ee50a",
+    "run_result.md": "sha256:635f625bc83f7a666b8d9abb2ed72a24fe0b20678a2a5de23b8119ce27499444",
+    "source.md": "sha256:90d61925da3e61196f6cc375075fea1beb8680be35982608f35ca39530d8727f",
+    "source_revision.md": "sha256:eb59b7371eaac0e556cf8a45eacfaf45b05a97afd13276668d8dedc04417f6f6",
+    "transformation.md": "sha256:e44e28c33a66ec4777ed65fac508b7b4e4e15555d4ac6107a263db29f8dad5fb",
+    "variable.md": "sha256:a628979e10cf400ca071fc3adb8983f54eb9ba7b67d419d6e2a9e1d6206dfbb7"
+  },
+  "fixtureSha256": {
+    "approval.md": "9e8fcec7dec744d5a8ce003de5531842aceb167723e878c6496169185b365709",
+    "claim.md": "9fa041c1ef8d4e09533c3469916d972c3d0e5403b8233dfc26eecc1bf50f8af9",
+    "concept.md": "9a33c5fd452a7b2c41eb8b3b392783c953b2a21dd13679fad42ff7c4b3aa63a9",
+    "dataset.md": "2b6939266c6b30867fc12b2ca4beb77711dfc786967ee0dc3a884982f6ad53ac",
+    "evidence_assessment.md": "0c7d6db00572cd2d8c0e9fc207e1dd5b2b2938828fc9a02766c69e0364f4d899",
+    "experiment_specification.md": "e8db04d66fdde23fa140f4aab763dc307c1afb6e22bac1f58218e7e5bc3411c5",
+    "hypothesis.md": "a5d3a954e373e0fc0487e0af1d845de8ad840e38675243830e57323a54994597",
+    "method.md": "14a106d654c57c2fdeb549c18ab580a5a71ccd28ca022e183981a2afa66ad7dd",
+    "run_result.md": "82807357dd6f0bb846d3c46a37537eacb807aebaca80fca5c35ea1bca6a60d0c",
+    "source.md": "24d8d717f6628b43ece5aef46f6f5948d38426df1ef2995054e18fca9353dd9d",
+    "source_revision.md": "4825c3a630893f4081ca6c05679afb9bbcf7c8b64db3c139b12939ff64de7d53",
+    "transformation.md": "b8dcccdd8e5ab4a2b46402b46260c3409a305b730aeab36c6ef9c04e0d116539",
+    "variable.md": "b35c3cfbb99ea79a31cf7f8ab7891f3b538647a45b6c0b5f43146f8540942f1c"
+  },
+  "after": {
+    "head": "54c665de834d17ef08a2bfafd5c1e65f18d7a154",
+    "index": "87ed2612a6965664bb694720d64a210d273ce8695c1d900fba08d67d071e55a9",
+    "status": "27276a64b99000314ff4463c4e2d094e6f5d639b337df5c24b64f1227665a343",
+    "diff": "bd3f0fe00579f568cd207ab8f2ab7592c9e2d1a968d47e34f8e419b1dbd4bb78"
+  },
+  "scratch": "C:\\Users\\Dell\\AppData\\Local\\Temp\\t10-40k58_75",
+  "scratchRemoved": true
+}

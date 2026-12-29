@@ -1,0 +1,34 @@
+Observed from separate bash tool executions, transcribed here; native JSON reports retained verbatim.
+Working directory: C:/Users/Dell/Desktop/quant-wt/llm-research-library-remediation
+PYTHONDONTWRITEBYTECODE=1
++ python Research/Tools/validate_llm_research_library.py --root Research --paths Research/Mathematics Research/Economics Research/Econometrics 'Research/Machine Learning' --strict --report C:/Users/Dell/AppData/Local/Temp/quant-st_01a257e6-task9-qa/task-9-validation.json
++ narrow=1
++ python Research/Tools/validate_llm_research_library.py --root Research --paths Research/Mathematics Research/Economics Research/Econometrics 'Research/Machine Learning' Research/Records/Mathematics Research/Records/Economics Research/Records/Econometrics 'Research/Records/Machine Learning' --strict --report C:/Users/Dell/AppData/Local/Temp/quant-st_01a257e6-task9-qa/task-9-expanded.json
++ expanded=1
+narrow_exit=1 expanded_exit=1
+
+python -B -X utf8 "C:/Users/Dell/Desktop/quant/.omo/evidence/st_01a257e6/verify-task-9.py" "C:/Users/Dell/AppData/Local/Temp/quant-st_01a257e6-task9-qa"
+CSV sha256, bytes, BOM, CRLF, CR, LF: ('cdcaf3276bb8e5bbf444215f673e2ba06e0c2d27f53f87582666321fb1ca7dea', 169468, False, 0, 0, 332)
+CSV: 331 unique paths, index row ends at line 313, links_to_preserve contains 171 links
+Inverse three edits SHA256: 5ce595c8c185b6a0fc22b2b71e10665a830a2aa625c01b8f919b41419435cfe0
+index.md:68 / CSV:313: [[Machine Learning/Supervised learning|Supervised ML: losses, regularization, and target design]] -> Research/Machine Learning/Supervised learning.md
+index.md:69 / CSV:313: [[Machine Learning/Sequence models|Sequence models: LSTM equations and temporal alignment]] -> Research/Machine Learning/Sequence models.md
+index.md:80 / CSV:313: [[Mathematics/Portfolio construction]] -> Research/Mathematics/Portfolio construction.md
+index.md:53 / CSV:313: [[Sources/Cboe VIX methodology and data|Cboe VIX methodology and data source assessment]] -> Research/Sources/Cboe VIX methodology and data.md
+Control rejected old casing: [[Machine learning/Supervised learning|Supervised ML: losses, regularization, and target design]] (case-exact target absent)
+Control rejected old casing: [[Machine learning/Sequence models|Sequence models: LSTM equations and temporal alignment]] (case-exact target absent)
+Control rejected missing portfolio link in index.md although target exists
+Control rejected missing portfolio link in CSV although target exists
+C:/Users/Dell/AppData/Local/Temp/quant-st_01a257e2-task9.XWErNb/c3-baseline.json: bytes=19549, sha256=7245ce21e273f2fd74f438e921733fe8808c9d44c884714ad82ed7db92e89a15, selected=0, valid=False, scope=global, inventory_omissions=77, locator_diagnostics=3, other=0
+C:/Users/Dell/Desktop/quant/.omo/evidence/st_01a257e1/strict-native.json: bytes=95871, sha256=683db27b301152981909279a694784a6eec0a7c63b88ebb759a8fa8d5721b1e3, selected=254, valid=False, scope=global, inventory_omissions=77, locator_diagnostics=3, other=0
+C:/Users/Dell/AppData/Local/Temp/quant-st_01a257e6-task9-qa/task-9-validation.json: bytes=19549, sha256=7245ce21e273f2fd74f438e921733fe8808c9d44c884714ad82ed7db92e89a15, selected=0, valid=False, scope=global, inventory_omissions=77, locator_diagnostics=3, other=0
+Selected by requested folder: {'Research/Mathematics': 0, 'Research/Economics': 0, 'Research/Econometrics': 0, 'Research/Machine Learning': 0}
+Exact diagnostic multiset equals both independent baseline artifacts; 0 added, 0 removed. Exact selected list equals projected full baseline.
+C:/Users/Dell/AppData/Local/Temp/quant-st_01a257e6-task9-qa/task-9-expanded.json: bytes=36989, sha256=1365dd4f571a58f7fbfd22745843907dba3384fa497e1cc7b1993a9ad559bbfd, selected=58, valid=False, scope=global, inventory_omissions=77, locator_diagnostics=3, other=0
+Selected by requested folder: {'Research/Mathematics': 0, 'Research/Economics': 0, 'Research/Econometrics': 0, 'Research/Machine Learning': 0, 'Research/Records/Mathematics': 24, 'Research/Records/Economics': 2, 'Research/Records/Econometrics': 20, 'Research/Records/Machine Learning': 12}
+Exact diagnostic multiset equals both independent baseline artifacts; 0 added, 0 removed. Exact selected list equals projected full baseline.
+Omissions by record lane: {'Markets': 24, 'Sources': 53}
+Records/Markets/Fixed Income/method-8efe65a8-17e5-4f8a-b002-4206a7e245c5.md [implementation_locator]: not_applicable requires one matching unknowns reason
+Records/Markets/Options/method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac.md [implementation_locator]: not_applicable requires one matching unknowns reason
+Records/Markets/Options/method-a109fe38-ccf8-45b7-ab60-1a774f08747f.md [implementation_locator]: not_applicable requires one matching unknowns reason
+Live inventory unchanged while checking; all assertions passed.

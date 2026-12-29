@@ -15,7 +15,7 @@ OUT = ROOT/"2025"
 START, CUT, STOP = [pd.Timestamp(s,tz="UTC").timestamp()//60 for s in
                     ("2025-01-01","2025-09-01","2025-11-01")]
 FIELDS = ["open","high","low","close","volume"]
-FRAMES = {"1m":1,"5m":5,"15m":15,"30m":30,"1h":60,"4h":240,"1d":1440,"1w":10080}
+from timeframes import ACTIVE_MINUTES as FRAMES
 NY = "America/New_York"
 HOLIDAYS = set("01-01 01-09 01-20 02-17 04-18 05-26 06-19 07-04 09-01".split())
 

@@ -1,0 +1,41 @@
+LIVE: 21 source notes, 78 allocations, 43 missing returns on 11 notes; inventory SHA-256 cdcaf3276bb8e5bbf444215f673e2ba06e0c2d27f53f87582666321fb1ca7dea
+PIN CLOSURE: 43 changed record digests; 43 inbound field references (unique per file); 0 repin-only files; outside Records/Sources: []; residual exact strings in eligible Markdown: []
+PAYLOAD SHA-256 c86e0e8e0ce881fa06a02044cd95e4710242e2bcfd28cec3e895904055e20abe
+STRICT BASELINE: 254 records; 80 diagnostics {'implementation_locator': 3, 'path': 77}
+NATIVE SECTION REPLAY: 1 of 43 sections invoked; last exit=1
+DRIFT CONTROL native exit=1: Failed to find expected lines in C:\Users\Dell\Desktop\Quant\.omo\evidence\st_01a257ec\tmp3sl7mtei\Research\Records\Sources\claim-097f387d-2ea3-4157-838b-932288730cfb.md:
+---
+schema_version: "1"
+record_id: "claim-097f387d-2ea3-4157-838b-932288730cfb"
+record_type: "claim"
+revision_id: "sha256:7ec1c5fc49eb445ca344dc6630d27c38d900e4a7c698067eefb1626ee5833cf0"
+title: "Local forecasting note recommends chronological evaluation and decision mapping"
+status: "draft"
+created_at: "2026-10-30T16:30:00Z"
+updated_at: "2026-10-30T16:30:00Z"
+curator: "Research vault curator"
+origin: "record_synthesis"
+access: "shareable"
+rights_basis: "Original vault-authored bibliographic metadata and paraphrase only; no textbook text, figures, exercises, data, or full-text assets reproduced. Online availability is not a redistribution license."
+scope: "Attributed methodological guidance in the reviewed secondary note, not an independently established forecast or trading result."
+limitations: ["No primary textbook content or empirical test was reviewed.","No forecast accuracy, predictive effect, or net strategy performance is established."]
+unknowns: []
+relations: ["cites|source_revision-50dbd598-59ab-4269-baac-36231b3282c7@sha256:3c7d5fa15b8ff29c2f8c62ab76a9fd7164679cd53f3ac0425fc968e0497764c5"]
+statement: "The local Forecasting: Principles and Practice note recommends chronological rolling-origin evaluation rather than shuffled splits, naive baselines with explicit horizons, and separate mapping from forecast accuracy to trading decisions while accounting for overlapping outcomes, nonstationarity, revisions, and market-specific costs."
+population: "Financial forecasting workflows discussed by the local note; no instrument universe or measured population."
+sample_scope: "Methodological guidance only; no historical sample, experiment, period, or measured outcome is supplied."
+conditions: ["Attribution is restricted to the local Finance adaptations section.","The Why it is useful section describes graphical diagnostics and understanding a series before model selection; its textbook coverage is not independently verified."]
+measurable_meaning: "Check that the local note explicitly includes chronological evaluation, baseline and horizon requirements, dependence and cost caveats, and the distinction between forecast accuracy and trading value; no effect size is claimed."
+claim_state: "reported"
+---
+# Local forecasting note recommends chronological evaluation and decision mapping
+
+This claim reports the local note's finance-adaptation guidance. It neither verifies textbook coverage nor establishes that applying the guidance improves forecast accuracy or produces an edge.
+NATIVE SECTION REPLAY: 43 of 43 sections invoked; last exit=0
+PATCHED: native exit=0; 43/43 direct exact returns, 35 other return routes preserved; 80 strict diagnostics exactly unchanged {'implementation_locator': 3, 'path': 77}
+UNCHANGED CSV: cdcaf3276bb8e5bbf444215f673e2ba06e0c2d27f53f87582666321fb1ca7dea; byte-identical with baseline
+OMITTED LINK CONTROL: exactly one missing return detected: Records/Sources/claim-097f387d-2ea3-4157-838b-932288730cfb.md -> Sources/Forecasting Principles and Practice.md
+DIGEST CONTROL: Markdown-only change rejected on Records/Sources/claim-097f387d-2ea3-4157-838b-932288730cfb.md; content digest mismatch; computed sha256:a24e24e55b7ced51662a1a682f357aed54bbd77a2c85212ee2cad4298919cbb7
+STALE PIN CONTROL: rehash alone leaves 2 stale pin diagnostics: ['Records/Sources/evidence_assessment-d58f678f-195b-4a70-ad67-55433e66ffde.md', 'Records/Sources/evidence_assessment-d58f678f-195b-4a70-ad67-55433e66ffde.md']
+LIVE READ-ONLY CHECK: 408 eligible Markdown preimages and CSV byte-identical from start to finish
+LIVE SOURCE REVISIONS: 19, all status draft; existing declarations Counter({'absent': 19})

@@ -1,0 +1,15 @@
+{
+  "invocation": "py -3 -B .omo/evidence/llm-research-library/st_01a242e9/controls.py",
+  "kind": "transcribed CLI result (selected exact fields)",
+  "exit": 0,
+  "csv_sha": "5ce595c8c185b6a0fc22b2b71e10665a830a2aa625c01b8f919b41419435cfe0",
+  "historical_sha": "c9605b457e1a8a326cf9f5bc10fd759fdd964ff71bcfd90afb07a539a39cbb8c",
+  "historical_hash_equal": false,
+  "exact_before_cell_equal": true,
+  "validated_in_memory": true,
+  "incorrect_target_rejected": "not a unique exact live token: [[Machine Learning/Unsupervised learning|Supervised ML: losses, regularization, and target design]]",
+  "live_csv_written": false,
+  "row": 313,
+  "row_count": 331,
+  "insert_after": "[[Portfolio construction and estimation risk]]"
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": "1",
+  "audit_root": "Research",
+  "requested_paths": [],
+  "safety_scope": "global",
+  "records": [],
+  "diagnostics": [],
+  "valid": true
+}

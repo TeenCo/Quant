@@ -1,0 +1,44 @@
+{
+  "scratch": "C:\\Users\\Dell\\AppData\\Local\\Temp\\st_01a2622a-dbc327t2",
+  "files_before_cleanup": 173,
+  "scratch_absent_after": true,
+  "worktree_probe_equal": true,
+  "before": {
+    "head": "54c665de834d17ef08a2bfafd5c1e65f18d7a154",
+    "status_sha256": "sha256:0c2ccf3e6bad3940407adf21d9ba4d596466c233f8a92091dba63449efdfa3f9",
+    "status_entry_count": 488,
+    "index_sha256": "sha256:87ed2612a6965664bb694720d64a210d273ce8695c1d900fba08d67d071e55a9",
+    "staged_paths": [],
+    "scoped_tool_and_test_hashes": {
+      "Research/Tests/fixtures/valid/chain.json": "sha256:08b7b15324d831cf87ebaceba30863940b6f7cefc76d1accc09f4f86b0940d84",
+      "Research/Tests/fixtures/valid/concept.md": "sha256:b5838f32b8628e1933cd126f710d32972b9f98e9c6b9b412041f49c3e2ea7a0c",
+      "Research/Tests/test_llm_eligibility.py": "sha256:6eebdbe3bc3eb248c512be59f15c7093905bb3963942ce3022c5d8babb345c4e",
+      "Research/Tests/test_llm_packet_builder.py": "sha256:85d231769e651369988fd5f040378abe404c62c36f3c82c7d89fff453792ce4d",
+      "Research/Tests/test_llm_research_library.py": "sha256:2612897b50ed4380621c11d8e48271495254373cc93ef7bb3e92db5b9b8848eb",
+      "Research/Tests/test_llm_research_staged_paths.py": "sha256:3f2d4910aff4344689d9e468e598d169836e0856a8a572f0741d1e279aeec44c",
+      "Research/Tools/build_llm_research_index.py": "sha256:ae336240749791852e2408c45db47e5c2ca1a1ccf585de985406baaf62ad18d0",
+      "Research/Tools/llm_research_record_format.py": "sha256:be030f62cbb199d7001eff212366253029ad7624e1b3c2ae93fad43588c70057",
+      "Research/Tools/llm_research_staged_paths.py": "sha256:16679e4c4fdbc13849e0b7084508959570b0bec0c6904663abb898af32f99d02",
+      "Research/Tools/validate_llm_research_library.py": "sha256:95e514ccbcd32a5f5c4d5e49b71ea168a5ba4a90e39958e20709357218a927b9"
+    }
+  },
+  "after": {
+    "head": "54c665de834d17ef08a2bfafd5c1e65f18d7a154",
+    "status_sha256": "sha256:0c2ccf3e6bad3940407adf21d9ba4d596466c233f8a92091dba63449efdfa3f9",
+    "status_entry_count": 488,
+    "index_sha256": "sha256:87ed2612a6965664bb694720d64a210d273ce8695c1d900fba08d67d071e55a9",
+    "staged_paths": [],
+    "scoped_tool_and_test_hashes": {
+      "Research/Tests/fixtures/valid/chain.json": "sha256:08b7b15324d831cf87ebaceba30863940b6f7cefc76d1accc09f4f86b0940d84",
+      "Research/Tests/fixtures/valid/concept.md": "sha256:b5838f32b8628e1933cd126f710d32972b9f98e9c6b9b412041f49c3e2ea7a0c",
+      "Research/Tests/test_llm_eligibility.py": "sha256:6eebdbe3bc3eb248c512be59f15c7093905bb3963942ce3022c5d8babb345c4e",
+      "Research/Tests/test_llm_packet_builder.py": "sha256:85d231769e651369988fd5f040378abe404c62c36f3c82c7d89fff453792ce4d",
+      "Research/Tests/test_llm_research_library.py": "sha256:2612897b50ed4380621c11d8e48271495254373cc93ef7bb3e92db5b9b8848eb",
+      "Research/Tests/test_llm_research_staged_paths.py": "sha256:3f2d4910aff4344689d9e468e598d169836e0856a8a572f0741d1e279aeec44c",
+      "Research/Tools/build_llm_research_index.py": "sha256:ae336240749791852e2408c45db47e5c2ca1a1ccf585de985406baaf62ad18d0",
+      "Research/Tools/llm_research_record_format.py": "sha256:be030f62cbb199d7001eff212366253029ad7624e1b3c2ae93fad43588c70057",
+      "Research/Tools/llm_research_staged_paths.py": "sha256:16679e4c4fdbc13849e0b7084508959570b0bec0c6904663abb898af32f99d02",
+      "Research/Tools/validate_llm_research_library.py": "sha256:95e514ccbcd32a5f5c4d5e49b71ea168a5ba4a90e39958e20709357218a927b9"
+    }
+  }
+}

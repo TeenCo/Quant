@@ -1,0 +1,58 @@
+# Read-only remediation handoff: Tasks 12 and 13
+
+Audited `C:/Users/Dell/Desktop/quant-wt/llm-research-library-remediation`, candidate HEAD `54c665de` plus its working tree. **The candidate fails native strict validation. None of the 108 allocated Markdown records audited is missing.** The live inventory has 331 distinct rows (285 `migrated`, 41 `pending`, 5 `blocked`; SHA-256 `5ce595c8c185b6a0fc22b2b71e10665a830a2aa625c01b8f919b41419435cfe0`). The global validator exited 1 with `valid: false`, 254 returned records and 80 diagnostics: **77 missing inventory registrations for files already on disk** and **3 method field errors**. The 77 exact paths in the native report match the scoped reconciliation set in both directions. No product files were edited; no provider payloads, network, desktop or publication surfaces were used.
+
+## Task 12: source and citation records
+
+- **78/78 allocated records present and parse without errors.** Of these, 25 are already registered and 53 are not: all 21 historic unregistered files plus the 32 shown as `ABSENT` at the earlier migration checkpoint. The eight assessor diagnostics in the migration log and the historic Task 13 report do not recur in the live validator. The exact owner CSV lines (279–299) and every allocated Markdown path appear in `R1` lines 74–169; for registration, select `source` entries with `present/no_row`. The `Financial ML field notes` merge reuses an already registered `Records/Research/method-396f07f1-3d3a-419b-815a-f404b44db4a4.md`; its source-specific claim remains unregistered. `Hawkes processes lead` is a `retain` row without an allocation.
+- **Recovered CSV delta is only three rows, all unapplied and all backed by existing parsed records:** `Records/Sources/claim-097f387d-2ea3-4157-838b-932288730cfb.md` (Forecasting Principles and Practice), `Records/Sources/claim-3134cd3d-a026-4224-ac45-2247c7077777.md` (Fisman Hamao Wang 2014), and `Records/Sources/claim-31e5c9ff-2138-46eb-adc3-bb4ee080f8b1.md` (Cboe VIX methodology and data). `S1` has the exact fields; `R1` verifies their live identities/titles and absence from the inventory. These three are included in the 53, leaving **50 other missing source registrations** not supplied by `S1`. `finish.txt` exists but is **zero bytes**. `finish.py` is a procedure, not a completion record; do not infer 53 generated rows or a finished status update from it.
+- **Routes:** all 78 original-to-record routes exist (60 full path, 18 unique basename). Record-to-original direct wiki links are 34 full path, one unique basename, and **43 absent** (19 on unregistered files, 24 on registered files). `R1` gives each origin and destination for `return=missing`. The three recovered CSV link strings point to originals but do not create wiki links in those three Markdown files. Plain provenance text and typed relations were not counted as wiki links. Of the 21 source original rows, six are `migrated`, 15 remain `pending` (including the retain row); do not bulk flip status based on file existence.
+
+## Task 13: eight market workspaces
+
+- **30/30 allocated records present; 6 registered and 24 unregistered.** The six already registered are the ETF NAV creation/basket and FX carry/forward parity triplets. The 24 are 15 previously present/unregistered (Commodities storage, Crypto perpetual funding, leveraged ETF reset, Equities corporate actions, Futures roll/carry) plus the nine formerly absent (Fixed Income bond duration and both Options topics). All nine live files carry the same declared revision IDs as the rendered drafts. The draft receipt describes planned work, not completion. `R1` lines 13–73 give the exact candidate rows and target paths; `V1` independently lists all 24 missing inventory paths. All 18 scoped overview and topic rows remain `pending`; the four shared market notes are outside this allocation batch.
+- **Three of the nine are physically present but invalid:** `Records/Markets/Fixed Income/method-8efe65a8-17e5-4f8a-b002-4206a7e245c5.md`, `Records/Markets/Options/method-a109fe38-ccf8-45b7-ab60-1a774f08747f.md`, and `Records/Markets/Options/method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac.md`. Each has `implementation_locator: "not_applicable"` without its matching `unknowns` reason. They count among the 24 missing registrations and the three separate validation errors. Fix the field reasons and repin affected dependent hypotheses if revisions change before claiming strict success. The other 27 market targets parse.
+- **Nine missing topic-to-record links:** all three targets for `Markets/Fixed Income/Bond duration curve and credit decomposition.md` and all six for `Markets/Options/Implied volatility, variance risk premium and VIX.md` and `Markets/Options/Volatility surface Greeks and event variance.md`. Every one of those nine records links back. The other 21 forward routes exist (15 full path, six unique basename). **One missing record-to-topic return:** `Records/Markets/Commodities/method-57c91a5f-44ae-426d-8af1-85469a325a66.md` → `Markets/Commodities/Storage location inventory and curve mapping.md`. The other 29 return routes exist.
+- **Four missing overview-to-topic links:** `Markets/Fixed Income/Fixed Income.md` → Bond duration curve and credit decomposition; `Markets/Forex/Forex.md` → FX carry and forward parity; `Markets/Futures/Futures.md` → Futures roll execution and curve carry; `Markets/Options/Options.md` → Volatility surface Greeks and event variance. Each destination is a sibling `.md` file. The other six overview-to-topic links, all ten topic-to-overview links, and all eight index-to-overview links are present. The path and unique-basename checks in `R1` are static Markdown checks, not an Obsidian UI run.
+
+**Remediation order:** Reconcile registration against the 77 existing paths rather than creating replacement Markdown. Correct the three method diagnostics and refresh exact revision references where needed. Restore the routes listed above, review original row statuses, then rerun global strict validation and the separate wiki-link checks. There is no clean native report for this candidate.
+
+## manualQa
+
+Command paths use `E = C:/Users/Dell/Desktop/quant/.omo/evidence/st_01a257e1` and `W = C:/Users/Dell/Desktop/quant-wt/llm-research-library-remediation`; expand `E` before running. All Python commands below ran from `W`. No JS eval cell was exposed for `agentToolkit.status()` in this executor. The recovered Task 13 receipt records `ULW_LOOP_PLAN_MISSING` for its checkpoint, and no `.omo/evidence/ulw` attempt directory was found in the caller workspace. Evidence uses the caller workspace fallback path `E`; this does not assert a fresh toolkit status result.
+
+### surfaceEvidence
+
+| Scenario id | Criterion reference | Surface | Exact invocation | Verdict | artifactRefs |
+|---|---|---|---|---|---|
+| QA-01 | Recover historical files and verify available content | Local filesystem and CSV | `ls` each of `W/.omo/evidence/task12-st_01a242e6` and `W/.omo/evidence/task-13`; `read` S1–S4 and M1–M4; file size/hash recorded by `python -B -X utf8 "E/run_reconciliation.py"` | FAIL for proof of Task 12 finish: `finish.txt` is empty; other named artifacts recovered, including Task 13 draft and receipt | R1, S1, S2, S3, S4, M1, M2, M3, M4 |
+| QA-02 | Reconcile Tasks 12 and 13 against live CSV and authored Markdown | Local Python CLI/data | `python -B -X utf8 "E/run_reconciliation.py"` | PASS (audit check): 108 present, 77 unregistered; exactly matches live native inventory diagnostics | R1, V1 |
+| QA-03 | Check actual navigation routes separately from Markdown existence | Local Markdown text/CLI | `python -B -X utf8 "E/run_reconciliation.py"`; `python -B -X utf8 "E/draft-and-route-controls.py"` | FAIL (candidate): 43 source returns and 14 market routes absent; 56 checked short allocation/navigation routes have unique destinations | R1, M3, C1 |
+| QA-04 | Native strict validator accepts live candidate | Native Python CLI | `python -B Research/Tools/validate_llm_research_library.py --root Research --strict --report "E/strict-native.json"` | FAIL (candidate): ran, exit 1, `valid: false`, 80 diagnostics | V1, R1 |
+
+### adversarialCases
+
+| Scenario id | Criterion reference | Adversarial class | Expected behavior | Verdict | artifactRefs |
+|---|---|---|---|---|---|
+| ADV-01 | QA-01, QA-02 | Stale checkpoint | Recheck historical `ABSENT` and assessor failures against live files; do not schedule duplicate authoring | PASS: 32 source and nine market records formerly absent are present; live source assessor errors gone, market errors remain | S2, M1, R1, V1 |
+| ADV-02 | QA-01, QA-02 | Misleading success / incomplete artifact | An empty finish file, draft receipt, or small CSV delta does not prove migration completion | PASS: zero-byte finish, exact three unapplied rows, and live diagnostics independently identified | R1, S1, M4, V1 |
+| ADV-03 | QA-03 | Missing link masked by existing file | Accept the unique existing short Options IV link; reject an overview-to-surface route whose destination exists but has no wiki-link | PASS: positive and negative controls observed via C1; matching live `forward=short` and `forward=missing` entries in R1 | R1, C1 |
+| ADV-04 | QA-04 | Invalid authored record plus missing inventory row | Fail strict validation; report both classes without treating either as missing Markdown | PASS: native exit 1, separate 77 registration diagnostics and three method-field diagnostics | V1, R1 |
+| ADV-05 | QA-03 | Desktop/HTTP interaction | not_applicable: the assigned surface is local CSV, Markdown and a Python CLI; no desktop or HTTP behavior is invoked. | not_applicable | — |
+
+### artifactRefs
+
+| id | kind | description | path |
+|---|---|---|---|
+| R1 | Parsed-data transcript | Hashes and sizes; exact original CSV row lines, target paths, checkpoint state, registration, parser and route states; diagnostic set reconciliation | `E/reconciliation.txt` |
+| V1 | Native JSON report | Live global strict validation, exact 77 CSV omissions and three method diagnostics | `E/strict-native.json` |
+| C1 | CLI scenario with tool output | Draft revision comparison, index route inventory and positive/negative link check; nine exact targets also printed in R1 | `E/draft-and-route-controls.py` and its executor CLI output |
+| S1 | Historical CSV | Three recoverable unapplied rows, exact field values | `W/.omo/evidence/task12-st_01a242e6/inventory-additions.csv` |
+| S2 | Historical transcript | Source allocation IDs, 21 prior unregistered paths, 32 formerly absent IDs and historical assessor diagnostic paths | `W/.omo/evidence/task12-st_01a242e6/migration.txt` |
+| S3 | Empty historical artifact | Recovered path, zero bytes; not used to support a pass | `W/.omo/evidence/task12-st_01a242e6/finish.txt` |
+| S4 | Historical receipt | Task 12 scope and initial counts, independently reconciled | `W/.omo/evidence/task12-st_01a242e6/receipt.md` |
+| M1 | Historical transcript | Market overview/split inventory and old registered/unregistered/absent states | `W/.omo/evidence/task-13/recovery.txt` |
+| M2 | Historical draft | Nine draft record IDs and authored fields | `W/.omo/evidence/task-13/record-drafts.txt` |
+| M3 | Historical rendered draft | Nine rendered frontmatters, links and revision IDs compared to live files | `W/.omo/evidence/task-13/rendered-drafts.txt` |
+| M4 | Historical receipt | Task 13 checkpoint/ownership handoff, not a completion claim | `W/.omo/evidence/task-13/task-13-llm-research-library.md` |
+| M5 | Historical native JSON report | Legacy scoped return set, global diagnostics; 88 diagnostics rather than today's 80 | `W/.omo/evidence/task-13/worktree-global.json` |

@@ -1,0 +1,18 @@
+Verbatim post-fix terminal output (tool transcript), CPython 3.14.0:
+--- collision unittest ---
+test_casefold_and_nfc_path_collision_is_reported (__main__.ResearchLibraryTests.test_casefold_and_nfc_path_collision_is_reported) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.150s
+
+OK
+exit_code=0
+--- strict CLI ---
+exit_code=1
+report_present_and_nonempty=yes
+--- HEAD and staged changes ---
+54c665de834d17ef08a2bfafd5c1e65f18d7a154
+--- source byte verification ---
+postimage_blob=4ab885e77fa26e011cffb4c0e18e7921f192649e
+reverse_one_token_blob=0d53e15a4ebb2e857baf407aab725378323ec97f
+preimage_blob=0d53e15a4ebb2e857baf407aab725378323ec97f

@@ -1,0 +1,12 @@
+PHASE pre owned preimages match independently observed raw hashes
+BASELINE {"path": "Records/Engineering/method-03263739-58e7-42eb-add6-83af3543779b.md", "record_id": "method-03263739-58e7-42eb-add6-83af3543779b", "field": "revision_id", "message": "content digest mismatch; computed sha256:6b357001d7ff1ec11fe30916d1a146d676c0e8f7a95bfb1898b3e0e078453d8e"}
+BASELINE {"path": "Records/Sources/claim-e718aae5-27a3-4cca-9e83-0eda8c925722.md", "record_id": "claim-e718aae5-27a3-4cca-9e83-0eda8c925722", "field": "relations", "message": "stale_revision: unresolved source_revision-7210465c-52ae-4268-b749-325e1b0cf970@sha256:c71b3abb29258312ba6681812a2c45c7604c5316f4d125140df1bb08b9a38a81"}
+BASELINE {"path": "Records/Sources/evidence_assessment-578fca2a-5426-4949-a4e8-406c108512af.md", "record_id": "evidence_assessment-578fca2a-5426-4949-a4e8-406c108512af", "field": "relations", "message": "stale_revision: unresolved source_revision-7210465c-52ae-4268-b749-325e1b0cf970@sha256:c71b3abb29258312ba6681812a2c45c7604c5316f4d125140df1bb08b9a38a81"}
+BASELINE raw sha256 4e0ebfd1c4c698ceb90431f67f81a88b2ec31b81cb66931ba545d12052de9dda
+ENGINEERING inherited wording Use least privilege and approved storage; replace secret values -> Use least privilege and approved artifact stores; replace secret values
+ENGINEERING inherited wording Check code, environment, configuration, universe, cutoff, seed, and output lineage -> Check run identity, parentage, code/environment, universe, cutoff, seed, and output lineage
+Traceback (most recent call last):
+  File "C:\Users\Dell\desktop\quant\.omo\evidence\llm-resume-2026-12-10\st_01a26111-check.py", line 115, in <module>
+    assert expected == before[M] and rev(before[M]) == NEW_M
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

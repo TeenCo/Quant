@@ -1,0 +1,181 @@
+*** Begin Patch
+*** Update File: Research/Markets/Fixed Income/Bond duration curve and credit decomposition.md
+@@
+ - FINRA TRACE fixed income data (regulatory trade reporting; grade 2 for reported transaction scope, current program; access products, delays and dissemination constraints apply): https://www.finra.org/finra-data/fixed-income .
+ - FINRA bond information (investor education; grade 3, maintained, low novelty; generic and not a valuation model): https://www.finra.org/investors/investing/investment-products/bonds .
++
++## Typed record chain
++
++- [[Records/Markets/Fixed Income/concept-e73a96f8-c2cb-4477-833a-553c0f702d35|Bond duration, key-rate risk and credit decomposition]]
++- [[Records/Markets/Fixed Income/method-8efe65a8-17e5-4f8a-b002-4206a7e245c5|Point-in-time bond curve and spread reconciliation]]
++- [[Records/Markets/Fixed Income/hypothesis-f7d591e0-adbc-4f62-ba5a-8d509880e48f|Proposed bond price attribution diagnostic]]
+*** Update File: Research/Markets/Fixed Income/Fixed Income.md
+@@
+ 
+ [[Economics]] · [[Time series]] · [[Futures]] · [[Market microstructure]] · [[Market data]] · [[London Strategic Edge]]
++
++## Workspace notes
++
++- [[Markets/Fixed Income/Bond duration curve and credit decomposition]]
+*** Update File: Research/Markets/Forex/Forex.md
+@@
+ 
+ LSE's public SDK lists FX and historical candles as available. Treat coverage and feed characteristics as provider claims; inspect actual catalog spans and independently validate samples.
++
++## Workspace notes
++
++- [[Markets/Forex/FX carry and forward parity]]
+*** Update File: Research/Markets/Futures/Futures.md
+@@
+ 
+ [[Commodities]] · [[Fixed income]] · [[Time series]] · [[Market microstructure]] · [[Execution costs and market impact]] · [[Market data]] · [[London Strategic Edge]]
++
++## Workspace notes
++
++- [[Markets/Futures/Futures roll execution and curve carry]]
+*** Update File: Research/Markets/Options/Implied volatility, variance risk premium and VIX.md
+@@
+ 
+ Related: [[Options]] · [[Volatility models]] · [[Forecast evaluation]] · [[Structural breaks and parameter instability]] · [[Statistical inference for trading]] · [[Execution costs and market impact]] · [[Edge validation]] · [[Data provenance and point-in-time]]
++
++## Typed record chain
++
++- [[Records/Markets/Options/concept-d54b1af5-eefe-4695-8fee-cae16cd82816|Implied volatility, variance risk premium and VIX]]
++- [[Records/Markets/Options/method-a109fe38-ccf8-45b7-ab60-1a774f08747f|Point-in-time implied variance forecast comparison]]
++- [[Records/Markets/Options/hypothesis-f054b03c-5f70-45ac-b4b7-527c7d835dbc|Proposed incremental implied variance forecast test]]
+*** Update File: Research/Markets/Options/Options.md
+@@
+ 
+ [[Equities]] · [[Probability]] · [[Market microstructure]] · [[Execution costs and market impact]] · [[Edge validation]] · [[Market data]] · [[London Strategic Edge]]
++
++## Workspace notes
++
++- [[Markets/Options/Volatility surface Greeks and event variance]]
+*** Update File: Research/Markets/Options/Volatility surface Greeks and event variance.md
+@@
+ - Cboe VIX index methodology (primary index methodology; grade 1 for VIX calculation, methodology version must be checked; VIX is SPX option-implied variance measure, not single-name event IV): https://www.cboe.com/tradable_products/vix/ .
+ - OCC Options Disclosure Document (official clearing corporation; grade 1 for standardized option mechanics, current editions; does not specify each broker's execution/Greek model): https://www.theocc.com/company-information/documents-and-archives/options-disclosure-document .
++
++## Typed record chain
++
++- [[Records/Markets/Options/concept-b68d6f87-06dd-4e49-a962-505ca0712cbb|Option surface conventions and event variance]]
++- [[Records/Markets/Options/method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac|Event variance surface construction and diagnostics]]
++- [[Records/Markets/Options/hypothesis-38358c86-d2e9-492b-8361-a84a98274be0|Proposed calibration test for implied event moves]]
+*** Update File: Research/Records/Markets/Commodities/hypothesis-4ad8ba59-6b38-42ad-bd2f-3133950947f6.md
+@@
+ limitations: ["Storage, grade, geography and contract delivery constraints prevent universal carry or inventory inference.","No external source review, data acquisition, executable implementation, test execution or alpha evidence is supplied."]
+ unknowns: []
+-relations: ["derived_from|concept-52ead2a9-85ee-46e5-bf51-e6cb9451ff92@sha256:1c455fa5b9f3bf38382a0ea61080c594e43fa9d05ad2f1d41209a3591ffe1cec","uses|method-57c91a5f-44ae-426d-8af1-85469a325a66@sha256:e0ff5f248c580577f9ab12def293c7bacff5c7fc6d4fdb13f94f3afd9a2bf170"]
++relations: ["derived_from|concept-52ead2a9-85ee-46e5-bf51-e6cb9451ff92@sha256:1c455fa5b9f3bf38382a0ea61080c594e43fa9d05ad2f1d41209a3591ffe1cec","uses|method-57c91a5f-44ae-426d-8af1-85469a325a66@sha256:0d36a23a76b03c51ee2733e35a3c04beb83346d3973b47a490d5d3d231e58120"]
+ record_id: "hypothesis-4ad8ba59-6b38-42ad-bd2f-3133950947f6"
+ record_type: "hypothesis"
+@@
+ validation_design: "Freeze exact sample, consensus cutoff, mapping, control, spread sign, latency/window, seasonal controls, minimum coverage, slope estimator, confidence level and dependence-aware uncertainty in a later experiment specification. Use chronological development and untouched holdout; cluster/block by release and contract/overlapping window as appropriate. Record all trial and result exposure, address multiplicity, and require independent replication before broader claims."
+ stop_rules: ["Do not execute before permissions, acquired coverage, QC, exact revisions and historical availability are established.","Quarantine mismatched geography/grade/stock units, ambiguous timestamps and nonexecutable or undersized quotes; insufficient frozen minimum coverage remains inconclusive.","Stop local interpretation if the crosswalk or unrelated-control rationale fails; do not select a new favorable maturity, control or event window after viewing outcomes.","Publish nulls, costs and revision/seasonality/capacity sensitivities; any post-exposure design change requires a new specification and exposure disclosure."]
+-revision_id: "sha256:260a32af786e4c0592dab7018445720b7dc82f45283908d82d913132243b1b67"
++revision_id: "sha256:94270db52db0120fe6990d157da748f345afa78d349034be899dd9838ebb0cb6"
+ ---
+ # Proposed local inventory surprise and calendar-spread response
+*** Update File: Research/Records/Markets/Commodities/method-57c91a5f-44ae-426d-8af1-85469a325a66.md
+@@
+ validation_checks: ["Reproduce the 82.02 illustrative carry benchmark and verify deferred-minus-nearby sign and leg orientation.","Audit units, crosswalk effective dates, stock definitions, contract specifications, timestamp ordering, quote validity and minimum size.","Confirm every feature was received and processed by cutoff; preserve original vintages and explicitly report excluded events.","Evaluate predeclared control validity, overlap/dependence, costs and revision sensitivity without selecting favorable windows after exposure."]
+ implementation_locator: "not_applicable"
+-revision_id: "sha256:e0ff5f248c580577f9ab12def293c7bacff5c7fc6d4fdb13f94f3afd9a2bf170"
++revision_id: "sha256:0d36a23a76b03c51ee2733e35a3c04beb83346d3973b47a490d5d3d231e58120"
+ ---
+ # Point-in-time inventory-to-calendar-spread event mapping
++
++[[Markets/Commodities/Storage location inventory and curve mapping]]
+ 
+ ## Dependency and spread execution
+*** Update File: Research/Records/Markets/Fixed Income/hypothesis-f7d591e0-adbc-4f62-ba5a-8d509880e48f.md
+@@
+ limitations: ["No historical coverage, permissions, experiment, outcome or trading edge has been established by this record."]
+ unknowns: []
+-relations: ["derived_from|concept-e73a96f8-c2cb-4477-833a-553c0f702d35@sha256:9ed8b46389a98b2f47b35c5675760257e1ef73410d131d0c9410672dc23d98a1", "uses|method-8efe65a8-17e5-4f8a-b002-4206a7e245c5@sha256:2e02df89a53b5b144cbcc0642e88c47cbbbdf2f3826057ed5c2b4eb7505d8f05"]
++relations: ["derived_from|concept-e73a96f8-c2cb-4477-833a-553c0f702d35@sha256:9ed8b46389a98b2f47b35c5675760257e1ef73410d131d0c9410672dc23d98a1", "uses|method-8efe65a8-17e5-4f8a-b002-4206a7e245c5@sha256:f9321b4fda0cd010cd25cc978892a8283e146b300bce0291ee0af8c8a1e39660"]
+ scope: "A proposed reconciliation test of price variation; no alpha or executed portfolio claim."
+ research_stage: "proposed"
+@@
+ validation_design: "Freeze universe, stale exclusion, outcome windows and curve and spread conventions; compare mark types and report held-out residuals, uncertainty and coverage."
+ stop_rules: ["Stop if rights, point-in-time data or adequate coverage cannot be demonstrated; retain adverse results."]
+-revision_id: "sha256:0c61126b95ad9c739761d9f2e5649b2036058cbfe40196157150d05996f5fb6e"
++revision_id: "sha256:b343d639b3a797a17be50bd1401ca06807aefd36bb3a8a384c894b6338695130"
+ ---
+ # Proposed bond price attribution diagnostic
+*** Update File: Research/Records/Markets/Fixed Income/method-8efe65a8-17e5-4f8a-b002-4206a7e245c5.md
+@@
+ rights_basis: "Original synthesis of the linked vault note; no restricted source text or market data redistributed."
+ limitations: ["No historical coverage, permissions, experiment, outcome or trading edge has been established by this record."]
+-unknowns: []
++unknowns: ["implementation_locator|not_applicable|This record describes a bond curve and spread reconciliation procedure; no versioned executable implementation is supplied."]
+ relations: ["derived_from|concept-e73a96f8-c2cb-4477-833a-553c0f702d35@sha256:9ed8b46389a98b2f47b35c5675760257e1ef73410d131d0c9410672dc23d98a1"]
+ scope: "Risk-model diagnostic for a liquid historical bond universe, tracking exits, defaults, recoveries and missing marks instead of selecting current survivors."
+@@
+ validation_checks: ["Reproduce -1.4875 points for the stated local illustration; verify quote labels, TRACE publication availability and curve/cashflow revision lineage."]
+ implementation_locator: "not_applicable"
+-revision_id: "sha256:2e02df89a53b5b144cbcc0642e88c47cbbbdf2f3826057ed5c2b4eb7505d8f05"
++revision_id: "sha256:f9321b4fda0cd010cd25cc978892a8283e146b300bce0291ee0af8c8a1e39660"
+ ---
+ # Point-in-time bond curve and spread reconciliation
+*** Update File: Research/Records/Markets/Options/hypothesis-38358c86-d2e9-492b-8361-a84a98274be0.md
+@@
+ limitations: ["No historical coverage, permissions, experiment, outcome or trading edge has been established by this record."]
+ unknowns: []
+-relations: ["derived_from|concept-b68d6f87-06dd-4e49-a962-505ca0712cbb@sha256:6592ce81688df0ac12897f1dac44a26a02b98445b413e3bd8ab6b6cb46e7565a", "uses|method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac@sha256:ad5aab5f625587bb7963e99e4f8fdcdafd8ea4e57c659ed66e14d9094b6e750d"]
++relations: ["derived_from|concept-b68d6f87-06dd-4e49-a962-505ca0712cbb@sha256:6592ce81688df0ac12897f1dac44a26a02b98445b413e3bd8ab6b6cb46e7565a", "uses|method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac@sha256:d5cc1cb41c6c108de480e3e9528662329ea8f6a34bd7cd3ab17fdae8b553a09f"]
+ scope: "An event-window calibration exercise, not a trading result."
+ research_stage: "proposed"
+@@
+ validation_design: "Freeze grid, quote hygiene, event membership and baselines; compare held-out moves and retain fit residuals, exclusions and uncertainty."
+ stop_rules: ["Block on unavailable calendar vintage, rights or synchronized quotes; do not optimize baselines on the untouched sample."]
+-revision_id: "sha256:f22f010c62ec8d78728c90fd549a9444392b3b5feaf099e05d592abce50ee765"
++revision_id: "sha256:ae2a2ce73d04256d57c44e5a15e22576c8e0ec5399dd4adf792b7be43a6713f5"
+ ---
+ # Proposed calibration test for implied event moves
+*** Update File: Research/Records/Markets/Options/hypothesis-f054b03c-5f70-45ac-b4b7-527c7d835dbc.md
+@@
+ limitations: ["No historical coverage, permissions, experiment, outcome or trading edge has been established by this record."]
+ unknowns: []
+-relations: ["derived_from|concept-d54b1af5-eefe-4695-8fee-cae16cd82816@sha256:bdabf10bbaa3bf7f3ecf97f8b5daf17a60904f95a018b61fc0ecc0deb095c5bb", "uses|method-a109fe38-ccf8-45b7-ab60-1a774f08747f@sha256:afe3413540516d5d5d3acf85a571ac741a53cb65d94a0554072358c975f54e20"]
++relations: ["derived_from|concept-d54b1af5-eefe-4695-8fee-cae16cd82816@sha256:bdabf10bbaa3bf7f3ecf97f8b5daf17a60904f95a018b61fc0ecc0deb095c5bb", "uses|method-a109fe38-ccf8-45b7-ab60-1a774f08747f@sha256:37f13adf321ab633dabf3fab7789f5649a90b4dbfd45d12280c262ac1be53d5d"]
+ scope: "Forecast-only design; a strategy test is a separate extension."
+ research_stage: "proposed"
+@@
+ validation_design: "Chronological rolling or expanding origins, QLIKE where appropriate, overlap-aware inference, trial log and untouched or prospective evaluation."
+ stop_rules: ["Block on unknown clocks, rights or coverage; do not reinterpret leveraged short-tail exposure or forecast gains as alpha."]
+-revision_id: "sha256:a312e342b5f10888519d913c8ccdbb248da87ed955c85443c267281ea8296799"
++revision_id: "sha256:9049133c0facc7ebaf3cc984f44326ded686fd905dc4e1f7f266f76108b29a64"
+ ---
+ # Proposed incremental implied variance forecast test
+*** Update File: Research/Records/Markets/Options/method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac.md
+@@
+ rights_basis: "Original synthesis of the linked vault note; no restricted source text or market data redistributed."
+ limitations: ["No historical coverage, permissions, experiment, outcome or trading edge has been established by this record."]
+-unknowns: []
++unknowns: ["implementation_locator|not_applicable|This record describes event variance surface construction and diagnostics; no versioned executable implementation is supplied."]
+ relations: ["derived_from|concept-b68d6f87-06dd-4e49-a962-505ca0712cbb@sha256:6592ce81688df0ac12897f1dac44a26a02b98445b413e3bd8ab6b6cb46e7565a"]
+ scope: "One scheduled event per comparison; use a historical forward-moneyness grid across two eligible expiries, recording expired contracts and gaps."
+@@
+ validation_checks: ["Reproduce the simplified .00887 example; verify expiry membership, moneyness, clock ordering, quote availability and unmatched-leg exclusions."]
+ implementation_locator: "not_applicable"
+-revision_id: "sha256:ad5aab5f625587bb7963e99e4f8fdcdafd8ea4e57c659ed66e14d9094b6e750d"
++revision_id: "sha256:d5cc1cb41c6c108de480e3e9528662329ea8f6a34bd7cd3ab17fdae8b553a09f"
+ ---
+ # Event variance surface construction and diagnostics
+*** Update File: Research/Records/Markets/Options/method-a109fe38-ccf8-45b7-ab60-1a774f08747f.md
+@@
+ rights_basis: "Original synthesis of the linked vault note; no restricted source text or market data redistributed."
+ limitations: ["No historical coverage, permissions, experiment, outcome or trading edge has been established by this record."]
+-unknowns: []
++unknowns: ["implementation_locator|not_applicable|This record describes an implied variance forecast comparison protocol; no versioned executable implementation is supplied."]
+ relations: ["derived_from|concept-d54b1af5-eefe-4695-8fee-cae16cd82816@sha256:bdabf10bbaa3bf7f3ecf97f8b5daf17a60904f95a018b61fc0ecc0deb095c5bb"]
+ scope: "A fixed underlying/index, contemporaneous eligible contract universe (including expired contracts) and matched variance horizon; forecast evaluation precedes trading simulation."
+@@
+ validation_checks: ["Verify information-time cutoff, strike and expiry coverage, exact horizon and units; vary quote delay, marks and forward construction."]
+ implementation_locator: "not_applicable"
+-revision_id: "sha256:afe3413540516d5d5d3acf85a571ac741a53cb65d94a0554072358c975f54e20"
++revision_id: "sha256:37f13adf321ab633dabf3fab7789f5649a90b4dbfd45d12280c262ac1be53d5d"
+ ---
+ # Point-in-time implied variance forecast comparison
+*** End Patch

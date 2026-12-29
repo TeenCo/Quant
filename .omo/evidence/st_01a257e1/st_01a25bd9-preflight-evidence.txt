@@ -1,0 +1,33 @@
+st_01a25bd9 live preflight evidence (selected CLI output)
+Cwd: C:/Users/Dell/Desktop/quant
+Worktree: C:/Users/Dell/Desktop/quant-wt/llm-research-library-remediation
+SDK status: ULW_LOOP_PLAN_MISSING; no currentAttemptDir. Caller evidence directory used.
+
+Invocation: sha256sum ".omo/evidence/st_01a257e1/markets-remediation.apply_patch"
+a2dc2fd1bdfbdfcb9f26e7455efdd73ec8f59473b5a7230a5187b54a82b76b89 *.omo/evidence/st_01a257e1/markets-remediation.apply_patch
+
+Initial invocation: python -B -X utf8 ".omo/evidence/st_01a257e1/st_01a25bd9-live-check.py" pre
+Exit 1: git show failed because the Commodities hypothesis exists on disk but not in HEAD 54c665de834d17ef08a2bfafd5c1e65f18d7a154. The run had passed the scoped index check before reaching this path. This initial harness is not used for a verdict.
+
+Replacement invocation: python -B -X utf8 ".omo/evidence/st_01a257e1/st_01a25bd9-preimages.py" pre
+Exit 0. The harness verified the payload hash, each unique exact old hunk and both computed revisions for each of the eight record paths. The after-content exists only as strings in this verifier.
+PAYLOAD a2dc2fd1bdfbdfcb9f26e7455efdd73ec8f59473b5a7230a5187b54a82b76b89
+Live file SHA-256:
+de9498717f0217fcd967fac7d31383d67a8b624dccecf1893f6d5410a62ea2c8  Research/Markets/Fixed Income/Bond duration curve and credit decomposition.md
+06abbf0a6378199e69001e8a209d8bd60da76aec5a8d9d6958c4d43273a39451  Research/Markets/Fixed Income/Fixed Income.md
+d60fdf472d708df06ad4cb61c720956a01479b04d222f504f858b9ea553a12e7  Research/Markets/Forex/Forex.md
+ee17532b5da31145c9f3e7ef5d3af4fdfa1b83fc9f4413142d1ab5f4501b8d87  Research/Markets/Futures/Futures.md
+02c4fbb112ec4fb632b9f2f8af29800f36f4a37b68f5afab3ad1c25ffbee47e6  Research/Markets/Options/Implied volatility, variance risk premium and VIX.md
+4e9141fc3f8f52c312edfa60c507bc69cc1fff35963283c33b642bf78fc550f9  Research/Markets/Options/Options.md
+2a05a3dfe85377afbae2008a6aec810d3f6fb1d49fe29a9cffa9a48bbd175f40  Research/Markets/Options/Volatility surface Greeks and event variance.md
+6a918b6e0f514b0bebb0a3ecbdb99d6437077897b854fce3f1e02fbda8164575  Research/Records/Markets/Commodities/hypothesis-4ad8ba59-6b38-42ad-bd2f-3133950947f6.md
+25c8895cac02bc3e27bd4c6970d938368c064d068d172e13c56bcf45fa86f82b  Research/Records/Markets/Commodities/method-57c91a5f-44ae-426d-8af1-85469a325a66.md
+ed51c3d8f25b73e74cc95b5de74f2f8c3c650fd8360abe738b6b4cfae0567635  Research/Records/Markets/Fixed Income/hypothesis-f7d591e0-adbc-4f62-ba5a-8d509880e48f.md
+01542dab20caa959c0a4713097e9fce53d99fb194d5234484f59501580e33a55  Research/Records/Markets/Fixed Income/method-8efe65a8-17e5-4f8a-b002-4206a7e245c5.md
+993a75153b692f2ccc1d95fc947f0348828d40c379cb215626fc6e387772c72b  Research/Records/Markets/Options/hypothesis-38358c86-d2e9-492b-8361-a84a98274be0.md
+10761cf1fd32ba40025cf0cfdc9870b8691e820982df5707eb14e2e0a5e9a970  Research/Records/Markets/Options/hypothesis-f054b03c-5f70-45ac-b4b7-527c7d835dbc.md
+67f6e98868b82914ba07461628117797593cb47e415792bc15eb3fc8b1a3be87  Research/Records/Markets/Options/method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac.md
+98bbc0c05396dbf22b255ac55384c7cf726864f3c403493d657958481f3f716b  Research/Records/Markets/Options/method-a109fe38-ccf8-45b7-ab60-1a774f08747f.md
+COMPLETE pre 15 files, 14 routes
+
+No apply command ran. Both helpers only read the worktree. No scratch directories or vault artifacts were created; Python was invoked with -B. Evidence and helpers created by this task are all in the caller's .omo/evidence/st_01a257e1 directory. No CSV, protected-file, provider, or raw-payload operation; no staging, commit, or PR.

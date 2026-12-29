@@ -1,0 +1,557 @@
+{
+  "schema_version": "1",
+  "audit_root": "Research",
+  "requested_paths": [
+    "Research/Records/Research/method-396f07f1-3d3a-419b-815a-f404b44db4a4.md",
+    "Research/Records/Sources/claim-06bc1179-f100-4c85-8375-48094309a17b.md",
+    "Research/Records/Sources/claim-097f387d-2ea3-4157-838b-932288730cfb.md",
+    "Research/Records/Sources/claim-115991ee-db1d-4901-be43-83cec3c10589.md",
+    "Research/Records/Sources/claim-288c7732-821b-47b3-b04a-9e437657404e.md",
+    "Research/Records/Sources/claim-3134cd3d-a026-4224-ac45-2247c7077777.md",
+    "Research/Records/Sources/claim-31e5c9ff-2138-46eb-adc3-bb4ee080f8b1.md",
+    "Research/Records/Sources/claim-49ec75af-a965-48f8-b735-664b583981b2.md",
+    "Research/Records/Sources/claim-5271e1c8-9d37-4e7d-9680-84bd2ef3251c.md",
+    "Research/Records/Sources/claim-540d32d9-8fee-4f03-a0b9-0fe96d66a38e.md",
+    "Research/Records/Sources/claim-5b87c256-6326-4f27-9bf3-051df6207b6c.md",
+    "Research/Records/Sources/claim-7519911e-1807-4668-944d-01b51f4e3692.md",
+    "Research/Records/Sources/claim-9f7eab86-91c1-4ad9-a50e-482721ae169c.md",
+    "Research/Records/Sources/claim-b18cde4d-2e20-4815-8319-544f9a302a6e.md",
+    "Research/Records/Sources/claim-ccad9c4d-8d08-4fb1-b6f4-69992104aa27.md",
+    "Research/Records/Sources/claim-d74194a1-ea87-4985-895d-dd92ac2dce50.md",
+    "Research/Records/Sources/claim-e718aae5-27a3-4cca-9e83-0eda8c925722.md",
+    "Research/Records/Sources/claim-e8704d1f-97fd-4736-a2ba-c734bb7612de.md",
+    "Research/Records/Sources/claim-eafee83b-f3db-42fa-a9bd-f00f7662550e.md",
+    "Research/Records/Sources/claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2.md",
+    "Research/Records/Sources/claim-facd2f03-bb83-472c-a128-8c94192a064e.md",
+    "Research/Records/Sources/evidence_assessment-02499f80-33c6-496c-aac5-0b55b64ff715.md",
+    "Research/Records/Sources/evidence_assessment-0e8daead-e685-45ae-b9dc-b3938b9768bd.md",
+    "Research/Records/Sources/evidence_assessment-1a8b32e7-4876-4ae3-96f3-c813bb813adf.md",
+    "Research/Records/Sources/evidence_assessment-1bda5942-2983-4dc4-9918-94da04658a14.md",
+    "Research/Records/Sources/evidence_assessment-25633674-6d41-44e4-9ee3-00d802941c9f.md",
+    "Research/Records/Sources/evidence_assessment-4deda9d0-4406-4d3a-9075-e070d87f2cd7.md",
+    "Research/Records/Sources/evidence_assessment-5408eeac-6fce-4c63-b1cb-d8be3888796d.md",
+    "Research/Records/Sources/evidence_assessment-578fca2a-5426-4949-a4e8-406c108512af.md",
+    "Research/Records/Sources/evidence_assessment-700eb145-a9f9-4d9a-bd2c-2914128617f5.md",
+    "Research/Records/Sources/evidence_assessment-7337f35d-7fcc-49c7-94dc-c2f99a6c50c8.md",
+    "Research/Records/Sources/evidence_assessment-898e3dac-a8b7-46fe-8f34-c95b9cab7647.md",
+    "Research/Records/Sources/evidence_assessment-8a5fd630-9e3b-4084-9525-1f3953afbc08.md",
+    "Research/Records/Sources/evidence_assessment-980624f6-6005-4ca8-8682-f04064fbdce4.md",
+    "Research/Records/Sources/evidence_assessment-ae0ddf3e-fbcd-4b1f-894a-4bcb3c6d5ce9.md",
+    "Research/Records/Sources/evidence_assessment-d19abaec-a0a8-4de1-8aaf-421d4183a61b.md",
+    "Research/Records/Sources/evidence_assessment-d58f678f-195b-4a70-ad67-55433e66ffde.md",
+    "Research/Records/Sources/evidence_assessment-d6e776ec-61df-44a1-9e5e-09a8fbd22f69.md",
+    "Research/Records/Sources/evidence_assessment-f74dd12e-93e3-4d4e-9d96-4da76cb85925.md",
+    "Research/Records/Sources/evidence_assessment-fd8b01bf-9272-4e6e-b175-b8e8799da945.md",
+    "Research/Records/Sources/source-09adddb9-0078-4bda-b4dc-74dfbd7c3fd0.md",
+    "Research/Records/Sources/source-179725da-e1c8-4923-a8bf-acfad813af7e.md",
+    "Research/Records/Sources/source-19c8905b-355f-42c6-ab91-046023cc4fdb.md",
+    "Research/Records/Sources/source-2cf17971-6e2f-4840-a19f-4237f50bb42c.md",
+    "Research/Records/Sources/source-40d58f06-c0bb-4431-9446-ce3b4cd5f088.md",
+    "Research/Records/Sources/source-432e7fb2-3a2d-4127-8185-a1ce866cbfa1.md",
+    "Research/Records/Sources/source-61c4cd58-1522-479c-920b-5dc6af4b521d.md",
+    "Research/Records/Sources/source-69836970-7a5e-433a-b4ae-870a8a348d55.md",
+    "Research/Records/Sources/source-6b14160f-9fc2-43fc-8cc6-1eb29b4a6c47.md",
+    "Research/Records/Sources/source-84eafa40-5e11-497c-9e05-d1c650c282d3.md",
+    "Research/Records/Sources/source-8594f1ae-2c17-4479-bd51-eae44aa7f014.md",
+    "Research/Records/Sources/source-968d8295-61e1-47af-8ca9-7f88155ac1a6.md",
+    "Research/Records/Sources/source-a2e923cb-bd27-4f83-ba84-b3895bb688f2.md",
+    "Research/Records/Sources/source-a832409e-d076-4e76-b571-ad2db3367182.md",
+    "Research/Records/Sources/source-c360f52e-c026-4934-89e6-43f1eda19459.md",
+    "Research/Records/Sources/source-c4893162-3691-49f3-b31c-c1c33821f07d.md",
+    "Research/Records/Sources/source-dc51e332-16dd-46ee-a469-ccba8b845cd0.md",
+    "Research/Records/Sources/source-dd790fac-6a8a-4d5d-9bdd-134a68e2c5fc.md",
+    "Research/Records/Sources/source-e4c56f6f-99e9-4ff1-b979-aef5fd768098.md",
+    "Research/Records/Sources/source_revision-01ad1140-5afc-4eef-9c97-52fee93c41ab.md",
+    "Research/Records/Sources/source_revision-09d7cffc-9e26-43b8-aef4-5243fd5fee8e.md",
+    "Research/Records/Sources/source_revision-0f632faf-f200-4698-95bb-53f96038beb9.md",
+    "Research/Records/Sources/source_revision-39f649c4-b9b1-4393-aee1-cccfb4c0a021.md",
+    "Research/Records/Sources/source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3.md",
+    "Research/Records/Sources/source_revision-50dbd598-59ab-4269-baac-36231b3282c7.md",
+    "Research/Records/Sources/source_revision-50f11c7b-7e54-4f42-acc5-c4331e85bd3d.md",
+    "Research/Records/Sources/source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a.md",
+    "Research/Records/Sources/source_revision-659d14ae-647e-43d3-a6f6-0a4eccdc2530.md",
+    "Research/Records/Sources/source_revision-7125f5ab-e5a8-451b-94bd-8d4afaf9c4e6.md",
+    "Research/Records/Sources/source_revision-7210465c-52ae-4268-b749-325e1b0cf970.md",
+    "Research/Records/Sources/source_revision-77ab70e1-f959-4930-9761-e7c2cfc1bc95.md",
+    "Research/Records/Sources/source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c.md",
+    "Research/Records/Sources/source_revision-9741af58-e71e-4120-af80-502057ab5048.md",
+    "Research/Records/Sources/source_revision-d9fe8088-536d-4a50-981e-76f70e5098b0.md",
+    "Research/Records/Sources/source_revision-da0a6fc9-3966-47d1-b4a4-11b424fc39de.md",
+    "Research/Records/Sources/source_revision-da74e7f1-b89b-47a5-a799-c5b5af4c197e.md",
+    "Research/Records/Sources/source_revision-dba65d0c-c605-42c8-abf4-2659329d97e7.md",
+    "Research/Records/Sources/source_revision-e9147db9-b340-4b29-81c3-88366a0b60cf.md"
+  ],
+  "safety_scope": "global",
+  "records": [
+    {
+      "path": "Records/Research/method-396f07f1-3d3a-419b-815a-f404b44db4a4.md",
+      "record_id": "method-396f07f1-3d3a-419b-815a-f404b44db4a4",
+      "record_type": "method",
+      "revision_id": "sha256:2e249a74f76558f1660c4cb6132609247e19daf7bd1d9565c11e9036c4a27592"
+    },
+    {
+      "path": "Records/Sources/claim-06bc1179-f100-4c85-8375-48094309a17b.md",
+      "record_id": "claim-06bc1179-f100-4c85-8375-48094309a17b",
+      "record_type": "claim",
+      "revision_id": "sha256:fd7dfd2af30d2e109c016671a046eba10270a0653f89ed64b9d56655353d09b1"
+    },
+    {
+      "path": "Records/Sources/claim-097f387d-2ea3-4157-838b-932288730cfb.md",
+      "record_id": "claim-097f387d-2ea3-4157-838b-932288730cfb",
+      "record_type": "claim",
+      "revision_id": "sha256:dc4605ab33b58d158e814ab08327324c8010435f192abc85eaf24778456df6ae"
+    },
+    {
+      "path": "Records/Sources/claim-115991ee-db1d-4901-be43-83cec3c10589.md",
+      "record_id": "claim-115991ee-db1d-4901-be43-83cec3c10589",
+      "record_type": "claim",
+      "revision_id": "sha256:509b4bfdf288318db8b700a431209028295a6d3be1b35289810a55d87e181070"
+    },
+    {
+      "path": "Records/Sources/claim-288c7732-821b-47b3-b04a-9e437657404e.md",
+      "record_id": "claim-288c7732-821b-47b3-b04a-9e437657404e",
+      "record_type": "claim",
+      "revision_id": "sha256:ff8ee074d436b285eee618fe177d21b9a9f6fa93d188b769d945f14f8f941e5b"
+    },
+    {
+      "path": "Records/Sources/claim-3134cd3d-a026-4224-ac45-2247c7077777.md",
+      "record_id": "claim-3134cd3d-a026-4224-ac45-2247c7077777",
+      "record_type": "claim",
+      "revision_id": "sha256:7569c1efca90314d834960386b7594795cb5980c911e3c21026c57dbcd0f11f1"
+    },
+    {
+      "path": "Records/Sources/claim-31e5c9ff-2138-46eb-adc3-bb4ee080f8b1.md",
+      "record_id": "claim-31e5c9ff-2138-46eb-adc3-bb4ee080f8b1",
+      "record_type": "claim",
+      "revision_id": "sha256:b0541d84c10d2d69d308aa17db86d909324cf7d5d72fdcb5106057382454a3cf"
+    },
+    {
+      "path": "Records/Sources/claim-49ec75af-a965-48f8-b735-664b583981b2.md",
+      "record_id": "claim-49ec75af-a965-48f8-b735-664b583981b2",
+      "record_type": "claim",
+      "revision_id": "sha256:6a2d64808388c4d08cf269980585d0216609a49e93c4d1c95e784a67fe3cdfed"
+    },
+    {
+      "path": "Records/Sources/claim-5271e1c8-9d37-4e7d-9680-84bd2ef3251c.md",
+      "record_id": "claim-5271e1c8-9d37-4e7d-9680-84bd2ef3251c",
+      "record_type": "claim",
+      "revision_id": "sha256:9c2cce62f9b7f3af62f5bb92f0f7fa7aface925f794c9ffc7208d97a235ebe67"
+    },
+    {
+      "path": "Records/Sources/claim-540d32d9-8fee-4f03-a0b9-0fe96d66a38e.md",
+      "record_id": "claim-540d32d9-8fee-4f03-a0b9-0fe96d66a38e",
+      "record_type": "claim",
+      "revision_id": "sha256:4006863c9c1ab2499ce00a1805e80c7d47fb3111b1768fcee63b429b8e612f9c"
+    },
+    {
+      "path": "Records/Sources/claim-5b87c256-6326-4f27-9bf3-051df6207b6c.md",
+      "record_id": "claim-5b87c256-6326-4f27-9bf3-051df6207b6c",
+      "record_type": "claim",
+      "revision_id": "sha256:9c82021a62007a848a14763b32dc45da5731161b14ba419d6d8094071de1e0e7"
+    },
+    {
+      "path": "Records/Sources/claim-7519911e-1807-4668-944d-01b51f4e3692.md",
+      "record_id": "claim-7519911e-1807-4668-944d-01b51f4e3692",
+      "record_type": "claim",
+      "revision_id": "sha256:53159feea184a8ffaa70096a5ab70a75496a0781e586603ecfc08bb521f68c56"
+    },
+    {
+      "path": "Records/Sources/claim-9f7eab86-91c1-4ad9-a50e-482721ae169c.md",
+      "record_id": "claim-9f7eab86-91c1-4ad9-a50e-482721ae169c",
+      "record_type": "claim",
+      "revision_id": "sha256:ee10450ec63208d49e49646ca5f2101a522a34a391229cb920c13ff8086f1952"
+    },
+    {
+      "path": "Records/Sources/claim-b18cde4d-2e20-4815-8319-544f9a302a6e.md",
+      "record_id": "claim-b18cde4d-2e20-4815-8319-544f9a302a6e",
+      "record_type": "claim",
+      "revision_id": "sha256:b42be52d58832eeb65016366227d91f40970f2eb5e172023472d4bf388ec8c0b"
+    },
+    {
+      "path": "Records/Sources/claim-ccad9c4d-8d08-4fb1-b6f4-69992104aa27.md",
+      "record_id": "claim-ccad9c4d-8d08-4fb1-b6f4-69992104aa27",
+      "record_type": "claim",
+      "revision_id": "sha256:5cb02cc02681cf31f530a75fc929f461a35435145477ac7adab9270513fcf415"
+    },
+    {
+      "path": "Records/Sources/claim-d74194a1-ea87-4985-895d-dd92ac2dce50.md",
+      "record_id": "claim-d74194a1-ea87-4985-895d-dd92ac2dce50",
+      "record_type": "claim",
+      "revision_id": "sha256:f41b6088c815e58963e0c8fc6528513a770e4a10172af3296d88f2da24fa4957"
+    },
+    {
+      "path": "Records/Sources/claim-e718aae5-27a3-4cca-9e83-0eda8c925722.md",
+      "record_id": "claim-e718aae5-27a3-4cca-9e83-0eda8c925722",
+      "record_type": "claim",
+      "revision_id": "sha256:8f20aa705b0fc3b96a16844172fe81398cc98ca74f59c272d99973e5bab7b2b9"
+    },
+    {
+      "path": "Records/Sources/claim-e8704d1f-97fd-4736-a2ba-c734bb7612de.md",
+      "record_id": "claim-e8704d1f-97fd-4736-a2ba-c734bb7612de",
+      "record_type": "claim",
+      "revision_id": "sha256:2ad4c11f2515276573bac6d7260f6d6e361d0e3df86cd55e74ac59e11b0158ca"
+    },
+    {
+      "path": "Records/Sources/claim-eafee83b-f3db-42fa-a9bd-f00f7662550e.md",
+      "record_id": "claim-eafee83b-f3db-42fa-a9bd-f00f7662550e",
+      "record_type": "claim",
+      "revision_id": "sha256:f01ed7bec3cb6f30c8d39e1c8ca5804a2084f99525d765636d096036f5170e5c"
+    },
+    {
+      "path": "Records/Sources/claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2.md",
+      "record_id": "claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2",
+      "record_type": "claim",
+      "revision_id": "sha256:e1a8a818b66810cd84a71653cf32f311910afb18190ebdf9deff96060ec83871"
+    },
+    {
+      "path": "Records/Sources/claim-facd2f03-bb83-472c-a128-8c94192a064e.md",
+      "record_id": "claim-facd2f03-bb83-472c-a128-8c94192a064e",
+      "record_type": "claim",
+      "revision_id": "sha256:7bf2c626f18f5a310c620a951057e3229bafad2694e6dde381bc95a161c535e0"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-02499f80-33c6-496c-aac5-0b55b64ff715.md",
+      "record_id": "evidence_assessment-02499f80-33c6-496c-aac5-0b55b64ff715",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:d3a61071122ed94ff36b1b16135ed4bacb8596ba20c79ffe317fb838c987e026"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-0e8daead-e685-45ae-b9dc-b3938b9768bd.md",
+      "record_id": "evidence_assessment-0e8daead-e685-45ae-b9dc-b3938b9768bd",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:1ee9c3c41437e1598211cbb301317fa585a08cc2d26f064bf36d65a5fd188167"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-1a8b32e7-4876-4ae3-96f3-c813bb813adf.md",
+      "record_id": "evidence_assessment-1a8b32e7-4876-4ae3-96f3-c813bb813adf",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:56f6caf08d3e48e83dfde4a3833d95d917c9ac2f5e93b2b25d36b11ef74213fb"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-1bda5942-2983-4dc4-9918-94da04658a14.md",
+      "record_id": "evidence_assessment-1bda5942-2983-4dc4-9918-94da04658a14",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:879f0d8a77c560987cf61881cdbd2b61e4e6a4010633177634706c3c55093767"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-25633674-6d41-44e4-9ee3-00d802941c9f.md",
+      "record_id": "evidence_assessment-25633674-6d41-44e4-9ee3-00d802941c9f",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:b0c8b2f455bc66c69db59b7322cb972ba32dffbcf46164e915bfc204765cf92d"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-4deda9d0-4406-4d3a-9075-e070d87f2cd7.md",
+      "record_id": "evidence_assessment-4deda9d0-4406-4d3a-9075-e070d87f2cd7",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:dbc03f9aac639a185ebdfe5f3c804eb7659849a7d022f52ef6452bf46a0b31ec"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-5408eeac-6fce-4c63-b1cb-d8be3888796d.md",
+      "record_id": "evidence_assessment-5408eeac-6fce-4c63-b1cb-d8be3888796d",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:313dae34a8a8e1d59f1806df998d8fc4c4a8e3cf00bce011e684c10432d1ec79"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-578fca2a-5426-4949-a4e8-406c108512af.md",
+      "record_id": "evidence_assessment-578fca2a-5426-4949-a4e8-406c108512af",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:b71fc52a29d668160e2a286b67a709e8286cf6f80d6cf5688e67b7d891026a1c"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-700eb145-a9f9-4d9a-bd2c-2914128617f5.md",
+      "record_id": "evidence_assessment-700eb145-a9f9-4d9a-bd2c-2914128617f5",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:025e6cf3278cbd8581d6ad86bd63a862d3406ed74e026197a16b79509ea3eada"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-7337f35d-7fcc-49c7-94dc-c2f99a6c50c8.md",
+      "record_id": "evidence_assessment-7337f35d-7fcc-49c7-94dc-c2f99a6c50c8",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:42cd26f9dbe32be106d3b9819f0835d92b86f3cb98df1181098e71fe51e1b69a"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-898e3dac-a8b7-46fe-8f34-c95b9cab7647.md",
+      "record_id": "evidence_assessment-898e3dac-a8b7-46fe-8f34-c95b9cab7647",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:8a68571af4afad90679931682a278cf664283a4416b722612bc64212675aaa30"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-8a5fd630-9e3b-4084-9525-1f3953afbc08.md",
+      "record_id": "evidence_assessment-8a5fd630-9e3b-4084-9525-1f3953afbc08",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:12aa743c506363b9f80f8e6c183218890cdb48fa223b5c6267f868bd925c8e43"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-980624f6-6005-4ca8-8682-f04064fbdce4.md",
+      "record_id": "evidence_assessment-980624f6-6005-4ca8-8682-f04064fbdce4",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:acbd78725566594843878861ee5d06ebd0dbbfd2e60dfde3a3663ad38b37b248"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-ae0ddf3e-fbcd-4b1f-894a-4bcb3c6d5ce9.md",
+      "record_id": "evidence_assessment-ae0ddf3e-fbcd-4b1f-894a-4bcb3c6d5ce9",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:d4b2a867cfaa03ba54bf4ca618ebf376b9f9ad30b7c16e5b1b20c0ffcf3ce4a1"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-d19abaec-a0a8-4de1-8aaf-421d4183a61b.md",
+      "record_id": "evidence_assessment-d19abaec-a0a8-4de1-8aaf-421d4183a61b",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:36dddd32d12d0fa9324bd9e1a19c668bc8ca56c15bae42be63da212711c4f1d4"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-d58f678f-195b-4a70-ad67-55433e66ffde.md",
+      "record_id": "evidence_assessment-d58f678f-195b-4a70-ad67-55433e66ffde",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:574d86fabbdb65ad7c04ab4480af7c8010448c48b0134cad91cb788c2d688c96"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-d6e776ec-61df-44a1-9e5e-09a8fbd22f69.md",
+      "record_id": "evidence_assessment-d6e776ec-61df-44a1-9e5e-09a8fbd22f69",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:f2eaae4bb0652f5bf95ba94c57e098d596b913bd451247bf8aeefd93c96c9d6c"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-f74dd12e-93e3-4d4e-9d96-4da76cb85925.md",
+      "record_id": "evidence_assessment-f74dd12e-93e3-4d4e-9d96-4da76cb85925",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:5f9adc116c4694120a8da382fb9e6e738562d302cdca2448997e05d78be02373"
+    },
+    {
+      "path": "Records/Sources/evidence_assessment-fd8b01bf-9272-4e6e-b175-b8e8799da945.md",
+      "record_id": "evidence_assessment-fd8b01bf-9272-4e6e-b175-b8e8799da945",
+      "record_type": "evidence_assessment",
+      "revision_id": "sha256:a586b25a95ae9df4e490ad5f5950ca800cdfde990fc7fa8778ffd8d8f8d58b83"
+    },
+    {
+      "path": "Records/Sources/source-09adddb9-0078-4bda-b4dc-74dfbd7c3fd0.md",
+      "record_id": "source-09adddb9-0078-4bda-b4dc-74dfbd7c3fd0",
+      "record_type": "source",
+      "revision_id": "sha256:acd4475709520914037e4dfb7c70235172b6e957c145466bf7fb4bcc498e81fe"
+    },
+    {
+      "path": "Records/Sources/source-179725da-e1c8-4923-a8bf-acfad813af7e.md",
+      "record_id": "source-179725da-e1c8-4923-a8bf-acfad813af7e",
+      "record_type": "source",
+      "revision_id": "sha256:42f3c345f9fdfeac15114256c84fd76f3d4d12aec0597d87964ffd9f52f9eae2"
+    },
+    {
+      "path": "Records/Sources/source-19c8905b-355f-42c6-ab91-046023cc4fdb.md",
+      "record_id": "source-19c8905b-355f-42c6-ab91-046023cc4fdb",
+      "record_type": "source",
+      "revision_id": "sha256:f770bb4684003361a1c1c9109c6cd11f5423365ee77271d8d29f3ad1703a79f0"
+    },
+    {
+      "path": "Records/Sources/source-2cf17971-6e2f-4840-a19f-4237f50bb42c.md",
+      "record_id": "source-2cf17971-6e2f-4840-a19f-4237f50bb42c",
+      "record_type": "source",
+      "revision_id": "sha256:eeff54bf7a5dd150e0a5c8a67e70b30dbd1bdd8f8d5c87093ee80044bbcb913f"
+    },
+    {
+      "path": "Records/Sources/source-40d58f06-c0bb-4431-9446-ce3b4cd5f088.md",
+      "record_id": "source-40d58f06-c0bb-4431-9446-ce3b4cd5f088",
+      "record_type": "source",
+      "revision_id": "sha256:61d9828bb78d7926e64cabe15c22f5fdd263787c47560a236344d393fa29495a"
+    },
+    {
+      "path": "Records/Sources/source-432e7fb2-3a2d-4127-8185-a1ce866cbfa1.md",
+      "record_id": "source-432e7fb2-3a2d-4127-8185-a1ce866cbfa1",
+      "record_type": "source",
+      "revision_id": "sha256:55ad21ebcf5907b653af701f5733a757f042f766ea529cfb17c5a749506d5411"
+    },
+    {
+      "path": "Records/Sources/source-61c4cd58-1522-479c-920b-5dc6af4b521d.md",
+      "record_id": "source-61c4cd58-1522-479c-920b-5dc6af4b521d",
+      "record_type": "source",
+      "revision_id": "sha256:805a29d530dba5b39540c435cacc468d919b508fd345b4d54cbf728e0a3c58f7"
+    },
+    {
+      "path": "Records/Sources/source-69836970-7a5e-433a-b4ae-870a8a348d55.md",
+      "record_id": "source-69836970-7a5e-433a-b4ae-870a8a348d55",
+      "record_type": "source",
+      "revision_id": "sha256:411000a84637129faa0869d7233df0380be6682f69ef290b139769a039397735"
+    },
+    {
+      "path": "Records/Sources/source-6b14160f-9fc2-43fc-8cc6-1eb29b4a6c47.md",
+      "record_id": "source-6b14160f-9fc2-43fc-8cc6-1eb29b4a6c47",
+      "record_type": "source",
+      "revision_id": "sha256:5c0378cd31499b5b039672f79af4263931a4456e98e5857673019b857ea1edef"
+    },
+    {
+      "path": "Records/Sources/source-84eafa40-5e11-497c-9e05-d1c650c282d3.md",
+      "record_id": "source-84eafa40-5e11-497c-9e05-d1c650c282d3",
+      "record_type": "source",
+      "revision_id": "sha256:5a45356901ba37f7ddd8286c1e4864cf0809a8acf517a5d9af8aa55fc47028fb"
+    },
+    {
+      "path": "Records/Sources/source-8594f1ae-2c17-4479-bd51-eae44aa7f014.md",
+      "record_id": "source-8594f1ae-2c17-4479-bd51-eae44aa7f014",
+      "record_type": "source",
+      "revision_id": "sha256:176e2bb8ef1c2f6d80522799613abfb5d0392758cabe317f9eefef1cba95eddb"
+    },
+    {
+      "path": "Records/Sources/source-968d8295-61e1-47af-8ca9-7f88155ac1a6.md",
+      "record_id": "source-968d8295-61e1-47af-8ca9-7f88155ac1a6",
+      "record_type": "source",
+      "revision_id": "sha256:ac006e468b7ed42c6bb7098e1940dae2561d948184a0f72bee2718fa9a5b2590"
+    },
+    {
+      "path": "Records/Sources/source-a2e923cb-bd27-4f83-ba84-b3895bb688f2.md",
+      "record_id": "source-a2e923cb-bd27-4f83-ba84-b3895bb688f2",
+      "record_type": "source",
+      "revision_id": "sha256:9099954c74d00197ed00ba492258cb578969ea13678decbc99fea6eaf75ec52b"
+    },
+    {
+      "path": "Records/Sources/source-a832409e-d076-4e76-b571-ad2db3367182.md",
+      "record_id": "source-a832409e-d076-4e76-b571-ad2db3367182",
+      "record_type": "source",
+      "revision_id": "sha256:b4419a4b8998701f41d886a9ad4c8751f60f947422c74d29b846373792a7c481"
+    },
+    {
+      "path": "Records/Sources/source-c360f52e-c026-4934-89e6-43f1eda19459.md",
+      "record_id": "source-c360f52e-c026-4934-89e6-43f1eda19459",
+      "record_type": "source",
+      "revision_id": "sha256:2c5dbf514def20b43efb5d6246664b87183cfcbf53571d9273035e62154c9122"
+    },
+    {
+      "path": "Records/Sources/source-c4893162-3691-49f3-b31c-c1c33821f07d.md",
+      "record_id": "source-c4893162-3691-49f3-b31c-c1c33821f07d",
+      "record_type": "source",
+      "revision_id": "sha256:6b48085f49698de20aea32a0b49e44655f98002123a647f96dd631c659df7c04"
+    },
+    {
+      "path": "Records/Sources/source-dc51e332-16dd-46ee-a469-ccba8b845cd0.md",
+      "record_id": "source-dc51e332-16dd-46ee-a469-ccba8b845cd0",
+      "record_type": "source",
+      "revision_id": "sha256:70cea13856f3987e42b728781ac484705c3e3d1f76e500c85ee03cc40a148cf7"
+    },
+    {
+      "path": "Records/Sources/source-dd790fac-6a8a-4d5d-9bdd-134a68e2c5fc.md",
+      "record_id": "source-dd790fac-6a8a-4d5d-9bdd-134a68e2c5fc",
+      "record_type": "source",
+      "revision_id": "sha256:4617fc1fc09518d3f20248e1ba64de75582eface523260d8397bdac09d58850e"
+    },
+    {
+      "path": "Records/Sources/source-e4c56f6f-99e9-4ff1-b979-aef5fd768098.md",
+      "record_id": "source-e4c56f6f-99e9-4ff1-b979-aef5fd768098",
+      "record_type": "source",
+      "revision_id": "sha256:f0354473404cd57067e3f0d912bacf0cb52bdf5e747dd6afc3e80bfe38f6d93e"
+    },
+    {
+      "path": "Records/Sources/source_revision-01ad1140-5afc-4eef-9c97-52fee93c41ab.md",
+      "record_id": "source_revision-01ad1140-5afc-4eef-9c97-52fee93c41ab",
+      "record_type": "source_revision",
+      "revision_id": "sha256:1ee8df161e173735002bf61198de74323fd6174ab9ebd414641fc87810e3ef54"
+    },
+    {
+      "path": "Records/Sources/source_revision-09d7cffc-9e26-43b8-aef4-5243fd5fee8e.md",
+      "record_id": "source_revision-09d7cffc-9e26-43b8-aef4-5243fd5fee8e",
+      "record_type": "source_revision",
+      "revision_id": "sha256:d8435fddf539afbdaae3ccfe235ca00ed4ddab5912bbdfdd979bca5db958a666"
+    },
+    {
+      "path": "Records/Sources/source_revision-0f632faf-f200-4698-95bb-53f96038beb9.md",
+      "record_id": "source_revision-0f632faf-f200-4698-95bb-53f96038beb9",
+      "record_type": "source_revision",
+      "revision_id": "sha256:21e7ef98b07b23bb3178492650444bad81a1b1f15f1d4963a587bd51d49c6b80"
+    },
+    {
+      "path": "Records/Sources/source_revision-39f649c4-b9b1-4393-aee1-cccfb4c0a021.md",
+      "record_id": "source_revision-39f649c4-b9b1-4393-aee1-cccfb4c0a021",
+      "record_type": "source_revision",
+      "revision_id": "sha256:052f63a0aedfc60a9f1bb277fcf38be6dc54b8f17e73a7982c63d8233f77a415"
+    },
+    {
+      "path": "Records/Sources/source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3.md",
+      "record_id": "source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3",
+      "record_type": "source_revision",
+      "revision_id": "sha256:b8784ab0436ba4e4e3595c861c8d59a773251ae040dc005b008ced9e4ce3b42a"
+    },
+    {
+      "path": "Records/Sources/source_revision-50dbd598-59ab-4269-baac-36231b3282c7.md",
+      "record_id": "source_revision-50dbd598-59ab-4269-baac-36231b3282c7",
+      "record_type": "source_revision",
+      "revision_id": "sha256:b0eca913df7c772dbae6be776e5150b7f3bae6cf3a9e4f823d35de2311d33110"
+    },
+    {
+      "path": "Records/Sources/source_revision-50f11c7b-7e54-4f42-acc5-c4331e85bd3d.md",
+      "record_id": "source_revision-50f11c7b-7e54-4f42-acc5-c4331e85bd3d",
+      "record_type": "source_revision",
+      "revision_id": "sha256:670da808761ee709bb1698533671747a3394436a0ffdd9ba870bcac98201aed6"
+    },
+    {
+      "path": "Records/Sources/source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a.md",
+      "record_id": "source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a",
+      "record_type": "source_revision",
+      "revision_id": "sha256:3debc5135b4c6af6e6af414c2830663de67c760d8d1fd40477f5e2c0dece7fa7"
+    },
+    {
+      "path": "Records/Sources/source_revision-659d14ae-647e-43d3-a6f6-0a4eccdc2530.md",
+      "record_id": "source_revision-659d14ae-647e-43d3-a6f6-0a4eccdc2530",
+      "record_type": "source_revision",
+      "revision_id": "sha256:0aa329a894f3ee3e07e866301bd424253b134db043347d8df071160cb9c3cd27"
+    },
+    {
+      "path": "Records/Sources/source_revision-7125f5ab-e5a8-451b-94bd-8d4afaf9c4e6.md",
+      "record_id": "source_revision-7125f5ab-e5a8-451b-94bd-8d4afaf9c4e6",
+      "record_type": "source_revision",
+      "revision_id": "sha256:6f7e0dfe2b979263d07ffe4c6192c867af16ba77faa69706ba546631af6bebc5"
+    },
+    {
+      "path": "Records/Sources/source_revision-7210465c-52ae-4268-b749-325e1b0cf970.md",
+      "record_id": "source_revision-7210465c-52ae-4268-b749-325e1b0cf970",
+      "record_type": "source_revision",
+      "revision_id": "sha256:d59aae9ff6afaebc360a01c5a047f1ac21a11d55c3a476a79ea89e539121f2df"
+    },
+    {
+      "path": "Records/Sources/source_revision-77ab70e1-f959-4930-9761-e7c2cfc1bc95.md",
+      "record_id": "source_revision-77ab70e1-f959-4930-9761-e7c2cfc1bc95",
+      "record_type": "source_revision",
+      "revision_id": "sha256:7b5b904d15455edc5bb8ab8b0a5701d112b7a084a8f88030aabb503169d2bba8"
+    },
+    {
+      "path": "Records/Sources/source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c.md",
+      "record_id": "source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c",
+      "record_type": "source_revision",
+      "revision_id": "sha256:a55ac7431616a4e8d7a73e2bc4e9bec5ad291fc542fdbe0b10e8a27825d730dd"
+    },
+    {
+      "path": "Records/Sources/source_revision-9741af58-e71e-4120-af80-502057ab5048.md",
+      "record_id": "source_revision-9741af58-e71e-4120-af80-502057ab5048",
+      "record_type": "source_revision",
+      "revision_id": "sha256:2981eea38a41b3c3765f68ac11b5905c846413a67f28d4590eab5c223b8829fe"
+    },
+    {
+      "path": "Records/Sources/source_revision-d9fe8088-536d-4a50-981e-76f70e5098b0.md",
+      "record_id": "source_revision-d9fe8088-536d-4a50-981e-76f70e5098b0",
+      "record_type": "source_revision",
+      "revision_id": "sha256:29bdeea88e8ddd29aa5d2af30984942437aa64f171426f698c46d1b5e166dbaf"
+    },
+    {
+      "path": "Records/Sources/source_revision-da0a6fc9-3966-47d1-b4a4-11b424fc39de.md",
+      "record_id": "source_revision-da0a6fc9-3966-47d1-b4a4-11b424fc39de",
+      "record_type": "source_revision",
+      "revision_id": "sha256:95a3a5867ed9f982dc09fa16dcb2944698b9ea34b70d07a7896977ce893d1c60"
+    },
+    {
+      "path": "Records/Sources/source_revision-da74e7f1-b89b-47a5-a799-c5b5af4c197e.md",
+      "record_id": "source_revision-da74e7f1-b89b-47a5-a799-c5b5af4c197e",
+      "record_type": "source_revision",
+      "revision_id": "sha256:25f20fb574174f0700f4d05b0e0712e96961351ba6185cdcbf116facf5f4ba7c"
+    },
+    {
+      "path": "Records/Sources/source_revision-dba65d0c-c605-42c8-abf4-2659329d97e7.md",
+      "record_id": "source_revision-dba65d0c-c605-42c8-abf4-2659329d97e7",
+      "record_type": "source_revision",
+      "revision_id": "sha256:116841e33df65ec83f327dad52414e921088ddb408a0cdc2e531e4151a21554f"
+    },
+    {
+      "path": "Records/Sources/source_revision-e9147db9-b340-4b29-81c3-88366a0b60cf.md",
+      "record_id": "source_revision-e9147db9-b340-4b29-81c3-88366a0b60cf",
+      "record_type": "source_revision",
+      "revision_id": "sha256:9e805169304c392a64875a5b4dea4e5ba5fc54e7cba796cc6493ecfe7b7459b5"
+    }
+  ],
+  "diagnostics": [],
+  "valid": true
+}

@@ -1,0 +1,8 @@
+"""Test script for the strategy engine."""
+from research_engine import run_engine, generate_mock_candles
+import json
+
+# Generate some mock data and run a few trials
+data = generate_mock_candles(n=200, seed=42)
+result = run_engine(n_trials=3, initial_capital=10000.0, data=data)
+print(json.dumps(result, indent=2))

@@ -1,0 +1,116 @@
+{
+  "schema_version": "1",
+  "audit_root": "C:/Users/Dell/Desktop/quant-wt/llm-research-library-wave3/Research",
+  "requested_paths": [
+    "C:/Users/Dell/Desktop/quant-wt/llm-research-library-wave3/Research/Records/Machine Learning/concept-0ff03b26-4b1f-401c-8c44-9c9bc007fcba.md",
+    "C:/Users/Dell/Desktop/quant-wt/llm-research-library-wave3/Research/Records/Machine Learning/method-8587370a-1783-4d90-b271-1e5c0ed73a12.md"
+  ],
+  "safety_scope": "global",
+  "records": [
+    {
+      "path": "Records/Machine Learning/concept-0ff03b26-4b1f-401c-8c44-9c9bc007fcba.md",
+      "record_id": "concept-0ff03b26-4b1f-401c-8c44-9c9bc007fcba",
+      "record_type": "concept",
+      "revision_id": "sha256:44c8d5b350a359f61c9a06868066b4da2795979a0f852a705099a31d73095abb"
+    }
+  ],
+  "diagnostics": [
+    {
+      "path": "Records/Econometrics/concept-1bfdb054-dfe6-4017-aa82-7732b36a6682.md",
+      "record_id": "concept-1bfdb054-dfe6-4017-aa82-7732b36a6682",
+      "field": "revision_id",
+      "message": "content digest mismatch; computed sha256:f8d2a850e809039a70a0eaebc1e53e881a49074a95419a2e3e8853fd2b76aed3"
+    },
+    {
+      "path": "Records/Econometrics/method-0abbd838-e656-4988-b6da-c62ae731ffd9.md",
+      "record_id": "method-0abbd838-e656-4988-b6da-c62ae731ffd9",
+      "field": "revision_id",
+      "message": "content digest mismatch; computed sha256:bc9004ee9d5c71518e2cf59b482570d8ea957b8f30df1e35ab51a4f7470a6817"
+    },
+    {
+      "path": "Records/Econometrics/method-0ffa8d5c-4e8b-4cea-a214-7cf2012efe8e.md",
+      "record_id": "method-0ffa8d5c-4e8b-4cea-a214-7cf2012efe8e",
+      "field": "implementation_locator",
+      "message": "not_applicable requires one matching unknowns reason"
+    },
+    {
+      "path": "Records/Econometrics/method-0ffa8d5c-4e8b-4cea-a214-7cf2012efe8e.md",
+      "record_id": "method-0ffa8d5c-4e8b-4cea-a214-7cf2012efe8e",
+      "field": "revision_id",
+      "message": "content digest mismatch; computed sha256:89ec6540a63a40d7f6b8f981b5e328d32a54d0faf16822fa586054227c9d2b52"
+    },
+    {
+      "path": "Records/Machine Learning/method-8587370a-1783-4d90-b271-1e5c0ed73a12.md",
+      "record_id": "",
+      "field": "frontmatter",
+      "message": "missing closing --- delimiter"
+    },
+    {
+      "path": "Records/Econometrics/method-0abbd838-e656-4988-b6da-c62ae731ffd9.md",
+      "record_id": "method-0abbd838-e656-4988-b6da-c62ae731ffd9",
+      "field": "relations",
+      "message": "stale_revision: unresolved concept-1bfdb054-dfe6-4017-aa82-7732b36a6682@sha256:e5b90b2adca23134c2586d8863d4ab1ae2e820af630d0a3761e84c12a842e281"
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Econometrics/concept-1bfdb054-dfe6-4017-aa82-7732b36a6682.md'"
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Econometrics/concept-b29132e0-8a88-4593-9041-eb92749eeb11.md'"
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Econometrics/method-0abbd838-e656-4988-b6da-c62ae731ffd9.md'"
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Econometrics/method-0ffa8d5c-4e8b-4cea-a214-7cf2012efe8e.md'"
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Machine Learning/concept-0ff03b26-4b1f-401c-8c44-9c9bc007fcba.md'"
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Machine Learning/method-8587370a-1783-4d90-b271-1e5c0ed73a12.md'"
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Mathematics/concept-1609fbc0-83a5-406b-a699-b967a8ad3b9f.md'"
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Mathematics/concept-3d71aa99-dd93-46a3-9e95-b3efc299be48.md'"
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Mathematics/method-06aa179a-fe7d-4544-99c9-f507954c66f2.md'"
+    },
+    {
+      "path": "Data/LLM research library inventory.csv",
+      "record_id": "",
+      "field": "path",
+      "message": "missing inventory row for 'Records/Mathematics/method-ce9a66fa-5adf-47bc-8c3c-b9bd46f2d4e1.md'"
+    }
+  ],
+  "valid": false
+}

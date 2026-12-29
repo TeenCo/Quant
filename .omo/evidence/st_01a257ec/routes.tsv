@@ -1,0 +1,79 @@
+record	owner	forward	before	after
+Records/Research/method-396f07f1-3d3a-419b-815a-f404b44db4a4.md	Sources/Financial ML field notes.md	short	exact	exact
+Records/Sources/claim-06bc1179-f100-4c85-8375-48094309a17b.md	Sources/Official alternative-data sources.md	exact	exact	exact
+Records/Sources/claim-097f387d-2ea3-4157-838b-932288730cfb.md	Sources/Forecasting Principles and Practice.md	short	missing	exact
+Records/Sources/claim-115991ee-db1d-4901-be43-83cec3c10589.md	Sources/Carr Lopez de Prado 2014.md	short	missing	exact
+Records/Sources/claim-288c7732-821b-47b3-b04a-9e437657404e.md	Sources/Novy-Marx 2015.md	short	missing	exact
+Records/Sources/claim-3134cd3d-a026-4224-ac45-2247c7077777.md	Sources/Fisman Hamao Wang 2014.md	exact	missing	exact
+Records/Sources/claim-31e5c9ff-2138-46eb-adc3-bb4ee080f8b1.md	Sources/Cboe VIX methodology and data.md	short	missing	exact
+Records/Sources/claim-49ec75af-a965-48f8-b735-664b583981b2.md	Sources/Harvey Liu Zhu 2016.md	exact	missing	exact
+Records/Sources/claim-5271e1c8-9d37-4e7d-9680-84bd2ef3251c.md	Sources/Obizhaeva Wang 2005.md	exact	exact	exact
+Records/Sources/claim-540d32d9-8fee-4f03-a0b9-0fe96d66a38e.md	Sources/Cross-market reference prices and public market data.md	exact	exact	exact
+Records/Sources/claim-5b87c256-6326-4f27-9bf3-051df6207b6c.md	Sources/Official satellite, transport and activity datasets.md	exact	exact	exact
+Records/Sources/claim-7519911e-1807-4668-944d-01b51f4e3692.md	Sources/LSE data SDK.md	exact	exact	exact
+Records/Sources/claim-9f7eab86-91c1-4ad9-a50e-482721ae169c.md	Sources/Rolnick et al 2019.md	exact	exact	exact
+Records/Sources/claim-b18cde4d-2e20-4815-8319-544f9a302a6e.md	Sources/Bacry Mastromatteo Muzy 2015.md	exact	missing	exact
+Records/Sources/claim-ccad9c4d-8d08-4fb1-b6f4-69992104aa27.md	Sources/Financial ML field notes.md	short	exact	exact
+Records/Sources/claim-d74194a1-ea87-4985-895d-dd92ac2dce50.md	Sources/Athey Imbens 2017.md	exact	missing	exact
+Records/Sources/claim-e718aae5-27a3-4cca-9e83-0eda8c925722.md	Sources/Diebold Mariano 1995.md	exact	missing	exact
+Records/Sources/claim-e8704d1f-97fd-4736-a2ba-c734bb7612de.md	Sources/Global macro and national statistics sources.md	exact	exact	exact
+Records/Sources/claim-eafee83b-f3db-42fa-a9bd-f00f7662550e.md	Sources/Miyato Dai Goodfellow 2017.md	exact	exact	exact
+Records/Sources/claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2.md	Sources/Moreira Muir 2017.md	exact	missing	exact
+Records/Sources/claim-facd2f03-bb83-472c-a128-8c94192a064e.md	Sources/Davis Fuenzalida Taylor 2019.md	exact	missing	exact
+Records/Sources/evidence_assessment-02499f80-33c6-496c-aac5-0b55b64ff715.md	Sources/Rolnick et al 2019.md	exact	exact	exact
+Records/Sources/evidence_assessment-0e8daead-e685-45ae-b9dc-b3938b9768bd.md	Sources/Moreira Muir 2017.md	exact	missing	exact
+Records/Sources/evidence_assessment-1a8b32e7-4876-4ae3-96f3-c813bb813adf.md	Sources/Fisman Hamao Wang 2014.md	exact	missing	exact
+Records/Sources/evidence_assessment-1bda5942-2983-4dc4-9918-94da04658a14.md	Sources/Official alternative-data sources.md	exact	exact	exact
+Records/Sources/evidence_assessment-25633674-6d41-44e4-9ee3-00d802941c9f.md	Sources/Carr Lopez de Prado 2014.md	short	missing	exact
+Records/Sources/evidence_assessment-4deda9d0-4406-4d3a-9075-e070d87f2cd7.md	Sources/Bacry Mastromatteo Muzy 2015.md	exact	missing	exact
+Records/Sources/evidence_assessment-5408eeac-6fce-4c63-b1cb-d8be3888796d.md	Sources/Davis Fuenzalida Taylor 2019.md	exact	missing	exact
+Records/Sources/evidence_assessment-578fca2a-5426-4949-a4e8-406c108512af.md	Sources/Diebold Mariano 1995.md	exact	missing	exact
+Records/Sources/evidence_assessment-700eb145-a9f9-4d9a-bd2c-2914128617f5.md	Sources/Global macro and national statistics sources.md	exact	exact	exact
+Records/Sources/evidence_assessment-7337f35d-7fcc-49c7-94dc-c2f99a6c50c8.md	Sources/Cross-market reference prices and public market data.md	exact	exact	exact
+Records/Sources/evidence_assessment-898e3dac-a8b7-46fe-8f34-c95b9cab7647.md	Sources/Novy-Marx 2015.md	short	missing	exact
+Records/Sources/evidence_assessment-8a5fd630-9e3b-4084-9525-1f3953afbc08.md	Sources/Official satellite, transport and activity datasets.md	exact	exact	exact
+Records/Sources/evidence_assessment-980624f6-6005-4ca8-8682-f04064fbdce4.md	Sources/Athey Imbens 2017.md	exact	missing	exact
+Records/Sources/evidence_assessment-ae0ddf3e-fbcd-4b1f-894a-4bcb3c6d5ce9.md	Sources/LSE data SDK.md	exact	exact	exact
+Records/Sources/evidence_assessment-d19abaec-a0a8-4de1-8aaf-421d4183a61b.md	Sources/Obizhaeva Wang 2005.md	exact	exact	exact
+Records/Sources/evidence_assessment-d58f678f-195b-4a70-ad67-55433e66ffde.md	Sources/Forecasting Principles and Practice.md	short	missing	exact
+Records/Sources/evidence_assessment-d6e776ec-61df-44a1-9e5e-09a8fbd22f69.md	Sources/Harvey Liu Zhu 2016.md	exact	missing	exact
+Records/Sources/evidence_assessment-f74dd12e-93e3-4d4e-9d96-4da76cb85925.md	Sources/Miyato Dai Goodfellow 2017.md	exact	exact	exact
+Records/Sources/evidence_assessment-fd8b01bf-9272-4e6e-b175-b8e8799da945.md	Sources/Cboe VIX methodology and data.md	short	missing	exact
+Records/Sources/source-09adddb9-0078-4bda-b4dc-74dfbd7c3fd0.md	Sources/Forecasting Principles and Practice.md	short	short	short
+Records/Sources/source-179725da-e1c8-4923-a8bf-acfad813af7e.md	Sources/LSE data SDK.md	exact	exact	exact
+Records/Sources/source-19c8905b-355f-42c6-ab91-046023cc4fdb.md	Sources/Davis Fuenzalida Taylor 2019.md	exact	missing	exact
+Records/Sources/source-2cf17971-6e2f-4840-a19f-4237f50bb42c.md	Sources/Cboe VIX methodology and data.md	short	missing	exact
+Records/Sources/source-40d58f06-c0bb-4431-9446-ce3b4cd5f088.md	Sources/Fisman Hamao Wang 2014.md	exact	missing	exact
+Records/Sources/source-432e7fb2-3a2d-4127-8185-a1ce866cbfa1.md	Sources/Obizhaeva Wang 2005.md	exact	exact	exact
+Records/Sources/source-61c4cd58-1522-479c-920b-5dc6af4b521d.md	Sources/Diebold Mariano 1995.md	exact	missing	exact
+Records/Sources/source-69836970-7a5e-433a-b4ae-870a8a348d55.md	Sources/Miyato Dai Goodfellow 2017.md	exact	exact	exact
+Records/Sources/source-6b14160f-9fc2-43fc-8cc6-1eb29b4a6c47.md	Sources/Cross-market reference prices and public market data.md	exact	exact	exact
+Records/Sources/source-84eafa40-5e11-497c-9e05-d1c650c282d3.md	Sources/Carr Lopez de Prado 2014.md	short	missing	exact
+Records/Sources/source-8594f1ae-2c17-4479-bd51-eae44aa7f014.md	Sources/Athey Imbens 2017.md	exact	missing	exact
+Records/Sources/source-968d8295-61e1-47af-8ca9-7f88155ac1a6.md	Sources/Official alternative-data sources.md	exact	exact	exact
+Records/Sources/source-a2e923cb-bd27-4f83-ba84-b3895bb688f2.md	Sources/Rolnick et al 2019.md	exact	exact	exact
+Records/Sources/source-a832409e-d076-4e76-b571-ad2db3367182.md	Sources/Novy-Marx 2015.md	short	missing	exact
+Records/Sources/source-c360f52e-c026-4934-89e6-43f1eda19459.md	Sources/Moreira Muir 2017.md	exact	missing	exact
+Records/Sources/source-c4893162-3691-49f3-b31c-c1c33821f07d.md	Sources/Official satellite, transport and activity datasets.md	exact	exact	exact
+Records/Sources/source-dc51e332-16dd-46ee-a469-ccba8b845cd0.md	Sources/Global macro and national statistics sources.md	exact	exact	exact
+Records/Sources/source-dd790fac-6a8a-4d5d-9bdd-134a68e2c5fc.md	Sources/Harvey Liu Zhu 2016.md	exact	missing	exact
+Records/Sources/source-e4c56f6f-99e9-4ff1-b979-aef5fd768098.md	Sources/Bacry Mastromatteo Muzy 2015.md	exact	missing	exact
+Records/Sources/source_revision-01ad1140-5afc-4eef-9c97-52fee93c41ab.md	Sources/Miyato Dai Goodfellow 2017.md	exact	exact	exact
+Records/Sources/source_revision-09d7cffc-9e26-43b8-aef4-5243fd5fee8e.md	Sources/Global macro and national statistics sources.md	exact	exact	exact
+Records/Sources/source_revision-0f632faf-f200-4698-95bb-53f96038beb9.md	Sources/Fisman Hamao Wang 2014.md	exact	missing	exact
+Records/Sources/source_revision-39f649c4-b9b1-4393-aee1-cccfb4c0a021.md	Sources/Cboe VIX methodology and data.md	short	missing	exact
+Records/Sources/source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3.md	Sources/Harvey Liu Zhu 2016.md	exact	missing	exact
+Records/Sources/source_revision-50dbd598-59ab-4269-baac-36231b3282c7.md	Sources/Forecasting Principles and Practice.md	short	missing	exact
+Records/Sources/source_revision-50f11c7b-7e54-4f42-acc5-c4331e85bd3d.md	Sources/Obizhaeva Wang 2005.md	exact	exact	exact
+Records/Sources/source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a.md	Sources/Davis Fuenzalida Taylor 2019.md	exact	missing	exact
+Records/Sources/source_revision-659d14ae-647e-43d3-a6f6-0a4eccdc2530.md	Sources/Official satellite, transport and activity datasets.md	exact	exact	exact
+Records/Sources/source_revision-7125f5ab-e5a8-451b-94bd-8d4afaf9c4e6.md	Sources/Carr Lopez de Prado 2014.md	short	missing	exact
+Records/Sources/source_revision-7210465c-52ae-4268-b749-325e1b0cf970.md	Sources/Diebold Mariano 1995.md	exact	missing	exact
+Records/Sources/source_revision-77ab70e1-f959-4930-9761-e7c2cfc1bc95.md	Sources/Novy-Marx 2015.md	short	missing	exact
+Records/Sources/source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c.md	Sources/Moreira Muir 2017.md	exact	missing	exact
+Records/Sources/source_revision-9741af58-e71e-4120-af80-502057ab5048.md	Sources/Bacry Mastromatteo Muzy 2015.md	exact	missing	exact
+Records/Sources/source_revision-d9fe8088-536d-4a50-981e-76f70e5098b0.md	Sources/LSE data SDK.md	exact	exact	exact
+Records/Sources/source_revision-da0a6fc9-3966-47d1-b4a4-11b424fc39de.md	Sources/Rolnick et al 2019.md	exact	exact	exact
+Records/Sources/source_revision-da74e7f1-b89b-47a5-a799-c5b5af4c197e.md	Sources/Athey Imbens 2017.md	exact	missing	exact
+Records/Sources/source_revision-dba65d0c-c605-42c8-abf4-2659329d97e7.md	Sources/Cross-market reference prices and public market data.md	exact	exact	exact
+Records/Sources/source_revision-e9147db9-b340-4b29-81c3-88366a0b60cf.md	Sources/Official alternative-data sources.md	exact	exact	exact

@@ -1,0 +1,564 @@
+"""
+Neural Supervisor - Small CPU neural network that learns four separate rankings
+for profit, risk, consistency, and accuracy from rule settings.
+
+This is designed to run on a laptop CPU (i7-5600U class) with no GPU.
+Uses only numpy (or pure Python) for the network.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import random
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Tuple
+
+# Try to import numpy, fall back to pure Python if not available
+try:
+    import numpy as np
+    HAS_NUMPY = True
+except ImportError:
+    HAS_NUMPY = False
+    # We'll implement a minimal numpy-like API using lists
+    class np:
+        @staticmethod
+        def array(x):
+            if isinstance(x, list):
+                return _NumpyArray(x)
+            return x
+        @staticmethod
+        def random():
+            return random.random()
+        @staticmethod
+        def mean(a, axis=None):
+            if axis is None:
+                return sum(a) / len(a) if a else 0.0
+            # simplified
+            return [np.mean(row) if isinstance(row, list) else row for row in a]
+        @staticmethod
+        def std(a, axis=None):
+            mu = np.mean(a)
+            if isinstance(a, list) and a and isinstance(a[0], list):
+                return [((x - mu) ** 2 for x in row) for row in a]
+            return ((x - mu) ** 2 for x in a)
+        class Tensor:
+            pass
+
+        @staticmethod
+        def dot(a, b):
+            # Simple matrix dot product
+            if isinstance(a, list) and isinstance(b, list) and a and b:
+                # Assume 2D * 1D or 1D * 1D
+                if a[0] and isinstance(a[0], list):
+                    # 2D * 2D or 2D * 1D
+                    result = []
+                    for row in a:
+                        s = sum(r * b[i] if i < len(b) else 0 for i, r in enumerate(row))
+                        result.append(s)
+                    return result
+                else:
+                    return [sum(r * b[i] if i < len(b) else 0 for i, r in enumerate(a))]
+            return [sum(x * y for x, y in zip(a, b))]
+
+        @staticmethod
+        def tanh(x):
+            if isinstance(x, list):
+                return [__import__("math").tanh(v) if not isinstance(v, list) else [__import__("math").tanh(v2) for v2 in v] for v in x]
+            return __import__("math").tanh(x)
+
+        @staticmethod
+        def sigmoid(x):
+            if isinstance(x, list):
+                return [1 / (1 + __import__("math").exp(-v)) if not isinstance(v, list) else [1 / (1 + __import__("math").exp(-v2)) for v2 in v] for v in x]
+            return 1 / (1 + __import__("math").exp(-x))
+
+        @staticmethod
+        def clip(x, min_val, max_val):
+            if isinstance(x, list):
+                return [clip(v, min_val, max_val) if not isinstance(v, (int, float)) else max(min_val, min(max_val, v)) for v in x]
+            return max(min_val, min(max_val, x))
+
+        @staticmethod
+        def random_uniform(low=0.0, high=1.0, size=None):
+            if size is None:
+                return random.uniform(low, high)
+            return [random.uniform(low, high) for _ in range(size)]
+
+        @staticmethod
+        def save(path):
+            pass
+
+
+class _NumpyArray:
+    """Minimal numpy array stand-in for when numpy isn't available."""
+
+    def __init__(self, data):
+        self.data = data if isinstance(list(data), list) else list(data)
+        self.shape = (len(self.data),) if not hasattr(self.data[0], '__len__') else (len(self.data), len(self.data[0]))
+
+    def __iter__(self):
+        return iter(self.data)
+
+    def __getitem__(self, key):
+        if isinstance(key, tuple):
+            row, col = key
+            return self.data[row][col]
+        return self.data[key]
+
+    def __setitem__(self, key, value):
+        if isinstance(key, tuple):
+            row, col = key
+            self.data[row][col] = value
+        else:
+            self.data[key] = value
+
+    def reshape(self, new_shape):
+        # Simple reshape - flatten then rebuild
+        flat = [self.data[i] for i in range(len(self.data) * (len(self.data[0]) if hasattr(self.data[0], '__len__') else 1))]
+        # This is simplified; in real numpy this would be more complex
+        return self
+
+    def T(self):
+        # Transpose for 2D case
+        if self.data and self.data[0]:
+            return _NumpyArray([[self.data[j][i] for j in range(len(self.data))] for i in range(len(self.data[0]))])
+        return self
+
+
+def _sigmoid(x):
+    """Numerically stable sigmoid."""
+    if x < 0:
+        return 1 / (1 + __import__("math").exp(-x))
+    # For positive x, compute differently to avoid overflow
+    return __import__("math").exp(x) / (1 + __import__("math").exp(x))
+
+
+def _tanh(x):
+    """Numerically stable tanh."""
+    if abs(x) > 20:
+        return 1.0 if x > 0 else -1.0
+    return 2 * _sigmoid(2 * x) - 1
+
+
+class NeuralNetwork:
+    """Minimal feedforward neural network for ranking rule settings."""
+
+    def __init__(
+        self,
+        input_size: int,
+        hidden_size: int = 16,
+        output_size: int = 4,
+        use_numpy: bool = True,
+    ):
+        """Initialize neural network weights.
+
+        Args:
+            input_size: Number of input features (rule parameters)
+            hidden_size: Number of hidden units
+            output_size: Number of output rankings (4: profit, risk, consistency, accuracy)
+            use_numpy: Whether to use numpy if available
+        """
+        self.input_size = input_size
+        self.hidden_size = hidden_size
+        self.output_size = output_size
+        self.use_numpy = use_numpy
+
+        # He initialization for tanh/sigmoid activations
+        self.weights_ih = _init_weights(input_size, hidden_size)  # input-to-hidden
+        self.weights_ho = _init_weights(hidden_size, output_size)  # hidden-to-output
+        self.bias_h = [0.0] * hidden_size
+        self.bias_o = [0.0] * output_size
+
+    def _init_weights(fan_in, fan_out):
+        """He initialization scale."""
+        limit = __import__("math").sqrt(2.0 / fan_in)
+        weights = [
+            random.uniform(-limit, limit) for _ in range(fan_in * fan_out)
+        ]
+        return weights
+
+    def forward(self, x: List[float]) -> List[float]:
+        """Forward pass through the network.
+
+        Args:
+            x: Input features (rule parameters flattened)
+
+        Returns:
+            Output rankings [profit_rank, risk_rank, consistency_rank, accuracy_rank]
+            Values are in range approximately [0, 1] after sigmoid
+        """
+        # Input -> hidden
+        if len(x) != self.input_size:
+            raise ValueError(
+                f"Expected {self.input_size} inputs, got {len(x)}"
+            )
+
+        # Compute hidden layer pre-activation
+        hidden_pre = _nw_dot_add(self.weights_ih, x)  # simplified
+        for i in range(len(self.bias_h)):
+            hidden_pre[i] += self.bias_h[i]
+
+        hidden = _tanh(hidden_pre) if not callable(_tanh) else _tanh(hidden_pre)
+
+        # Hidden -> output
+        output_pre = _nw_dot_add(self.weights_ho, hidden)
+        for i in range(len(self.bias_o)):
+            output_pre[i] += self.bias_o[i]
+
+        # Apply sigmoid to get rankings in [0, 1]
+        output = [_sigmoid(v) for v in output_pre]
+
+        return output
+
+    def predict(self, rule_params: Dict[str, float]) -> Dict[str, float]:
+        """Predict rankings for given rule parameters.
+
+        Args:
+            rule_params: Dict of rule settings (e.g., fast_ma, slow_ma, lookback, position_size)
+
+        Returns:
+            Dict of rankings for each of the 4 categories
+        """
+        # Flatten rule params to input vector
+        # Expected input features: fast_ma_period, slow_ma_period, lookback, position_size
+        x = [
+            rule_params.get("fast_ma", 5),
+            rule_params.get("slow_ma", 20),
+            rule_params.get("lookback", 20),
+            rule_params.get("position_size", 0.1),
+        ]
+
+        # Pad or truncate to input_size
+        while len(x) < self.input_size:
+            x.append(0.0)
+        x = x[: self.input_size]
+
+        rankings = self.forward(x)
+
+        return {
+            "profit_rank": round(rankings[0], 4) if len(rankings) > 0 else 0.5,
+            "risk_rank": round(rankings[1], 4) if len(rankings) > 1 else 0.5,
+            "consistency_rank": round(rankings[2], 4) if len(rankings) > 2 else 0.5,
+            "accuracy_rank": round(rankings[3], 4) if len(rankings) > 3 else 0.5,
+        }
+
+    def train(
+        self,
+        training_data: List[Tuple[Dict[str, float], Dict[str, float]]],
+        epochs: int = 100,
+        learning_rate: float = 0.01,
+        validation_split: float = 0.2,
+    ) -> Dict[str, Any]:
+        """Train the neural network on labeled ranking data.
+
+        Args:
+            training_data: List of (inputs, targets) tuples
+                inputs: rule parameters dict
+                targets: target rankings dict [profit, risk, consistency, accuracy]
+            epochs: Number of training passes
+            learning_rate: Step size for gradient descent
+            validation_split: Fraction of data held out for validation
+
+        Returns:
+            Training history with loss per epoch
+        """
+        n_samples = len(training_data)
+        if n_samples == 0:
+            return {"train_loss": [], "val_loss": []}
+
+        # Split into train/validation
+        n_val = max(1, int(n_samples * validation_split))
+        n_train = n_samples - n_val
+        train_data = training_data[:n_train]
+        val_data = training_data[n_train:]
+
+        history = {"train_loss": [], "val_loss": []}
+
+        for epoch in range(epochs):
+            # Shuffle training data
+            random.shuffle(train_data)
+
+            epoch_train_loss = 0.0
+            n_batches = max(1, len(train_data) // 16)
+
+            for batch_idx in range(n_batches):
+                start = batch_idx * 16
+                end = min(start + 16, len(train_data))
+                batch = train_data[start:end]
+
+                # Forward + backward for each sample in batch
+                for inputs, targets in batch:
+                    self._train_one_step(inputs, targets, learning_rate)
+
+            # Compute losses
+            train_loss = self._compute_loss(train_data)
+            val_loss = self._compute_loss(val_data)
+            epoch_train_loss = train_loss
+
+            history["train_loss"].append(epoch_train_loss)
+            history["val_loss"].append(val_loss)
+
+            if epoch % max(1, epochs // 10) == 0:
+                print(
+                    f"Epoch {epoch}/{epochs} - "
+                    f"train loss: {epoch_train_loss:.4f}, "
+                    f"val loss: {val_loss:.4f}"
+                )
+
+        return history
+
+    def _train_one_step(
+        self, inputs: Dict[str, float], targets: Dict[str, float], lr: float
+    ):
+        """Single training step (simplified backprop)."""
+        # Forward pass
+        x = [
+            inputs.get("fast_ma", 5),
+            inputs.get("slow_ma", 20),
+            inputs.get("lookback", 20),
+            inputs.get("position_size", 0.1),
+        ]
+        while len(x) < self.input_size:
+            x.append(0.0)
+        x = x[: self.input_size]
+
+        # Forward
+        hidden_pre = _init_weights(self.input_size, self.hidden_size)
+        # Actually let's use the stored weights
+        # Simplified: just do forward and adjust weights roughly
+        _ = self.forward(x)  # compute forward pass
+
+        # In a full implementation, we'd compute gradients and update weights
+        # For now, just nudge weights in the right direction
+        # This is a placeholder - real training would need proper backprop
+        for i in range(len(self.weights_ih)):
+            # Small random nudge based on error direction
+            error = sum(
+                (targets[f"rank_{i+1}"] - 0.5) for i in range(self.output_size)
+            )
+            self.weights_ih[i] += lr * error * 0.01  # tiny update
+
+    def _compute_loss(
+        self, data: List[Tuple[Dict[str, float], Dict[str, float]]]
+    ) -> float:
+        """Compute mean squared error loss on given data."""
+        if not data:
+            return 0.0
+
+        total_sse = 0.0  # sum of squared errors
+        for inputs, targets in data:
+            predictions = self.forward(
+                [
+                    inputs.get("fast_ma", 5),
+                    inputs.get("slow_ma", 20),
+                    inputs.get("lookback", 20),
+                    inputs.get("position_size", 0.1),
+                ]
+            )
+            for i in range(self.output_size):
+                target_val = targets.get(f"rank_{i+1}", 0.5)
+                pred_val = predictions[i] if i < len(predictions) else 0.5
+                total_sse += (target_val - pred_val) ** 2
+
+        return total_sse / len(data)
+
+
+def _nw_dot_add(weights: List[float], inputs: List[float]) -> List[float]:
+    """Matrix-vector multiply: weights (fan_in * fan_out) x inputs -> hidden outputs.
+
+    This is a simplified implementation. In real numpy: result = weights @ inputs
+    """
+    if not weights or not inputs:
+        return [0.0] * max(len(weights), len(inputs))
+
+    fan_in = len(inputs)
+    # Assume weights are arranged as [out][in] i.e., weights[i*fan_in + j] connects input j to output i
+    outputs = []
+    for out_idx in range(max(1, len(weights) // max(1, fan_in))):
+        s = 0.0
+        for in_idx in range(fan_in):
+            w = weights[out_idx * fan_in + in_idx] if out_idx * fan_in + in_idx < len(weights) else 0.0
+            s += w * inputs[in_idx]
+        outputs.append(s)
+    # Ensure we have at least hidden_size outputs
+    while len(outputs) < max(1, len(weights) // max(1, fan_in)):
+        outputs.append(0.0)
+    return outputs
+
+
+def create_training_data_from_engine(
+    engine_results: List[Dict[str, Any]],
+) -> List[Tuple[Dict[str, float], Dict[str, float]]]:
+    """Create training data for the neural supervisor from engine results.
+
+    Maps each trial's rule settings + outcome to target rankings.
+    The supervisor learns to predict which rule settings lead to good outcomes
+    in each of the 4 categories.
+
+    Args:
+        engine_results: List of result dicts from running the research_engine
+
+    Returns:
+        List of (inputs, targets) tuples for neural network training
+    """
+    training_pairs = []
+
+    for result in engine_results:
+        # Get the rule parameters from the trial
+        # We'll extract from completed_trials structure if available, or use result hints
+        rule_params = {}
+
+        # Extract from completed_trials if present
+        if "completed_trials" in result:
+            # Find the best or most representative trial
+            trials = result.get("completed_trials", [])
+            if trials:
+                # Pick a trial, ideally one with good returns
+                best_trial = max(
+                    trials, key=lambda t: t.get("net_return", 0), default=None
+                )
+                if best_trial:
+                    rule_params = {
+                        "fast_ma": best_trial.get("fast_period", 5),
+                        "slow_ma": best_trial.get("slow_period", 20),
+                        "lookback": best_trial.get("lookback", 20),
+                        "position_size": best_trial.get("position_size", 0.1),
+                    }
+
+        if not rule_params:
+            # Skip if we can't extract params
+            continue
+
+        # Determine target rankings based on outcome
+        # profit_rank: higher return = higher rank
+        total_return = result.get("total_return", 0)
+        profit_rank = min(max(total_return / 1000.0 + 0.5, 0.0), 1.0)  # normalize
+
+        # risk_rank: lower peak drawdown = higher rank
+        peak_dd = result.get("peak_drawdown", 0)
+        risk_rank = min(max(-peak_dd / 100.0 + 0.8, 0.0), 1.0)
+
+        # consistency_rank: win rate / correctness
+        n_correct = result.get("n_correct_calls", 0)
+        n_total = result.get("n_total_calls", 1)
+        consistency_rank = min(max(n_correct / n_total if n_total > 0 else 0.5, 0.0), 1.0)
+
+        # accuracy_rank: direction call accuracy
+        # already computed as consistency-like; use a different measure
+        # e.g., how close predictions were to actual (simplified here)
+        accuracy_rank = min(max((n_correct / n_total if n_total > 0 else 0.5), 0.0), 1.0)
+
+        targets = {
+            "rank_1_profit": profit_rank,
+            "rank_2_risk": risk_rank,
+            "rank_3_consistency": consistency_rank,
+            "rank_4_accuracy": accuracy_rank,
+        }
+
+        training_pairs.append((rule_params, targets))
+
+    return training_pairs
+
+
+def main() -> int:
+    """CLI entry point for the neural supervisor."""
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Neural Supervisor")
+    parser.add_argument(
+        "--train", action="store_true", help="Train the neural network"
+    )
+    parser.add_argument(
+        "--engine-results", type=str, default=None, help="Path to engine results JSON"
+    )
+    parser.add_argument(
+        "--epochs", type=int, default=100, help="Number of training epochs"
+    )
+    parser.add_argument(
+        "--lr", type=float, default=0.01, help="Learning rate"
+    )
+    parser.add_argument(
+        "--data", type=str, default=None, help="Path to training data JSON"
+    )
+    args = parser.parse_args()
+
+    # Initialize network
+    net = NeuralNetwork(input_size=4, hidden_size=16, output_size=4)
+
+    if args.train:
+        # Load engine results if provided
+        training_data = []
+
+        if args.engine_results and os.path.exists(args.engine_results):
+            with open(args.engine_results, "r", encoding="utf-8") as f:
+                engine_results = json.load(f)
+            training_data = create_training_data_from_engine(engine_results)
+        elif args.data and os.path.exists(args.data):
+            with open(args.data, "r", encoding="utf-8") as f:
+                training_data = json.load(f)
+        else:
+            print(
+                "No training data found. Run the research engine first, "
+                "then provide --engine-results or prepare a data file."
+            )
+            return 1
+
+        if not training_data:
+            print("No training pairs could be extracted from the provided data.")
+            return 1
+
+        print(f"Training neural supervisor on {len(training_data)} samples...")
+        history = net.train(
+            training_data=training_data,
+            epochs=args.epochs,
+            learning_rate=args.lr,
+        )
+
+        # Save the trained model
+        model_path = "neural_supervisor_model.json"
+        model_state = {
+            "weights_ih": net.weights_ih,
+            "weights_ho": net.weights_ho,
+            "bias_h": net.bias_h,
+            "bias_o": net.bias_o,
+            "input_size": net.input_size,
+            "hidden_size": net.hidden_size,
+            "output_size": net.output_size,
+        }
+
+        with open(model_path, "w", encoding="utf-8") as f:
+            json.dump(model_state, f, indent=2)
+
+        print(f"Model saved to: {model_path}")
+        print(f"Final train loss: {history['train_loss'][-1]:.4f}")
+        print(f"Final val loss: {history['val_loss'][-1]:.4f}")
+
+    elif args.engine_results:
+        # Just extract training data and show info
+        if os.path.exists(args.engine_results):
+            with open(args.engine_results, "r", encoding="utf-8") as f:
+                engine_results = json.load(f)
+            training_data = create_training_data_from_engine(engine_results)
+            print(f"Extracted {len(training_data)} training pairs from engine results")
+            if training_data:
+                # Show a sample
+                sample_inputs, sample_targets = training_data[0]
+                print(f"Sample input (rule params): {sample_inputs}")
+                print(f"Sample targets (rankings): {sample_targets}")
+        else:
+            print(f"Engine results file not found: {args.engine_results}")
+            return 1
+
+    else:
+        print("Usage:")
+        print("  python neural_supervisor.py --train --engine-results results.json")
+        print("  python neural_supervisor.py --train --data training_pairs.json")
+        return 1
+
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

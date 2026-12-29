@@ -18,7 +18,7 @@ CLOSED=set("""
 2025-01-01 2025-01-09 2025-01-20 2025-02-17 2025-04-18 2025-05-26 2025-06-19 2025-07-04 2025-09-01
 """.split())
 EARLY=set("2020-11-27 2020-12-24 2021-11-26 2022-11-25 2023-07-03 2023-11-24 2024-07-03 2024-11-29 2024-12-24 2025-07-03".split())
-FRAMES={"1m":1,"5m":5,"15m":15,"30m":30,"1h":60,"4h":240,"1d":1440,"1w":10080}
+from timeframes import ACTIVE_MINUTES as FRAMES
 
 
 def utc(day):
@@ -70,23 +70,20 @@ def build(symbol):
         TO '{(folder/'missing.parquet').as_posix()}' (FORMAT parquet, COMPRESSION zstd)""")
     print(symbol,count,meta["missing"],meta["sources"],flush=True)
     for name,width in FRAMES.items():
-        if width==1:
-            query="SELECT t AS start_minute,t+1 AS end_minute,open,high,low,close,volume,source,1 AS observed,1 AS expected,true AS open_available FROM joined"
-        else:
-            a=f"anchor+((t-anchor)//{width})*{width}"
-            b=f"({a})+{width}"
-            n=str(width)
-            if name=="1d": a,b,n="anchor","anchor+duration","duration"
-            if name=="1w": a,b,n="wstart","wend","wsize"
-            filt=f"({b})<=anchor+duration" if width<1440 else "true"
-            query=f"""SELECT {a} AS start_minute,{b} AS end_minute,
-                arg_min(open,t) AS open,max(high) AS high,min(low) AS low,arg_max(close,t) AS close,
-                sum(volume) AS volume,CASE WHEN min(source)=max(source) THEN min(source) ELSE 'mixed' END AS source,
-                count(*) AS observed,{n} AS expected,min(t)=({a}) AS open_available
-                FROM joined WHERE {filt} GROUP BY 1,2,10"""
-            # Determine availability from the first observed minute of each group.
-            query=query.replace(f"min(t)=({a}) AS open_available","min(t) AS first_minute")
-            query=f"SELECT * EXCLUDE(first_minute),first_minute=start_minute AS open_available FROM ({query})"
+        a=f"anchor+((t-anchor)//{width})*{width}"
+        b=f"({a})+{width}"
+        n=str(width)
+        if name=="1d": a,b,n="anchor","anchor+duration","duration"
+        if name=="1w": a,b,n="wstart","wend","wsize"
+        filt=f"({b})<=anchor+duration" if width<1440 else "true"
+        query=f"""SELECT {a} AS start_minute,{b} AS end_minute,
+            arg_min(open,t) AS open,max(high) AS high,min(low) AS low,arg_max(close,t) AS close,
+            sum(volume) AS volume,CASE WHEN min(source)=max(source) THEN min(source) ELSE 'mixed' END AS source,
+            count(*) AS observed,{n} AS expected,min(t)=({a}) AS open_available
+            FROM joined WHERE {filt} GROUP BY 1,2,10"""
+        # Determine availability from the first observed minute of each group.
+        query=query.replace(f"min(t)=({a}) AS open_available","min(t) AS first_minute")
+        query=f"SELECT * EXCLUDE(first_minute),first_minute=start_minute AS open_available FROM ({query})"
         meta["frames"][name]={}
         for label,lo,hi in [("in_sample",START,CUT),("out_of_sample",CUT,END)]:
             p=folder/label/(name+".parquet")
@@ -103,7 +100,7 @@ def build(symbol):
             meta["frames"][name][label]=dict(rows=rows,first=first,end=end,complete=complete,
                 sha256=hashlib.sha256(p.read_bytes()).hexdigest())
         print(symbol,name,[r["rows"] for r in meta["frames"][name].values()],flush=True)
-    assert sum(r["rows"] for r in meta["frames"]["1m"].values())==count
+    assert set(meta["frames"]) == set(FRAMES)
     (folder/"manifest.json").write_text(json.dumps(meta,indent=2))
     db.close()
 

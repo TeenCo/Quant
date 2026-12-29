@@ -1,0 +1,10 @@
+{
+  "strategy": {
+    "symbol":"BTCUSDT","frame":"15m","direction":"short",
+    "entry":[
+      {"signal":"book","source":"BTCUSDT.imbalance.5","op":"<","threshold":-0.3},
+      {"signal":"book","source":"BTCUSDT.flow.5","op":"<","threshold":0}
+    ],
+    "max_age_seconds":60,"holding":5,"stop":15,"target":25
+  }
+}

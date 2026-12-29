@@ -1,0 +1,24 @@
+{
+  "records": 254,
+  "valid": false,
+  "diagnostics": [
+    {
+      "path": "Records/Markets/Fixed Income/method-8efe65a8-17e5-4f8a-b002-4206a7e245c5.md",
+      "record_id": "method-8efe65a8-17e5-4f8a-b002-4206a7e245c5",
+      "field": "implementation_locator",
+      "message": "not_applicable requires one matching unknowns reason"
+    },
+    {
+      "path": "Records/Markets/Options/method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac.md",
+      "record_id": "method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac",
+      "field": "implementation_locator",
+      "message": "not_applicable requires one matching unknowns reason"
+    },
+    {
+      "path": "Records/Markets/Options/method-a109fe38-ccf8-45b7-ab60-1a774f08747f.md",
+      "record_id": "method-a109fe38-ccf8-45b7-ab60-1a774f08747f",
+      "field": "implementation_locator",
+      "message": "not_applicable requires one matching unknowns reason"
+    }
+  ]
+}

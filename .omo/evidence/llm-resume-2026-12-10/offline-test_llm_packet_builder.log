@@ -1,0 +1,26 @@
+cwd=C:\Users\Dell\Desktop\quant-wt\llm-research-library-remediation
+argv=['C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python314\\python.exe', '-B', '-m', 'unittest', 'discover', '-s', 'Research/Tests', '-p', 'test_llm_packet_builder.py', '-v']
+exit=0
+scratch=C:\Users\Dell\AppData\Local\Temp\st_01a26110-suite-mw9050u7
+scratch_children_before_final_cleanup=[]
+scratch_absent_after=True
+test_archive_reference_status_matches_captured_graph (test_llm_packet_builder.PacketBuilderTests.test_archive_reference_status_matches_captured_graph) ... ok
+test_cli_emits_packet_and_rejects_stale_and_restricted_roots (test_llm_packet_builder.PacketBuilderTests.test_cli_emits_packet_and_rejects_stale_and_restricted_roots) ... ok
+test_contrary_assessments_and_exact_dependencies_are_expanded (test_llm_packet_builder.PacketBuilderTests.test_contrary_assessments_and_exact_dependencies_are_expanded) ... ok
+test_corrupted_archive_is_rejected_before_resolution (test_llm_packet_builder.PacketBuilderTests.test_corrupted_archive_is_rejected_before_resolution) ... ok
+test_current_rights_block_permissive_historical_snapshots (test_llm_packet_builder.PacketBuilderTests.test_current_rights_block_permissive_historical_snapshots) ... ok
+test_digest_consistent_malformed_manifests_are_rejected (test_llm_packet_builder.PacketBuilderTests.test_digest_consistent_malformed_manifests_are_rejected) ... ok
+test_duplicate_json_members_fail_despite_valid_parsed_digest (test_llm_packet_builder.PacketBuilderTests.test_duplicate_json_members_fail_despite_valid_parsed_digest) ... ok
+test_historical_chain_resolves_exact_snapshots_but_remains_stale (test_llm_packet_builder.PacketBuilderTests.test_historical_chain_resolves_exact_snapshots_but_remains_stale) ... ok
+test_index_omits_restricted_unknown_and_raw_directories (test_llm_packet_builder.PacketBuilderTests.test_index_omits_restricted_unknown_and_raw_directories) ... ok
+test_local_only_unknowns_and_excluded_dependency_are_preserved (test_llm_packet_builder.PacketBuilderTests.test_local_only_unknowns_and_excluded_dependency_are_preserved) ... ok
+test_missing_dependency_is_flagged_in_exploratory_packet (test_llm_packet_builder.PacketBuilderTests.test_missing_dependency_is_flagged_in_exploratory_packet) ... ok
+test_missing_id_and_missing_old_revision_fail (test_llm_packet_builder.PacketBuilderTests.test_missing_id_and_missing_old_revision_fail) ... ok
+test_repeat_packet_is_byte_equal_and_has_normative_digest (test_llm_packet_builder.PacketBuilderTests.test_repeat_packet_is_byte_equal_and_has_normative_digest) ... ok
+test_stale_dependency_and_strict_missing_evidence_fail (test_llm_packet_builder.PacketBuilderTests.test_stale_dependency_and_strict_missing_evidence_fail) ... ok
+test_verified_old_snapshot_survives_current_edit (test_llm_packet_builder.PacketBuilderTests.test_verified_old_snapshot_survives_current_edit) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 6.087s
+
+OK

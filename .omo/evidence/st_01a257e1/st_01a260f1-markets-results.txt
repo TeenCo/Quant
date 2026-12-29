@@ -1,0 +1,62 @@
+st_01a260f1 independent QA, 2026-12-10; selected evidence transcribed from this executor's tool output.
+Cwd: C:/Users/Dell/Desktop/quant
+Command: python -B -X utf8 ".omo/evidence/st_01a257e1/st_01a260f1-markets-check.py"
+Exit 0. SDK status returned ULW_LOOP_PLAN_MISSING for this child; artifacts use caller evidence directory.
+PATCH a2dc2fd1bdfbdfcb9f26e7455efdd73ec8f59473b5a7230a5187b54a82b76b89 HISTORICAL_GUARD 1b6165308099978545801f743dbca411f9c80f03dcaccd6b1221ed866604a8a6
+PREFLIGHT f9d5cebcb3a461ac9e007b0032f021c46476f02246278a4139d8fca0253c0cc1 raw preimage digests 15 saved projected digests 0
+COMPANION POSTCHECK 15 digests (not a pre-run baseline)
+
+Normalized live SHA-256 = independently reconstructed expected SHA-256 = companion digest, one per path:
+c23c8d6da76416678ffb067d96e62b24648684270b78c3cc34686da0176aa3cd  Research/Markets/Fixed Income/Bond duration curve and credit decomposition.md
+6cf16f2045fc7e21926ae0881e44fc3c5cb511d071e162bddb97a71d56f4e4ac  Research/Markets/Fixed Income/Fixed Income.md
+6aa033c175ef8d69575be49fe65e5424d0dcb44b7197b9673553307d39a27c15  Research/Markets/Forex/Forex.md
+d593c7e7cfc27618d51196d9e3fa445f58d62492fc783660c57b07ac911c3aab  Research/Markets/Futures/Futures.md
+9542a28ec7bb1c3a2545496ace38829eb83bfb9d9935e43669a78f9ff6cfa703  Research/Markets/Options/Implied volatility, variance risk premium and VIX.md
+13958c19172455a4d36704f8db7c5ef7b3c2ac61f221d0338063ee04292e96a4  Research/Markets/Options/Options.md
+1931fbc8a32b228cb4ae48bf566c6c0b4809be7075cb7b097414448a515fcf8d  Research/Markets/Options/Volatility surface Greeks and event variance.md
+25738d36f167622cf51898dc544ddb427394354df76abf80d56d6842ee03e81f  Research/Records/Markets/Commodities/hypothesis-4ad8ba59-6b38-42ad-bd2f-3133950947f6.md
+80570951810f40508e6b51a573d990db1ad9dd62f1e827039ee056b35e9ab9fa  Research/Records/Markets/Commodities/method-57c91a5f-44ae-426d-8af1-85469a325a66.md
+f4023f37675d209cc6c6dacfbfbb1c706e5caf9aa3096b5b762cb15c1949940e  Research/Records/Markets/Fixed Income/hypothesis-f7d591e0-adbc-4f62-ba5a-8d509880e48f.md
+9d73e77e18c21700760bd9b66c55f0c0975f5207504ccd2dfceaa867c6d35d13  Research/Records/Markets/Fixed Income/method-8efe65a8-17e5-4f8a-b002-4206a7e245c5.md
+b88a61a30dc04dcfbc7b99812a8c7be363f946ca0712d23c5df8a238c5edf478  Research/Records/Markets/Options/hypothesis-38358c86-d2e9-492b-8361-a84a98274be0.md
+5b467e3d922b47b2a98772862ff2e767a9d4d7077a053cf705a9e9917ecd7a12  Research/Records/Markets/Options/hypothesis-f054b03c-5f70-45ac-b4b7-527c7d835dbc.md
+e9cdc9a44279ceaaa2c238ebb199f18e2b08a054642e2e97110f4b076c40bb56  Research/Records/Markets/Options/method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac.md
+a46d473ebff6484079ab745c646e5e073359fb6a18fc16338c9b183870791e58  Research/Records/Markets/Options/method-a109fe38-ccf8-45b7-ab60-1a774f08747f.md
+
+Routes (paths relative to Research/; each live=resolved, guarded-preimage=absent with the same destination still on disk):
+Markets/Fixed Income/Bond duration curve and credit decomposition.md -> Records/Markets/Fixed Income/concept-e73a96f8-c2cb-4477-833a-553c0f702d35.md
+Markets/Fixed Income/Bond duration curve and credit decomposition.md -> Records/Markets/Fixed Income/method-8efe65a8-17e5-4f8a-b002-4206a7e245c5.md
+Markets/Fixed Income/Bond duration curve and credit decomposition.md -> Records/Markets/Fixed Income/hypothesis-f7d591e0-adbc-4f62-ba5a-8d509880e48f.md
+Markets/Fixed Income/Fixed Income.md -> Markets/Fixed Income/Bond duration curve and credit decomposition.md
+Markets/Forex/Forex.md -> Markets/Forex/FX carry and forward parity.md
+Markets/Futures/Futures.md -> Markets/Futures/Futures roll execution and curve carry.md
+Markets/Options/Implied volatility, variance risk premium and VIX.md -> Records/Markets/Options/concept-d54b1af5-eefe-4695-8fee-cae16cd82816.md
+Markets/Options/Implied volatility, variance risk premium and VIX.md -> Records/Markets/Options/method-a109fe38-ccf8-45b7-ab60-1a774f08747f.md
+Markets/Options/Implied volatility, variance risk premium and VIX.md -> Records/Markets/Options/hypothesis-f054b03c-5f70-45ac-b4b7-527c7d835dbc.md
+Markets/Options/Options.md -> Markets/Options/Volatility surface Greeks and event variance.md
+Markets/Options/Volatility surface Greeks and event variance.md -> Records/Markets/Options/concept-b68d6f87-06dd-4e49-a962-505ca0712cbb.md
+Markets/Options/Volatility surface Greeks and event variance.md -> Records/Markets/Options/method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac.md
+Markets/Options/Volatility surface Greeks and event variance.md -> Records/Markets/Options/hypothesis-38358c86-d2e9-492b-8361-a84a98274be0.md
+Records/Markets/Commodities/method-57c91a5f-44ae-426d-8af1-85469a325a66.md -> Markets/Commodities/Storage location inventory and curve mapping.md
+
+Exact uses pins on native-parsed hypotheses (each old revision rejected by independent exact-match predicate; all eight modified records parsed without diagnostics, with recomputed revisions):
+EXACT PIN Research/Records/Markets/Commodities/hypothesis-4ad8ba59-6b38-42ad-bd2f-3133950947f6.md method-57c91a5f-44ae-426d-8af1-85469a325a66@sha256:e0ff5f248c580577f9ab12def293c7bacff5c7fc6d4fdb13f94f3afd9a2bf170 -> method-57c91a5f-44ae-426d-8af1-85469a325a66@sha256:0d36a23a76b03c51ee2733e35a3c04beb83346d3973b47a490d5d3d231e58120 stale-control=rejected
+EXACT PIN Research/Records/Markets/Fixed Income/hypothesis-f7d591e0-adbc-4f62-ba5a-8d509880e48f.md method-8efe65a8-17e5-4f8a-b002-4206a7e245c5@sha256:2e02df89a53b5b144cbcc0642e88c47cbbbdf2f3826057ed5c2b4eb7505d8f05 -> method-8efe65a8-17e5-4f8a-b002-4206a7e245c5@sha256:f9321b4fda0cd010cd25cc978892a8283e146b300bce0291ee0af8c8a1e39660 stale-control=rejected
+EXACT PIN Research/Records/Markets/Options/hypothesis-38358c86-d2e9-492b-8361-a84a98274be0.md method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac@sha256:ad5aab5f625587bb7963e99e4f8fdcdafd8ea4e57c659ed66e14d9094b6e750d -> method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac@sha256:d5cc1cb41c6c108de480e3e9528662329ea8f6a34bd7cd3ab17fdae8b553a09f stale-control=rejected
+EXACT PIN Research/Records/Markets/Options/hypothesis-f054b03c-5f70-45ac-b4b7-527c7d835dbc.md method-a109fe38-ccf8-45b7-ab60-1a774f08747f@sha256:afe3413540516d5d5d3acf85a571ac741a53cb65d94a0554072358c975f54e20 -> method-a109fe38-ccf8-45b7-ab60-1a774f08747f@sha256:37f13adf321ab633dabf3fab7789f5649a90b4dbfd45d12280c262ac1be53d5d stale-control=rejected
+
+SENTINEL NEGATIVE Research/Records/Markets/Fixed Income/method-8efe65a8-17e5-4f8a-b002-4206a7e245c5.md [["implementation_locator", "not_applicable requires one matching unknowns reason"]]
+SENTINEL NEGATIVE Research/Records/Markets/Fixed Income/method-8efe65a8-17e5-4f8a-b002-4206a7e245c5.md [["unknowns", "multiple reasons for field implementation_locator"]]
+SENTINEL Research/Records/Markets/Fixed Income/method-8efe65a8-17e5-4f8a-b002-4206a7e245c5.md implementation_locator|not_applicable|This record describes a bond curve and spread reconciliation procedure; no versioned executable implementation is supplied.
+SENTINEL NEGATIVE Research/Records/Markets/Options/method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac.md [["implementation_locator", "not_applicable requires one matching unknowns reason"]]
+SENTINEL NEGATIVE Research/Records/Markets/Options/method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac.md [["unknowns", "multiple reasons for field implementation_locator"]]
+SENTINEL Research/Records/Markets/Options/method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac.md implementation_locator|not_applicable|This record describes event variance surface construction and diagnostics; no versioned executable implementation is supplied.
+SENTINEL NEGATIVE Research/Records/Markets/Options/method-a109fe38-ccf8-45b7-ab60-1a774f08747f.md [["implementation_locator", "not_applicable requires one matching unknowns reason"]]
+SENTINEL NEGATIVE Research/Records/Markets/Options/method-a109fe38-ccf8-45b7-ab60-1a774f08747f.md [["unknowns", "multiple reasons for field implementation_locator"]]
+SENTINEL Research/Records/Markets/Options/method-a109fe38-ccf8-45b7-ab60-1a774f08747f.md implementation_locator|not_applicable|This record describes an implied variance forecast comparison protocol; no versioned executable implementation is supplied.
+
+GIT ["git", "--no-optional-locks", "-C", "C:/Users/Dell/Desktop/quant-wt/llm-research-library-remediation", "rev-parse", "HEAD"]
+HEAD 54c665de834d17ef08a2bfafd5c1e65f18d7a154
+GIT ["git", "--no-optional-locks", "-C", "C:/Users/Dell/Desktop/quant-wt/llm-research-library-remediation", "diff", "--cached", "--name-status", "--no-renames", "-z"]
+INDEX total 0 in patch scope 0 scoped entries {} all entries {}
+COMPLETE: 15 normalized postimages, 14 routes, 8 records, 4 exact pins, 3 locator sentinels, index checked

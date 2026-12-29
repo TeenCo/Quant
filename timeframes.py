@@ -10,6 +10,7 @@ ROOT = Path("market_data")
 DAY = 86400
 STEPS = {"1m":60, "5m":300, "15m":900, "30m":1800, "1h":3600,
          "4h":14400, "1d":DAY, "1w":7*DAY, "1mo":None}
+ACTIVE_MINUTES = {name: STEPS[name] // 60 for name in ("15m","30m","1h","4h","1d","1w")}
 FIELDS = ("open", "high", "low", "close", "volume")
 
 
@@ -62,7 +63,7 @@ def build(folder, rows, step, source):
                   gaps=[[stamp(a[0]+step),stamp(b[0])] for a,b in zip(data,data[1:])
                         if b[0]-a[0] != step], frames={})
     for frame,seconds in STEPS.items():
-        if seconds and seconds < step:
+        if seconds and (frame not in ACTIVE_MINUTES or seconds < step):
             continue
         path = folder / (frame+".csv")
         tmp = path.with_suffix(".tmp")
@@ -129,6 +130,8 @@ def load_training(path):
 
 
 def load_bars(path, start=None, until=None, longest=False):
+    if path.stem in ("1m", "5m"):
+        raise ValueError("Retired screening timeframe")
     if path.suffix==".parquet":
         if longest:
             raise ValueError("Use explicit --start and --until for history Parquet")

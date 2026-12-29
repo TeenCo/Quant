@@ -1,0 +1,21 @@
+PREIMAGE: cdcaf3276bb8e5bbf444215f673e2ba06e0c2d27f53f87582666321fb1ca7dea 169468 bytes; 331 rows; {'migrated': 285, 'blocked': 5, 'pending': 41}
+PREIMAGE FORMAT: UTF-8, no BOM, LF-only, terminal LF
+LIVE VS EVIDENCE: 77 paths match live native scan, eligible Markdown set difference, archived strict report and scoped log
+PATCH SHA256: badb7d16a2c52972ffe38425194acc7b294ecdf508f67eb556c02db5e7e4145b
+POSTIMAGE: d2b22f56fcfad9b2f32db44625e4dec99594b5c2b0ed7235d4997364fd9b6935 195771 bytes; 408 rows; {'migrated': 362, 'blocked': 5, 'pending': 41}
+VERIFIED ADDITIONS: {'market-derived': 24, 'source-derived': 50, 'source-recovered': 3} ; all 331 existing rows byte-identical and in original order
+OWNERS: all unique live allocators match the scoped log and separate historical allocations; Sources owner links, Markets blank link cells
+EXACT RECOVERY: three recovered serialized records match byte-for-byte except CRLF to LF
+ADV-STALE same-length changed preimage bytes: rejected (preimage byte length or SHA-256 mismatch)
+ADV-REAPPLY already patched preimage: rejected (preimage byte length or SHA-256 mismatch)
+ADV-DUP same row count, duplicate path replaces an omission: rejected (duplicate inventory path)
+ADV-PATH same row count, unapproved path replaces an omission: rejected (addition path set differs from exact omissions)
+ADV-OWNER correct path, wrong source allocator link: rejected (row metadata differs from live identity or allocation)
+ADV-LANE source-style backlink injected into market row: rejected (row metadata differs from live identity or allocation)
+ADV-STATUS registration used to flip original-note status: rejected (existing CSV rows, ordering or bytes changed)
+NATIVE STRICT: baseline 254 records; 80 diagnostics -> fixture 254 records; 3 diagnostics
+UNRELATED RESIDUAL: Records/Markets/Fixed Income/method-8efe65a8-17e5-4f8a-b002-4206a7e245c5.md implementation_locator not_applicable requires one matching unknowns reason
+UNRELATED RESIDUAL: Records/Markets/Options/method-1027ac7c-c7d2-407c-b456-d3e3b8ec1fac.md implementation_locator not_applicable requires one matching unknowns reason
+UNRELATED RESIDUAL: Records/Markets/Options/method-a109fe38-ccf8-45b7-ab60-1a774f08747f.md implementation_locator not_applicable requires one matching unknowns reason
+CANDIDATE CSV unchanged at cdcaf3276bb8e5bbf444215f673e2ba06e0c2d27f53f87582666321fb1ca7dea
+ALL REGISTRATION CHECKS PASSED

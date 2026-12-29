@@ -1,0 +1,1499 @@
+*** Begin Patch
+*** Update File: Research/Records/Sources/claim-097f387d-2ea3-4157-838b-932288730cfb.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "claim-097f387d-2ea3-4157-838b-932288730cfb"
+ record_type: "claim"
+-revision_id: "sha256:7ec1c5fc49eb445ca344dc6630d27c38d900e4a7c698067eefb1626ee5833cf0"
++revision_id: "sha256:b797e17ec5cfe99377637409c2768952d6bfb4cc37976234af1d2f0fe0d0d6ee"
+ title: "Local forecasting note recommends chronological evaluation and decision mapping"
+ status: "draft"
+ created_at: "2026-10-30T16:30:00Z"
+ updated_at: "2026-10-30T16:30:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored bibliographic metadata and paraphrase only; no textbook text, figures, exercises, data, or full-text assets reproduced. Online availability is not a redistribution license."
+ scope: "Attributed methodological guidance in the reviewed secondary note, not an independently established forecast or trading result."
+ limitations: ["No primary textbook content or empirical test was reviewed.","No forecast accuracy, predictive effect, or net strategy performance is established."]
+ unknowns: []
+-relations: ["cites|source_revision-50dbd598-59ab-4269-baac-36231b3282c7@sha256:3c7d5fa15b8ff29c2f8c62ab76a9fd7164679cd53f3ac0425fc968e0497764c5"]
++relations: ["cites|source_revision-50dbd598-59ab-4269-baac-36231b3282c7@sha256:4c1f4ee53af25fa3e8c0d54221671e62a981c55e0d3b17145a2e7af8759c6bc6"]
+ statement: "The local Forecasting: Principles and Practice note recommends chronological rolling-origin evaluation rather than shuffled splits, naive baselines with explicit horizons, and separate mapping from forecast accuracy to trading decisions while accounting for overlapping outcomes, nonstationarity, revisions, and market-specific costs."
+ population: "Financial forecasting workflows discussed by the local note; no instrument universe or measured population."
+ sample_scope: "Methodological guidance only; no historical sample, experiment, period, or measured outcome is supplied."
+ conditions: ["Attribution is restricted to the local Finance adaptations section.","The Why it is useful section describes graphical diagnostics and understanding a series before model selection; its textbook coverage is not independently verified."]
+ measurable_meaning: "Check that the local note explicitly includes chronological evaluation, baseline and horizon requirements, dependence and cost caveats, and the distinction between forecast accuracy and trading value; no effect size is claimed."
+ claim_state: "reported"
+ ---
+ # Local forecasting note recommends chronological evaluation and decision mapping
+ 
+ This claim reports the local note's finance-adaptation guidance. It neither verifies textbook coverage nor establishes that applying the guidance improves forecast accuracy or produces an edge.
++
++[[Sources/Forecasting Principles and Practice|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/claim-115991ee-db1d-4901-be43-83cec3c10589.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "claim-115991ee-db1d-4901-be43-83cec3c10589"
+ record_type: "claim"
+-revision_id: "sha256:c4197763cae907473713048543a67f4840acad737eb1d130e6caadb41470be12"
++revision_id: "sha256:ba71ee99d467fd5d4996f159acec2b114663a5af2bbad02886cc4c43e80e1390"
+ title: "Secondary note reports a model-based alternative to backtest configuration search"
+ status: "draft"
+ created_at: "2026-10-28T00:00:00Z"
+ updated_at: "2026-10-28T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and bibliographic locators only; no paper text, figures, data, or PDF reproduced."
+ scope: "Attribution of a bounded methodological characterization to the inspected local secondary text, without verifying the cited paper's derivations or numerical evidence."
+ limitations: ["No theorem, optimality result, empirical magnitude, or market applicability is independently established.","No predictive effect, financial alpha, net return, or replacement for out-of-sample and implementation testing is claimed."]
+ unknowns: []
+-relations: ["cites|source_revision-7125f5ab-e5a8-451b-94bd-8d4afaf9c4e6@sha256:7f7c0de2f7ed12e152e1b38b18772d612a0b671ef5df3dc37ee21aaef3d6a978"]
++relations: ["cites|source_revision-7125f5ab-e5a8-451b-94bd-8d4afaf9c4e6@sha256:53317ac0b7e0688392a1ba11532ece8694e2345be7c1cb633f1784aa83ab58ed"]
+ statement: "The local Carr and López de Prado note reports that repeatedly comparing historical rule configurations can create selection bias, and that under an assumed discrete Ornstein-Uhlenbeck price process the cited work derives or calibrates rules without running alternative configurations through a conventional backtest; the note also states that such rules still require out-of-sample and implementation validation."
+ population: "Trading-rule configurations under the assumed discrete Ornstein-Uhlenbeck setting as characterized by the local note."
+ sample_scope: "Conceptual secondary discussion; no independently reviewed market universe, historical sample, numerical estimate, or implemented strategy is established."
+ conditions: ["The model-based result depends on the assumed discrete Ornstein-Uhlenbeck process and setting.","Model-derived rules remain subject to out-of-sample, cost, constraint, and implementation testing."]
+ measurable_meaning: "A content-attribution claim: the named local sections contrast model-based rule derivation with repeated historical configuration search and preserve the need for later empirical validation; no effect size is measured."
+ claim_state: "reported"
+ ---
+ # Secondary note reports a model-based alternative to backtest configuration search
+ 
+ This reports what the secondary note says; citation is not evidential support for the underlying optimality, numerical, or trading proposition.
++
++[[Sources/Carr Lopez de Prado 2014|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/claim-288c7732-821b-47b3-b04a-9e437657404e.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "claim-288c7732-821b-47b3-b04a-9e437657404e"
+ record_type: "claim"
+-revision_id: "sha256:e1f374d50ad6d01da4421f46008cebf69788cdc8de4f97830dd5a154a372f1fd"
++revision_id: "sha256:2882a67fa9f8d85ffa09d9e94ed5d809256d6242cccce13aa39f3bdbb5db65a9"
+ title: "Secondary note reports selection bias in combining favorably selected signals"
+ status: "draft"
+ created_at: "2026-10-27T16:33:03Z"
+ updated_at: "2026-10-27T16:33:03Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and bibliographic locators only; no paper text, figures, or PDF reproduced."
+ scope: "Attribution of a methodological warning to the inspected local secondary text, without verifying a theorem or empirical magnitude."
+ limitations: ["No universal correction, exact inflation factor, or applicable threshold is established.","No predictive effect, financial alpha, net return, or independent replication is claimed."]
+ statement: "The local Novy-Marx note reports that selecting or orienting noisy signals for favorable same-sample association and combining them can inflate apparent backtest significance; it recommends recording the search and testing fixed procedures on untouched chronological data."
+ population: "Noisy candidate signals selected or oriented using the same development sample, as characterized by the local note."
+ sample_scope: "Conceptual secondary discussion; no market universe, historical sample, numerical estimate, or tested strategy is established."
+ conditions: ["Selection or orientation uses favorable in-sample association.","The fixed combination and any learned signs or weights must be distinguished from the search that selected them."]
+ measurable_meaning: "A content-attribution claim: the named local sections describe selection-conditioned estimation error and caution against interpreting selected backtests as unbiased evidence; no effect size is measured."
+ claim_state: "reported"
+ unknowns: []
+-relations: ["cites|source_revision-77ab70e1-f959-4930-9761-e7c2cfc1bc95@sha256:c5405bc4e2ca13548ed931ca073ac9a6b6370aa2a08dfe0c447ab59a19d79ccc"]
++relations: ["cites|source_revision-77ab70e1-f959-4930-9761-e7c2cfc1bc95@sha256:7c806d2b50cda3ec0e2e5fd3d66615682736e8f86d309f44ead34388b8f919ef"]
+ ---
+ # Secondary note reports selection bias in combining favorably selected signals
+ 
+ This reports what the secondary note says; citation is not evidential support for the underlying mathematical or trading proposition.
++
++[[Sources/Novy-Marx 2015|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/claim-3134cd3d-a026-4224-ac45-2247c7077777.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "claim-3134cd3d-a026-4224-ac45-2247c7077777"
+ record_type: "claim"
+-revision_id: "sha256:d6a653cfe69c4cdd50f63ccc579cdc2a80792e71498ff2122e749855c690a267"
++revision_id: "sha256:c88d2e01ccd03fda1323772ca2275e5bb8b1e7a0c402b5ae979bd93bd54f3cfb"
+ title: "The local note reports relative stock-price declines for firms with greater cross-country exposure"
+ status: "draft"
+ created_at: "2026-10-30T00:00:00Z"
+ updated_at: "2026-10-30T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and local-note locator only; no article text, figures, tables, or PDF reproduced."
+ scope: "What the inspected secondary note says about firm exposure around the reported 2005 and 2010 Sino-Japanese relation shocks; not verification of primary-paper findings."
+ limitations: ["The claim is about the local note's reported characterization, not an independently verified empirical or causal result.","No event-study estimate, return series, significance result, replication, current market effect, or net tradable alpha is established.","The source note's overall Grade 2 is not inherited as a claim-specific evidence grade."]
+ unknowns: []
+-relations: ["cites|source_revision-0f632faf-f200-4698-95bb-53f96038beb9@sha256:9a902ae6e4d3b1ec94ab3b1fd809ec589ca8a61221096b39d3b1b48a97176cf5"]
++relations: ["cites|source_revision-0f632faf-f200-4698-95bb-53f96038beb9@sha256:d5d3b16f65cdc0fb5a9077d17d4a5ddd7a83b42fc9b53400630f8657931a68fc"]
+ statement: "The local note reports that firms with greater exposure to the other country experienced relative stock-price declines around adverse Sino-Japanese relation shocks in 2005 and 2010, and that heterogeneity by state-owned-enterprise competition and employment exposure is presented as evidence that institutional and economic links mediate the effects."
+ population: "The reported characterization in the complete local secondary note Research/Sources/Fisman Hamao Wang 2014.md."
+ sample_scope: "Local note content only; no underlying firm sample, event window, exposure measure, estimate, or market observation was inspected or reanalyzed."
+ conditions: ["Attribution is to the local note; cited primary materials were not inspected.","Interpretation remains subject to event timing, anticipation, concurrent news, exposure measurement, multiple-event selection, and other caveats listed in the note.","The proposition makes no claim of current, causal, executable, or net strategy performance."]
+ measurable_meaning: "A bounded note-content proposition that can be checked against the Summary and Research use and limitations sections of the local Markdown note; it does not quantify a market outcome."
+ claim_state: "reported"
+ ---
+ # Reported note characterization
+ 
+ The citation identifies the exact local-note revision. A citation and the note's attribution do not constitute independent confirmation of the cited paper's empirical findings.
++
++[[Sources/Fisman Hamao Wang 2014|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/claim-31e5c9ff-2138-46eb-adc3-bb4ee080f8b1.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "claim-31e5c9ff-2138-46eb-adc3-bb4ee080f8b1"
+ record_type: "claim"
+-revision_id: "sha256:056874bb8797aee5e60b9f274755d67f5d73677798bdd50557eca4074f7f28ff"
++revision_id: "sha256:60f7074dd567aff1bdae31a88cb8c623e956eee78b73a4e6b2c2ff5967106b40"
+ title: "Local note distinguishes VIX index values from volatility derivatives"
+ status: "draft"
+ created_at: "2026-10-29T00:00:00Z"
+ updated_at: "2026-10-29T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored bibliographic description and paraphrase only; no Cboe text, CSV rows, or PDF reproduced. No rights to Cboe data or redistribution are asserted."
+ scope: "Attribution of the local note's index-versus-derivatives distinction only."
+ limitations: ["Not independent confirmation of Cboe methodology, data fields, coverage, update rates, or executable returns."]
+ unknowns: []
+-relations: ["cites|source_revision-39f649c4-b9b1-4393-aee1-cccfb4c0a021@sha256:2ad2a2303b9f71d71ac62b50901a177c52de7ccb04a849c6150bbec60a380c47"]
++relations: ["cites|source_revision-39f649c4-b9b1-4393-aee1-cccfb4c0a021@sha256:90e968607665bdd546b8523a03355d0e4e88eb04e8a9f3c24c3debcf74f9e022"]
+ statement: "The reviewed local Cboe VIX note characterizes VIX as an SPX-option-derived constant-30-day implied-volatility index and distinguishes index values from VIX futures and options."
+ population: "Products described in the local note: VIX index, VIX futures and VIX options"
+ sample_scope: "Local note as checksummed in the cited source_revision; no historical observation sample or trading experiment"
+ conditions: ["Read as an attributed secondary-note characterization, not an independent primary-source finding.","Index observations are not assumed to reproduce option surfaces or executable derivative returns."]
+ measurable_meaning: "The statement can be checked against the local note Assessment and Research use sections; it does not measure forecasting quality or strategy profitability."
+ claim_state: "reported"
+ ---
+ # Local note distinguishes VIX index values from volatility derivatives
+ 
+ The source_revision citation establishes attribution only. Coverage, permission, point-in-time availability and net performance remain separate questions.
++
++[[Sources/Cboe VIX methodology and data|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/claim-49ec75af-a965-48f8-b735-664b583981b2.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "claim-49ec75af-a965-48f8-b735-664b583981b2"
+ record_type: "claim"
+-revision_id: "sha256:59e9f8488c90ad8119d68348b9d0402ff6d113c31a642205cfd6bfe558241872"
++revision_id: "sha256:146ebde921d16fa7ec111ed388578d6ac85c9ba2d63edc015673e15e19f20113"
+ title: "The vault note characterizes factor discovery as requiring selection-aware significance hurdles"
+ status: "draft"
+ created_at: "2026-10-27T07:27:21Z"
+ updated_at: "2026-10-27T07:27:21Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and local-note locator only; no article text, figures, or PDF reproduced."
+ scope: "Reported characterization in the inspected secondary-note sections; not a verified claim about primary-paper findings or any market effect."
+ limitations: ["No universally valid t-statistic cutoff is asserted.","No empirical observations, current factor count, predictive effect, net strategy return, or tradable alpha are established.","The cited primary paper has not been checked for fidelity or completeness."]
+ unknowns: []
+-relations: ["cites|source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3@sha256:3be17c627202cb03c1bdef0adddb927ccb4c2fe4650b6f1ea82f71a110b20761"]
++relations: ["cites|source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3@sha256:ed62f857f985ceb17253f45a1dfacaf42c9f2352a4beab5098ec9542ab146aca"]
+ statement: "The secondary vault note characterizes Harvey, Liu, and Zhu as arguing that extensive factor search makes conventional single-test significance thresholds inadequate and as proposing higher, time-varying discovery hurdles allowing dependence among tests and missing observations; the note cautions that the numerical hurdle depends on the discovery process and effective trial count and must not be transplanted to unrelated strategy searches."
+ population: "The methodological characterization in the inspected sections of Research/Sources/Harvey Liu Zhu 2016.md."
+ sample_scope: "Local secondary-note sections only; no historical factor sample or primary-paper calculation was reviewed or rerun."
+ conditions: ["Attribution is to the local note rather than to independently inspected primary material.","Dependence structure, effective trial count, and historical discovery assumptions affect applicability.","No fixed numerical hurdle or validation of an individual strategy is inferred."]
+ measurable_meaning: "A bounded proposition about what the secondary note reports and cautions; it supplies no measured market outcome."
+ claim_state: "reported"
+ ---
+ # Reported factor-search characterization
+ 
+ This record preserves the note-content distinction between a pre-specified single test and an adaptive factor search. Its citation identifies the inspected local-note revision; citation is not primary-source support or independent empirical validation.
++
++[[Sources/Harvey Liu Zhu 2016|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/claim-b18cde4d-2e20-4815-8319-544f9a302a6e.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "claim-b18cde4d-2e20-4815-8319-544f9a302a6e"
+ record_type: "claim"
+-revision_id: "sha256:0529296b859b79f76619d57f41f4a0493bd462258ba763ad53e747ef5e237207"
++revision_id: "sha256:5c8755bde0f95e9c2c84f4107e5837832216040b5ae1ba185ee5b20318a9e4a0"
+ title: "The vault note describes Hawkes processes as conditional event-clustering models"
+ status: "draft"
+ created_at: "2026-10-28T21:07:54Z"
+ updated_at: "2026-10-28T21:07:54Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original concise paraphrase of the authored vault note; only bibliographic metadata and a source locator are included."
+ scope: "A reported characterization of Hawkes processes and their finance applications in the secondary vault note Research/Sources/Bacry Mastromatteo Muzy 2015.md; not a verified characterization of the cited paper."
+ limitations: ["No causal interpretation of fitted excitation is asserted.", "No empirical market effect, predictive edge, or net strategy performance is asserted.", "The cited paper was not inspected or replicated."]
+ unknowns: []
+-relations: ["cites|source_revision-9741af58-e71e-4120-af80-502057ab5048@sha256:f29b94ca26444a81df83e046d749443930846d032deba7ac3f7357af61edfbb4"]
++relations: ["cites|source_revision-9741af58-e71e-4120-af80-502057ab5048@sha256:90b0ce8907f47be44488e5521600bb2244049de7fbb6c23e19929547f29637d3"]
+ statement: "The secondary vault note describes a Hawkes process as an event-arrival model whose conditional intensity depends on past events, with multivariate kernels representing cross-excitation, and identifies transaction-level volatility, market stability, systemic contagion, optimal execution, and order-book dynamics as finance application areas while warning that fitted excitation is not automatically causal."
+ population: "Statements in the complete reviewed secondary vault note."
+ sample_scope: "The current local note only; the cited article, its abstract, and its PDF were not inspected, and no market observations were assessed."
+ conditions: ["This reports what the vault note says, not what has been independently verified about the cited paper.", "Interpretation is conditional on the specified model and does not identify strategic reaction, common news, or omitted state variables."]
+ measurable_meaning: "A bounded content proposition about the local note's model description, application list, and causal caveat; it contains no estimated market quantity."
+ claim_state: "reported"
+ ---
+ # Reported Hawkes-process characterization
+ 
+ This claim is limited to the content of the reviewed local note. It does not establish model fit, causality, predictive utility, or tradable alpha.
++
++[[Sources/Bacry Mastromatteo Muzy 2015|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/claim-d74194a1-ea87-4985-895d-dd92ac2dce50.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "claim-d74194a1-ea87-4985-895d-dd92ac2dce50"
+ record_type: "claim"
+-revision_id: "sha256:6f06feb24d7622e1cdc2fedba1be94425537efd1aba22eca90346f0adc875cea"
++revision_id: "sha256:c824b6805e273a0278acbb6aa8e42c28bc7d61dc509f589bd11b5d3f8dc5673f"
+ title: "The review maps causal-design choices and cautions against treating methods as automatic identification"
+ status: "draft"
+ created_at: "2026-10-25T00:00:00Z"
+ updated_at: "2026-10-25T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original concise paraphrase; only bibliographic metadata and source locator are included."
+ scope: "A reported characterization of topics and cautions in the secondary vault note Research/Sources/Athey Imbens 2017.md; not a verified characterization of the original paper."
+ limitations: ["No empirical market claim or trading implication is asserted.", "No full-text verification is claimed.", "The characterization does not establish that any method's assumptions hold in a particular application."]
+ unknowns: []
+-relations: ["cites|source_revision-da74e7f1-b89b-47a5-a799-c5b5af4c197e@sha256:6e4a692d70227a9d4c5df8f253f2b90454b515898e030f8d311e9189ea23b1c4"]
++relations: ["cites|source_revision-da74e7f1-b89b-47a5-a799-c5b5af4c197e@sha256:a9d56290c5e1ac9e3a801c9bd836936de1fa353581a2620373fc211b90084a96"]
+ statement: "The secondary vault note characterizes the Athey and Imbens review as surveying applied causal-design choices, including synthetic controls and regression discontinuity, discussing placebo, sensitivity, and robustness analysis, and describing machine-learning approaches for adjustment and treatment-effect heterogeneity; the note says machine learning does not itself create exogenous treatment assignment."
+ population: "The characterization in the inspected sections of the secondary vault research note."
+ sample_scope: "Local note sections only; the cited article, its abstract, and its PDF were not inspected and no empirical observations were assessed."
+ conditions: ["This reports what the vault note says, not what has been independently verified about the cited paper.", "No causal validity, market effect, prediction, or strategy performance is asserted."]
+ measurable_meaning: "A bounded literature-characterization proposition; it has no market outcome measure."
+ claim_state: "reported"
+ ---
+ # Synthesis of the secondary note's characterization
+ 
+ This claim was introduced by synthesizing the listed sections of the local vault note. It does not attribute direct inspection of the cited paper, and it asserts no empirical effect.
++
++[[Sources/Athey Imbens 2017|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/claim-e718aae5-27a3-4cca-9e83-0eda8c925722.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "claim-e718aae5-27a3-4cca-9e83-0eda8c925722"
+ record_type: "claim"
+-revision_id: "sha256:a55f2a6c1d08aaa081a0df88703c420eb8a40aa6a5730f321abaf3b852725774"
++revision_id: "sha256:3d65f5025dd4a7818babb7d5ec6c639c42fa55b7b042e66f89f283ac41330bea"
+ title: "The vault note describes expected loss-differential comparison and its limits"
+ status: "draft"
+ created_at: "2026-10-26T21:01:10Z"
+ updated_at: "2026-10-26T21:01:10Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and local-note locator only; no article text, figures, or PDF reproduced."
+ scope: "Reported methodological characterization in the local Diebold and Mariano note; no independently verified claim about the paper."
+ limitations: ["The proposition reports note content rather than establishing a test theorem.","No market effect, forecast superiority, net trading utility, or application-specific validity is asserted."]
+ unknowns: []
+-relations: ["cites|source_revision-7210465c-52ae-4268-b749-325e1b0cf970@sha256:c71b3abb29258312ba6681812a2c45c7604c5316f4d125140df1bb08b9a38a81"]
++relations: ["cites|source_revision-7210465c-52ae-4268-b749-325e1b0cf970@sha256:55f23982fc133a5ccecf68a00e873190cca5eb7eb4b2546f420a4d6dd5734779"]
+ statement: "The secondary vault note describes comparing two forecasts under a predeclared loss by testing whether their expected loss differential is zero, accounting for serial dependence through long-run variance estimation; it cautions that this comparison does not resolve broad model search or establish equal trading utility."
+ population: "The characterization in the inspected secondary vault-note sections."
+ sample_scope: "Local note only; no forecast sample or empirical observations assessed, and the cited paper was not inspected."
+ conditions: ["Reports what the note says, without checking fidelity against the primary paper.","Loss, forecast origins, horizon, dependence treatment, and selection remain application-specific design requirements."]
+ measurable_meaning: "A bounded note-content proposition about the stated test objective and caveats; no empirical market metric is estimated."
+ claim_state: "reported"
+ ---
+ # The vault note describes expected loss-differential comparison and its limits
+ 
+ The citation locates the reviewed secondary note. It is not a supports relation and supplies no independent empirical evidence.
++
++[[Sources/Diebold Mariano 1995|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2"
+ record_type: "claim"
+-revision_id: "sha256:889ae473a4f81c87fd4d53b21a3da56710d39ce7cf336e0954358cc57fad5dce"
++revision_id: "sha256:2d40e1b612e5f657e8535b2d9bf23b44c7d9fa0b14afd2bec6a076cdba33daf8"
+ title: "The local note reports volatility scaling results and cautions against treating them as free alpha"
+ status: "draft"
+ created_at: "2026-10-29T00:00:00Z"
+ updated_at: "2026-10-29T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and local-note locator only; no article text, figures, or PDF reproduced."
+ scope: "What the inspected secondary note says about Moreira and Muir's reported portfolio results and the interpretation/implementation cautions; not verification of primary-paper findings."
+ limitations: ["The claim is about the local note's reported characterization, not an independently verified empirical result.","No return series, Sharpe ratio, utility estimate, replication, current market effect, or net tradable alpha is established.","The source note's overall Grade 2 is not inherited as a claim-specific evidence grade."]
+ unknowns: []
+-relations: ["cites|source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c@sha256:440add5cac7fc14d1a41dd63dffa674806f2c373e868dea8693546784a3c5192"]
++relations: ["cites|source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c@sha256:c2cd00dd96e8b2486ca6a4e71aeea03f3ad1c25dbd10b205d1212af3c6a863d7"]
+ statement: "The local note reports that Moreira and Muir study scaling exposure down when realized volatility is high and report improved Sharpe ratios and utility for several equity factors and currency carry, while cautioning that risk scaling changes exposure and does not by itself establish a standalone forecasting signal or free alpha."
+ population: "The reported characterization in the complete local secondary note Research/Sources/Moreira Muir 2017.md."
+ sample_scope: "Local note content only; no underlying factor/currency sample, estimate, or empirical observation was inspected or reanalyzed."
+ conditions: ["Attribution is to the local note; cited primary materials were not inspected.","Interpretation depends on estimator, lag, leverage, turnover, crash exposure, costs, and other implementation details noted in the summary.","The proposition makes no claim of current or net strategy performance."]
+ measurable_meaning: "A bounded note-content proposition that can be checked against the cited sections of the local Markdown note; it does not quantify a market outcome."
+ claim_state: "reported"
+ ---
+ # Reported note characterization
+ 
+ The citation identifies the exact local-note revision. A citation and the note's attribution do not constitute independent confirmation of the paper's reported findings.
++
++[[Sources/Moreira Muir 2017|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/claim-facd2f03-bb83-472c-a128-8c94192a064e.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "claim-facd2f03-bb83-472c-a128-8c94192a064e"
+ record_type: "claim"
+-revision_id: "sha256:981a2c2dc628fdf436a1747d8105c44f05d5dadaff61913d01c97625910fad66"
++revision_id: "sha256:bfda76f3cd5335cd7896fd3ca06b07624f70cd381086e0bb5ff558808749196a"
+ title: "The local note reports unified natural-rate model results and bounded strategy findings"
+ status: "draft"
+ created_at: "2026-10-30T00:00:00Z"
+ updated_at: "2026-10-30T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and local-note locator only; no working-paper text, figures, or PDF reproduced."
+ scope: "What the inspected secondary note says about Davis, Fuenzalida, and Taylor's unified macro-finance model, studied-sample strategy results, and limitations; not verification of primary-paper findings."
+ limitations: ["The claim is about the local note's reported characterization, not an independently verified empirical result.","No yield or return data, model estimate, strategy return, replication, current market effect, or net tradable alpha is established.","The source note's overall Grade 2 is not inherited as a claim-specific evidence grade."]
+ unknowns: []
+-relations: ["cites|source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a@sha256:911651ad6679fc975894efd1b3967e68d206f7dbae3822c67070a9eaeb8c9a42"]
++relations: ["cites|source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a@sha256:62218e28f923e58a261583930a3fb6f903e863f15ef8c77329885414f3a7ad86"]
+ statement: "The local note reports that Davis, Fuenzalida, and Taylor use long-run trend factors in a unified macro-finance model with improved explanatory power for yields and returns, and report that strategies combining natural-rate and inflation trends outperform yield-only strategies in the studied sample, while cautioning that r* is latent and that performance requires point-in-time replication, realistic costs, and multiple-testing context."
+ population: "The reported characterization in the complete local secondary note Research/Sources/Davis Fuenzalida Taylor 2019.md."
+ sample_scope: "Local note content only; no underlying international sample, yield or return series, model estimate, or strategy observation was inspected or reanalyzed."
+ conditions: ["Attribution is to the local note; cited primary materials were not inspected.","Interpretation depends on latent-model assumptions, real-time versus revised estimates, realistic costs, point-in-time factors, and multiple-testing controls noted in the summary.","The proposition makes no claim of current or net strategy performance."]
+ measurable_meaning: "A bounded note-content proposition that can be checked against the cited sections of the local Markdown note; it does not quantify a market outcome."
+ claim_state: "reported"
+ ---
+ # Reported note characterization
+ 
+ The citation identifies the exact local-note revision. A citation and the note's attribution do not constitute independent confirmation of the paper's model estimates or strategy findings.
++
++[[Sources/Davis Fuenzalida Taylor 2019|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/evidence_assessment-0e8daead-e685-45ae-b9dc-b3938b9768bd.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "evidence_assessment-0e8daead-e685-45ae-b9dc-b3938b9768bd"
+ record_type: "evidence_assessment"
+-revision_id: "sha256:299a86cbd03782b1008e9ec996a146456e97c25d4d687f5a50c9073f60e92f8f"
++revision_id: "sha256:3365f485f066d1e202fbdd24d4828a3b195b435abc78a049d8f2960623eba17e"
+ title: "Assessment of the local note's volatility-managed portfolio characterization"
+ status: "draft"
+ created_at: "2026-10-29T00:00:00Z"
+ updated_at: "2026-10-29T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Assessment and paraphrase authored for the vault; no article text is reproduced."
+ scope: "Assesses whether the complete local secondary note contains the bounded characterization stated in the exact claim revision; does not assess truth or fidelity against the primary paper."
+ limitations: ["No primary-paper full text, abstract, bibliographic page, or external review was inspected.","One local note is the sole evidence and is not independent corroboration or replication.","No specific return, risk-adjusted performance, utility, or net trading claim is assessed."]
+ unknowns: []
+-relations: ["assesses|claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2@sha256:889ae473a4f81c87fd4d53b21a3da56710d39ce7cf336e0954358cc57fad5dce","based_on|source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c@sha256:440add5cac7fc14d1a41dd63dffa674806f2c373e868dea8693546784a3c5192","reports|claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2@sha256:889ae473a4f81c87fd4d53b21a3da56710d39ce7cf336e0954358cc57fad5dce"]
++relations: ["assesses|claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2@sha256:2d40e1b612e5f657e8535b2d9bf23b44c7d9fa0b14afd2bec6a076cdba33daf8","based_on|source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c@sha256:c2cd00dd96e8b2486ca6a4e71aeea03f3ad1c25dbd10b205d1212af3c6a863d7","reports|claim-f6f7673a-c3cd-4d85-887c-8e570c79e2a2@sha256:2d40e1b612e5f657e8535b2d9bf23b44c7d9fa0b14afd2bec6a076cdba33daf8"]
+ assessment_state: "assessed"
+ assessment_relation: "reports"
+ assessor: "Research vault curator"
+ assessed_at: "2026-10-29T00:00:00Z"
+ locator: "Research/Sources/Moreira Muir 2017.md; Bibliography, Assessment, Summary, Research use and limitations, and Replication design."
+ review_depth: "full_text"
+ evidence_grade: "6"
+ rubric_version: "Source grading 1-10, claim-specific application; lower is stronger"
+ rationale: "Grade 6 applies only to the bounded claim that the local secondary note contains this characterization: the complete note states the reported result and meaningful risk/implementation caveats, but it is a single secondary account and no primary-paper material or independent corroboration was reviewed."
+ recency: "The local note describes a 2017 journal publication and 2016 working-paper versions; the note's own creation/revision history and present applicability are not established."
+ novelty: "The note presents a portfolio risk-scaling summary, not a new result in this assessment; novelty is separate from evidence strength."
+ evidence_dependence: "One authored local note only. The cited DOI and NBER paper are unreviewed leads and are not counted as additional or independent evidence."
+ ---
+ # Claim-specific judgment
+ 
+ The reports relation attributes the note-content characterization only. Grade 6 follows the Source grading category for limited secondary synthesis and must not be read as a grade for the underlying paper or any investment strategy.
++
++[[Sources/Moreira Muir 2017|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/evidence_assessment-1a8b32e7-4876-4ae3-96f3-c813bb813adf.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "evidence_assessment-1a8b32e7-4876-4ae3-96f3-c813bb813adf"
+ record_type: "evidence_assessment"
+-revision_id: "sha256:1dab9b99ccc584ed4eafadf9f42d0d480d0e051ff02fbedd1df4198a013ba9ed"
++revision_id: "sha256:638ae640f56c2097394a5470d248e8a3efbfc49536cd94ac80de1d727fbf9217"
+ title: "Assessment of the local note's cross-country exposure characterization"
+ status: "draft"
+ created_at: "2026-10-30T00:00:00Z"
+ updated_at: "2026-10-30T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Assessment and paraphrase authored for the vault; no article text, figures, tables, or PDF reproduced."
+ scope: "Assesses whether the complete local secondary note contains the bounded characterization stated in the exact claim revision; does not assess truth or fidelity against the primary paper."
+ limitations: ["No primary-paper full text, abstract, bibliographic page, or external review was inspected.","One local note is the sole evidence and is not independent corroboration or replication.","No event-study estimate, causal effect, predictable return, or net trading claim is assessed."]
+ unknowns: []
+-relations: ["assesses|claim-3134cd3d-a026-4224-ac45-2247c7077777@sha256:d6a653cfe69c4cdd50f63ccc579cdc2a80792e71498ff2122e749855c690a267","based_on|source_revision-0f632faf-f200-4698-95bb-53f96038beb9@sha256:9a902ae6e4d3b1ec94ab3b1fd809ec589ca8a61221096b39d3b1b48a97176cf5","reports|claim-3134cd3d-a026-4224-ac45-2247c7077777@sha256:d6a653cfe69c4cdd50f63ccc579cdc2a80792e71498ff2122e749855c690a267"]
++relations: ["assesses|claim-3134cd3d-a026-4224-ac45-2247c7077777@sha256:c88d2e01ccd03fda1323772ca2275e5bb8b1e7a0c402b5ae979bd93bd54f3cfb","based_on|source_revision-0f632faf-f200-4698-95bb-53f96038beb9@sha256:d5d3b16f65cdc0fb5a9077d17d4a5ddd7a83b42fc9b53400630f8657931a68fc","reports|claim-3134cd3d-a026-4224-ac45-2247c7077777@sha256:c88d2e01ccd03fda1323772ca2275e5bb8b1e7a0c402b5ae979bd93bd54f3cfb"]
+ assessment_state: "assessed"
+ assessment_relation: "reports"
+ assessor: "Research vault curator"
+ assessed_at: "2026-10-30T00:00:00Z"
+ locator: "Research/Sources/Fisman Hamao Wang 2014.md; Bibliography, Assessment, Summary, and Research use and limitations."
+ review_depth: "full_text"
+ evidence_grade: "6"
+ rubric_version: "Source grading 1-10, claim-specific application; lower is stronger"
+ rationale: "Grade 6 applies only to the bounded claim that the local secondary note contains this characterization: the complete note states the reported cross-country exposure response and important identification caveats, but it is a single secondary account and no primary-paper material or independent corroboration was reviewed."
+ recency: "The local note describes a 2014 working paper and journal publication and events in 2005 and 2010; current institutional and geopolitical applicability was not evaluated."
+ novelty: "The note presents a firm-exposure event-study template, not a new empirical result in this assessment; novelty is separate from evidence strength."
+ evidence_dependence: "One authored local note only. The cited DOI and NBER paper are unreviewed leads and are not counted as additional or independent evidence."
+ ---
+ # Claim-specific judgment
+ 
+ The reports relation attributes the note-content characterization only. Grade 6 follows the Source grading category for limited secondary synthesis and must not be read as a grade for the underlying paper or any investment strategy.
++
++[[Sources/Fisman Hamao Wang 2014|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/evidence_assessment-25633674-6d41-44e4-9ee3-00d802941c9f.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "evidence_assessment-25633674-6d41-44e4-9ee3-00d802941c9f"
+ record_type: "evidence_assessment"
+-revision_id: "sha256:80e4781362a147ab515e462f8554b202cbd42d49388ad61d66d8934ccdd31668"
++revision_id: "sha256:2c28b7796655d753d4320d9a2d60dfae5e7de27f498dc7b2f7eddc0b5d5fcfb6"
+ title: "Claim-specific assessment of the model-based rule-search characterization"
+ status: "draft"
+ created_at: "2026-10-28T00:00:00Z"
+ updated_at: "2026-10-28T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and bibliographic locators only; no paper text, figures, data, or PDF reproduced."
+ scope: "Assesses only the attributed methodological characterization in the exact claim revision."
+ limitations: ["The cited paper was not reviewed and its derivations and numerical evidence were not checked.","No independent replication or quantitative backtest evidence is present.","Preserved original Grade 3 is not inherited."]
+ unknowns: []
+-relations: ["assesses|claim-115991ee-db1d-4901-be43-83cec3c10589@sha256:c4197763cae907473713048543a67f4840acad737eb1d130e6caadb41470be12","based_on|source_revision-7125f5ab-e5a8-451b-94bd-8d4afaf9c4e6@sha256:7f7c0de2f7ed12e152e1b38b18772d612a0b671ef5df3dc37ee21aaef3d6a978","reports|claim-115991ee-db1d-4901-be43-83cec3c10589@sha256:c4197763cae907473713048543a67f4840acad737eb1d130e6caadb41470be12"]
++relations: ["assesses|claim-115991ee-db1d-4901-be43-83cec3c10589@sha256:ba71ee99d467fd5d4996f159acec2b114663a5af2bbad02886cc4c43e80e1390","based_on|source_revision-7125f5ab-e5a8-451b-94bd-8d4afaf9c4e6@sha256:53317ac0b7e0688392a1ba11532ece8694e2345be7c1cb633f1784aa83ab58ed","reports|claim-115991ee-db1d-4901-be43-83cec3c10589@sha256:ba71ee99d467fd5d4996f159acec2b114663a5af2bbad02886cc4c43e80e1390"]
+ assessment_state: "assessed"
+ assessment_relation: "reports"
+ assessor: "Research vault curator"
+ assessed_at: "2026-10-28T00:00:00Z"
+ locator: "Research/Sources/Carr Lopez de Prado 2014.md; Summary and Limitations and research use, with Bibliography and Assessment as context."
+ review_depth: "excerpt"
+ evidence_grade: "6"
+ rubric_version: "Source grading 1-10; Research/Source grading, claim-specific secondary-synthesis application"
+ rationale: "Grade 6 reflects a secondary methodological synthesis with unverified primary provenance. The inspected sections explicitly contain the bounded characterization and validation caveat, but no primary derivation, numerical evidence, sample, or independent validation was reviewed; this prevents a stronger evidential judgment."
+ recency: "The note cites a 2014 working paper; the local note's revision history is unspecified. Current applicability was not evaluated."
+ novelty: "A methodological alternative to brute-force configuration search as summarized by the note, not a newly verified result; novelty does not change the grade."
+ evidence_dependence: "One local secondary note only. Its bibliography, summary, and limitations are not independent corroborating evidence."
+ ---
+ # Claim-specific assessment of the model-based rule-search characterization
+ 
+ The reports direction records attribution, not supports. Grade 6 applies only to this secondary account. No financial edge is established.
++
++[[Sources/Carr Lopez de Prado 2014|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/evidence_assessment-4deda9d0-4406-4d3a-9075-e070d87f2cd7.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "evidence_assessment-4deda9d0-4406-4d3a-9075-e070d87f2cd7"
+ record_type: "evidence_assessment"
+-revision_id: "sha256:e71e8bd6a5aa0ed5ca25fdd917b194d5df203f6f7d1b275a812fa5e5c85b4ba7"
++revision_id: "sha256:42cf887adc39a51662510bb1a4bc72562b9a2b481425aa8897ca97769197bf30"
+ title: "Assessment of the vault note's Hawkes-process characterization"
+ status: "draft"
+ created_at: "2026-10-28T21:07:54Z"
+ updated_at: "2026-10-28T21:07:54Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Assessment and paraphrase authored for the vault; no article text is reproduced."
+ scope: "Assesses whether the complete secondary vault note contains the Hawkes-process description, finance-application list, and causal caveat stated in the claim."
+ limitations: ["The cited article was not read, so the assessment cannot verify completeness or fidelity against it.", "This is not independent corroboration, empirical validation, or replication.", "No application-specific model fit, market effect, prediction, or strategy performance is assessed."]
+ unknowns: []
+-relations: ["assesses|claim-b18cde4d-2e20-4815-8319-544f9a302a6e@sha256:0529296b859b79f76619d57f41f4a0493bd462258ba763ad53e747ef5e237207", "based_on|source_revision-9741af58-e71e-4120-af80-502057ab5048@sha256:f29b94ca26444a81df83e046d749443930846d032deba7ac3f7357af61edfbb4", "reports|claim-b18cde4d-2e20-4815-8319-544f9a302a6e@sha256:0529296b859b79f76619d57f41f4a0493bd462258ba763ad53e747ef5e237207"]
++relations: ["assesses|claim-b18cde4d-2e20-4815-8319-544f9a302a6e@sha256:5c8755bde0f95e9c2c84f4107e5837832216040b5ae1ba185ee5b20318a9e4a0", "based_on|source_revision-9741af58-e71e-4120-af80-502057ab5048@sha256:90b0ce8907f47be44488e5521600bb2244049de7fbb6c23e19929547f29637d3", "reports|claim-b18cde4d-2e20-4815-8319-544f9a302a6e@sha256:5c8755bde0f95e9c2c84f4107e5837832216040b5ae1ba185ee5b20318a9e4a0"]
+ assessment_state: "assessed"
+ assessment_relation: "reports"
+ assessor: "Research vault curator"
+ assessed_at: "2026-10-28T21:07:54Z"
+ locator: "Research/Sources/Bacry Mastromatteo Muzy 2015.md, complete file; especially Summary, Research use and caveats, and Minimal model interpretation."
+ review_depth: "full_text"
+ evidence_grade: "5"
+ rubric_version: "Source grading 1-10, claim-specific application for this record"
+ rationale: "The complete local note explicitly contains the model description, listed finance applications, and warning against automatic causal interpretation, so it warrants Grade 5 for the bounded claim that this secondary note reports that characterization. The grade does not assess the underlying paper, empirical validity, or tradability; the local note is the sole reviewed evidence."
+ recency: "The note cites a work described as submitted and revised in 2015; the note's own publication date and revision history are unspecified, so current application-specific validity is not established."
+ novelty: "The note is a secondary synthesis of established Hawkes-process applications and caveats, not a novel empirical result; novelty is separate from evidence strength."
+ evidence_dependence: "One authored vault note only; the cited arXiv paper is an unreviewed lead and is not counted as independent evidence."
+ ---
+ # Claim-specific judgment of local-note content
+ 
+ The reports relation records that the reviewed local note contains the bounded characterization. It does not verify the cited paper or any empirical finance application.
++
++[[Sources/Bacry Mastromatteo Muzy 2015|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/evidence_assessment-5408eeac-6fce-4c63-b1cb-d8be3888796d.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "evidence_assessment-5408eeac-6fce-4c63-b1cb-d8be3888796d"
+ record_type: "evidence_assessment"
+-revision_id: "sha256:2217ee8c164a39e6974b4d460ddd0c3199bc6dd0a148066a705a2f3b81c5a11b"
++revision_id: "sha256:54df767d6c74c18ad43ca2d152c984b2e356ed925fc0f3226e22f7c1fac226fc"
+ title: "Assessment of the local note's natural-rate puzzle characterization"
+ status: "draft"
+ created_at: "2026-10-30T00:00:00Z"
+ updated_at: "2026-10-30T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Assessment and paraphrase authored for the vault; no working-paper text is reproduced."
+ scope: "Assesses whether the complete local secondary note contains the bounded characterization stated in the exact claim revision; does not assess truth or fidelity against the primary paper."
+ limitations: ["No primary-paper full text, abstract, bibliographic page, or external review was inspected.","One local note is the sole evidence and is not independent corroboration or replication.","No specific model estimate, yield or return result, strategy performance, or net trading claim is assessed."]
+ unknowns: []
+-relations: ["assesses|claim-facd2f03-bb83-472c-a128-8c94192a064e@sha256:981a2c2dc628fdf436a1747d8105c44f05d5dadaff61913d01c97625910fad66","based_on|source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a@sha256:911651ad6679fc975894efd1b3967e68d206f7dbae3822c67070a9eaeb8c9a42","reports|claim-facd2f03-bb83-472c-a128-8c94192a064e@sha256:981a2c2dc628fdf436a1747d8105c44f05d5dadaff61913d01c97625910fad66"]
++relations: ["assesses|claim-facd2f03-bb83-472c-a128-8c94192a064e@sha256:bfda76f3cd5335cd7896fd3ca06b07624f70cd381086e0bb5ff558808749196a","based_on|source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a@sha256:62218e28f923e58a261583930a3fb6f903e863f15ef8c77329885414f3a7ad86","reports|claim-facd2f03-bb83-472c-a128-8c94192a064e@sha256:bfda76f3cd5335cd7896fd3ca06b07624f70cd381086e0bb5ff558808749196a"]
+ assessment_state: "assessed"
+ assessment_relation: "reports"
+ assessor: "Research vault curator"
+ assessed_at: "2026-10-30T00:00:00Z"
+ locator: "Research/Sources/Davis Fuenzalida Taylor 2019.md; Bibliography, Assessment, Summary, and Research use and limitations."
+ review_depth: "full_text"
+ evidence_grade: "6"
+ rubric_version: "Source grading 1-10, claim-specific application; lower is stronger"
+ rationale: "Grade 6 applies only to the bounded claim that the local secondary note contains this characterization: the complete note states the reported model and strategy findings with meaningful model, point-in-time, cost, and multiple-testing caveats, but it is a single secondary account and no primary-paper material or independent corroboration was reviewed."
+ recency: "The local note describes a December 2019 working paper revised in January 2021; the note's own creation/revision history, subsequent evidence, and present market applicability are not established."
+ novelty: "The note presents a unified natural-rate, inflation-trend, and bond-risk-premium research angle, not a new result in this assessment; novelty is separate from evidence strength."
+ evidence_dependence: "One authored local note only. The cited DOI, NBER page, and working paper are unreviewed leads and are not counted as additional or independent evidence."
+ ---
+ # Claim-specific judgment
+ 
+ The reports relation attributes the note-content characterization only. Grade 6 follows the Source grading category for limited secondary synthesis and must not be read as a grade for the underlying paper, its model estimates, or any investment strategy.
++
++[[Sources/Davis Fuenzalida Taylor 2019|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/evidence_assessment-578fca2a-5426-4949-a4e8-406c108512af.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "evidence_assessment-578fca2a-5426-4949-a4e8-406c108512af"
+ record_type: "evidence_assessment"
+-revision_id: "sha256:af6b518f1dad1496d3893e397af8adabffe078fbba1df4e137a3a912cefffe37"
++revision_id: "sha256:8f4b00835fbcfe4d1ee6a5a980a5e803098da39c167a926a9adaee65df55152d"
+ title: "Assessment of the note loss-differential characterization"
+ status: "draft"
+ created_at: "2026-10-26T21:01:10Z"
+ updated_at: "2026-10-26T21:01:10Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and local-note locator only; no article text, figures, or PDF reproduced."
+ scope: "Judges only whether the inspected secondary note contains the bounded characterization in the exact claim revision."
+ limitations: ["No full-text primary-source verification or independent empirical replication occurred.","The original Grade 2 prose is preserved but is not inherited by this secondary-note assessment.","No evidence about net performance or statistical validity in a particular application is assessed."]
+ unknowns: []
+-relations: ["assesses|claim-e718aae5-27a3-4cca-9e83-0eda8c925722@sha256:a55f2a6c1d08aaa081a0df88703c420eb8a40aa6a5730f321abaf3b852725774","based_on|source_revision-7210465c-52ae-4268-b749-325e1b0cf970@sha256:c71b3abb29258312ba6681812a2c45c7604c5316f4d125140df1bb08b9a38a81","reports|claim-e718aae5-27a3-4cca-9e83-0eda8c925722@sha256:a55f2a6c1d08aaa081a0df88703c420eb8a40aa6a5730f321abaf3b852725774"]
++relations: ["assesses|claim-e718aae5-27a3-4cca-9e83-0eda8c925722@sha256:3d65f5025dd4a7818babb7d5ec6c639c42fa55b7b042e66f89f283ac41330bea","based_on|source_revision-7210465c-52ae-4268-b749-325e1b0cf970@sha256:55f23982fc133a5ccecf68a00e873190cca5eb7eb4b2546f420a4d6dd5734779","reports|claim-e718aae5-27a3-4cca-9e83-0eda8c925722@sha256:3d65f5025dd4a7818babb7d5ec6c639c42fa55b7b042e66f89f283ac41330bea"]
+ assessment_state: "assessed"
+ assessment_relation: "reports"
+ assessor: "Research vault curator"
+ assessed_at: "2026-10-26T21:01:10Z"
+ locator: "Research/Sources/Diebold Mariano 1995.md; Summary and use, Caveats, Loss-differential interpretation."
+ review_depth: "excerpt"
+ evidence_grade: "5"
+ rubric_version: "Source grading 1-10, claim-specific application for this record"
+ rationale: "Grade 5 applies to the bounded claim that the secondary note contains this methodological characterization. Its listed sections explicitly describe expected loss differentials, dependence handling, and selection/trading-utility caveats. A stronger primary-evidence judgment is not warranted: no cited paper, abstract, or metadata page was inspected, and the sole local note is not independent corroboration."
+ recency: "The note cites 1994 and 1995 versions; its own publication date and prior revision history are unspecified. This migration does not verify current methodological applicability."
+ novelty: "A secondary summary of a foundational method, not a novel empirical result; novelty is separate from evidence grade."
+ evidence_dependence: "One local authored note only. Its DOI and NBER citations are unreviewed leads, not additional or independent supporting evidence."
+ ---
+ # Assessment of the note loss-differential characterization
+ 
+ The reports direction attributes the note-content characterization; it does not endorse the primary paper or infer a market edge. Grade 5 is claim-specific and is not a replacement document-wide grade.
++
++[[Sources/Diebold Mariano 1995|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/evidence_assessment-898e3dac-a8b7-46fe-8f34-c95b9cab7647.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "evidence_assessment-898e3dac-a8b7-46fe-8f34-c95b9cab7647"
+ record_type: "evidence_assessment"
+-revision_id: "sha256:a544f6e4e3d0252d1eb6fbec4bd7e9ea7fca950537c367be63641e873dcf7e06"
++revision_id: "sha256:62a8d0a7e74aa01d2be938344a2061f2ff3a445db0a22d8ff76b82f838a29c43"
+ title: "Claim-specific assessment of the secondary signal-selection warning"
+ status: "draft"
+ created_at: "2026-10-27T16:33:03Z"
+ updated_at: "2026-10-27T16:33:03Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and bibliographic locators only; no paper text, figures, or PDF reproduced."
+ scope: "Assesses only the attributed methodological characterization in the exact claim revision."
+ limitations: ["The primary paper was not reviewed and its derivations were not checked.","No independent replication or quantitative backtest evidence is present.","Preserved original Grade 2 is not inherited."]
+ assessment_state: "assessed"
+ assessment_relation: "reports"
+ assessor: "Research vault curator"
+ assessed_at: "2026-10-27T16:33:03Z"
+ locator: "Research/Sources/Novy-Marx 2015.md; Summary, Mechanism of the bias, Practical translation, and Limitations and research use."
+ review_depth: "excerpt"
+ evidence_grade: "6"
+ rubric_version: "Source grading 1-10; Research/Source grading, claim-specific secondary-synthesis application"
+ rationale: "Grade 6 reflects a secondary methodological synthesis with unverified primary provenance. The inspected sections explicitly contain the bounded warning and practical guidance, but no primary derivation, sample, or independent validation was reviewed; this prevents a stronger evidential judgment."
+ recency: "The note cites July 2015; its own revision history is unspecified. Current applicability was not evaluated."
+ novelty: "A summary of a known selection-bias concern, not a new empirical finding; novelty does not change the grade."
+ evidence_dependence: "One local secondary note only. Its citations and internal sections are not independent corroborating evidence."
+ unknowns: []
+-relations: ["assesses|claim-288c7732-821b-47b3-b04a-9e437657404e@sha256:e1f374d50ad6d01da4421f46008cebf69788cdc8de4f97830dd5a154a372f1fd","based_on|source_revision-77ab70e1-f959-4930-9761-e7c2cfc1bc95@sha256:c5405bc4e2ca13548ed931ca073ac9a6b6370aa2a08dfe0c447ab59a19d79ccc","reports|claim-288c7732-821b-47b3-b04a-9e437657404e@sha256:e1f374d50ad6d01da4421f46008cebf69788cdc8de4f97830dd5a154a372f1fd"]
++relations: ["assesses|claim-288c7732-821b-47b3-b04a-9e437657404e@sha256:2882a67fa9f8d85ffa09d9e94ed5d809256d6242cccce13aa39f3bdbb5db65a9","based_on|source_revision-77ab70e1-f959-4930-9761-e7c2cfc1bc95@sha256:7c806d2b50cda3ec0e2e5fd3d66615682736e8f86d309f44ead34388b8f919ef","reports|claim-288c7732-821b-47b3-b04a-9e437657404e@sha256:2882a67fa9f8d85ffa09d9e94ed5d809256d6242cccce13aa39f3bdbb5db65a9"]
+ ---
+ # Claim-specific assessment of the secondary signal-selection warning
+ 
+ The reports direction records attribution, not supports. Grade 6 applies only to this secondary account. No financial edge is established.
++
++[[Sources/Novy-Marx 2015|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/evidence_assessment-980624f6-6005-4ca8-8682-f04064fbdce4.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "evidence_assessment-980624f6-6005-4ca8-8682-f04064fbdce4"
+ record_type: "evidence_assessment"
+-revision_id: "sha256:c085c1bc63e2dc12fb8442ea77585e7fc31972a426e3a56f7ed198f01ea5b6d3"
++revision_id: "sha256:79c5972536baf37b49ae0a183f5c56ba71a3c1c8a250d53513238ac42a1a6c79"
+ title: "Assessment of the vault note's methodological characterization"
+ status: "draft"
+ created_at: "2026-10-25T00:00:00Z"
+ updated_at: "2026-10-25T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Assessment and paraphrase authored for the vault; no article text is reproduced."
+ scope: "Assesses whether the inspected sections of the secondary vault note contain the characterization stated in the claim."
+ limitations: ["The full article was not read, so the assessment cannot verify completeness or fidelity against the full text.", "This is not independent corroboration, a replication, or evidence for an application-specific causal effect.", "No empirical market claim is assessed."]
+ unknowns: []
+-relations: ["assesses|claim-d74194a1-ea87-4985-895d-dd92ac2dce50@sha256:6f06feb24d7622e1cdc2fedba1be94425537efd1aba22eca90346f0adc875cea", "based_on|source_revision-da74e7f1-b89b-47a5-a799-c5b5af4c197e@sha256:6e4a692d70227a9d4c5df8f253f2b90454b515898e030f8d311e9189ea23b1c4", "reports|claim-d74194a1-ea87-4985-895d-dd92ac2dce50@sha256:6f06feb24d7622e1cdc2fedba1be94425537efd1aba22eca90346f0adc875cea"]
++relations: ["assesses|claim-d74194a1-ea87-4985-895d-dd92ac2dce50@sha256:c824b6805e273a0278acbb6aa8e42c28bc7d61dc509f589bd11b5d3f8dc5673f", "based_on|source_revision-da74e7f1-b89b-47a5-a799-c5b5af4c197e@sha256:a9d56290c5e1ac9e3a801c9bd836936de1fa353581a2620373fc211b90084a96", "reports|claim-d74194a1-ea87-4985-895d-dd92ac2dce50@sha256:c824b6805e273a0278acbb6aa8e42c28bc7d61dc509f589bd11b5d3f8dc5673f"]
+ assessment_state: "assessed"
+ assessment_relation: "reports"
+ assessor: "Research vault curator"
+ assessed_at: "2026-10-25T00:00:00Z"
+ locator: "Research/Sources/Athey Imbens 2017.md, sections Summary, Research use and caveat, and How to use this review."
+ review_depth: "excerpt"
+ evidence_grade: "5"
+ rubric_version: "Source grading 1-10, claim-specific application for this record"
+ rationale: "The inspected vault-note sections explicitly contain the summarized methodological topics and caution, so they warrant Grade 5 for the bounded claim that this secondary note makes that characterization. The grade is not an assessment of the underlying paper: no arXiv page, abstract, PDF, or article excerpt was inspected. The single local note is the sole evidence and is not independent corroboration."
+ recency: "The note cites a work described as a 2017 review; the note's own publication date and revision history are unspecified, so its currentness is not established."
+ novelty: "The note provides a broad secondary summary, not a novel empirical result; novelty is separate from evidence strength."
+ evidence_dependence: "One authored vault note only; the cited arXiv paper is an unreviewed lead and was not counted as evidence."
+ ---
+ # Claim-specific judgment of note content
+ 
+ The `reports` relation states that the inspected secondary note contains the characterization; it does not verify the characterization against the paper. Grade 5 is scoped to this note-content claim, not to the paper, a causal design, or any market application.
++
++[[Sources/Athey Imbens 2017|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/evidence_assessment-d58f678f-195b-4a70-ad67-55433e66ffde.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "evidence_assessment-d58f678f-195b-4a70-ad67-55433e66ffde"
+ record_type: "evidence_assessment"
+-revision_id: "sha256:70b1a48267380b5307fcbaec72800bc3b1c80885116ffc07920cc6332a1b5c69"
++revision_id: "sha256:71216ae0df13d55088f59834cdd397c7eca409b5804c06a18f2abadb3ffa99ac"
+ title: "Assessment of the local forecasting-workflow guidance"
+ status: "draft"
+ created_at: "2026-10-30T16:30:00Z"
+ updated_at: "2026-10-30T16:30:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored bibliographic metadata and paraphrase only; no textbook text, figures, exercises, data, or full-text assets reproduced. Online availability is not a redistribution license."
+ scope: "Reports the exact claim about local-note guidance, using only the reviewed local-note excerpt."
+ limitations: ["No textbook chapter or full text was reviewed and no replication was performed.","The preserved original Grade 2 is not inherited; this assessment has a different evidence scope.","No financial-alpha, empirical performance, or current applicability conclusion follows."]
+ unknowns: []
+-relations: ["assesses|claim-097f387d-2ea3-4157-838b-932288730cfb@sha256:7ec1c5fc49eb445ca344dc6630d27c38d900e4a7c698067eefb1626ee5833cf0","based_on|source_revision-50dbd598-59ab-4269-baac-36231b3282c7@sha256:3c7d5fa15b8ff29c2f8c62ab76a9fd7164679cd53f3ac0425fc968e0497764c5","reports|claim-097f387d-2ea3-4157-838b-932288730cfb@sha256:7ec1c5fc49eb445ca344dc6630d27c38d900e4a7c698067eefb1626ee5833cf0"]
++relations: ["assesses|claim-097f387d-2ea3-4157-838b-932288730cfb@sha256:b797e17ec5cfe99377637409c2768952d6bfb4cc37976234af1d2f0fe0d0d6ee","based_on|source_revision-50dbd598-59ab-4269-baac-36231b3282c7@sha256:4c1f4ee53af25fa3e8c0d54221671e62a981c55e0d3b17145a2e7af8759c6bc6","reports|claim-097f387d-2ea3-4157-838b-932288730cfb@sha256:b797e17ec5cfe99377637409c2768952d6bfb4cc37976234af1d2f0fe0d0d6ee"]
+ assessment_state: "assessed"
+ assessment_relation: "reports"
+ assessor: "Research vault curator"
+ assessed_at: "2026-10-30T16:30:00Z"
+ locator: "Research/Sources/Forecasting Principles and Practice.md; Finance adaptations, with Bibliography and Why it is useful as context."
+ review_depth: "excerpt"
+ evidence_grade: "6"
+ rubric_version: "Source grading 1-10; Research/Source grading.md, claim-specific secondary-synthesis application."
+ rationale: "Grade 6 applies to a secondary methodological synthesis: the reviewed local note explicitly gives the bounded guidance, but its textbook provenance and empirical implications were not independently checked, preventing a stronger evidential judgment."
+ recency: "The note records access on 2026-10-18 and describes a continuously updated third edition; this migration reviewed only the local note on 2026-10-30, not current online content."
+ novelty: "The local note calls the general forecasting text widely used and low novelty; novelty does not change the evidence grade."
+ evidence_dependence: "One local secondary note only. Bibliography, workflow summary, and finance adaptations are parts of the same account, not independent corroboration."
+ ---
+ # Assessment of the local forecasting-workflow guidance
+ 
+ The reports relation preserves attribution, not endorsement through supports. Grade 6 concerns the local guidance claim alone, not the textbook as a whole or financial returns.
++
++[[Sources/Forecasting Principles and Practice|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/evidence_assessment-d6e776ec-61df-44a1-9e5e-09a8fbd22f69.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "evidence_assessment-d6e776ec-61df-44a1-9e5e-09a8fbd22f69"
+ record_type: "evidence_assessment"
+-revision_id: "sha256:e4bce8fba9947c7765e552d097b1da6c343eb4f1e092cc82025d94b15a064811"
++revision_id: "sha256:bdd3f32ae552e4955b33977755f9e4cb1348ae4cf818d3097f0412a84f2a4c08"
+ title: "Assessment of the note factor-search characterization"
+ status: "draft"
+ created_at: "2026-10-27T07:27:21Z"
+ updated_at: "2026-10-27T07:27:21Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and local-note locator only; no article text, figures, or PDF reproduced."
+ scope: "Judges only whether the inspected secondary note contains the bounded characterization in the exact claim revision."
+ limitations: ["No primary-source full-text verification, independent replication, or empirical market validation occurred.","The original Grade 2 prose remains intact but is not inherited by this secondary-note assessment.","No universal threshold, net strategy performance, or market alpha is assessed."]
+ unknowns: []
+-relations: ["assesses|claim-49ec75af-a965-48f8-b735-664b583981b2@sha256:59e9f8488c90ad8119d68348b9d0402ff6d113c31a642205cfd6bfe558241872","based_on|source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3@sha256:3be17c627202cb03c1bdef0adddb927ccb4c2fe4650b6f1ea82f71a110b20761","reports|claim-49ec75af-a965-48f8-b735-664b583981b2@sha256:59e9f8488c90ad8119d68348b9d0402ff6d113c31a642205cfd6bfe558241872"]
++relations: ["assesses|claim-49ec75af-a965-48f8-b735-664b583981b2@sha256:146ebde921d16fa7ec111ed388578d6ac85c9ba2d63edc015673e15e19f20113","based_on|source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3@sha256:ed62f857f985ceb17253f45a1dfacaf42c9f2352a4beab5098ec9542ab146aca","reports|claim-49ec75af-a965-48f8-b735-664b583981b2@sha256:146ebde921d16fa7ec111ed388578d6ac85c9ba2d63edc015673e15e19f20113"]
+ assessment_state: "assessed"
+ assessment_relation: "reports"
+ assessor: "Research vault curator"
+ assessed_at: "2026-10-27T07:27:21Z"
+ locator: "Research/Sources/Harvey Liu Zhu 2016.md; Assessment, Summary, Limitations and research use, Reading the result carefully, Practical translation."
+ review_depth: "excerpt"
+ evidence_grade: "5"
+ rubric_version: "Source grading 1-10, claim-specific application for this record"
+ rationale: "Grade 5 applies only to the bounded claim that the secondary note contains this characterization. The inspected sections explicitly describe factor mining, dependence and missing observations, higher discovery hurdles, and limits on transplanting a headline cutoff. A stronger primary-evidence judgment is unwarranted because no cited metadata page, abstract, paper excerpt, or full text was inspected. This is not a regrading of the underlying publication."
+ recency: "The note describes 2014 and 2016 versions; its own publication date and prior revision history are unspecified. Current factor counts, numerical hurdles, and applicability are unverified."
+ novelty: "A secondary summary of an historically influential methods argument, not a new empirical result; novelty is separate from evidence strength."
+ evidence_dependence: "One authored local note only; its DOI and NBER references are unreviewed leads, not additional evidence or independent corroboration."
+ ---
+ # Claim-specific note-content assessment
+ 
+ The reports direction attributes the characterization to the inspected secondary note. Grade 5 is scoped to that note-content claim, not to the publication as a whole, an application-specific significance rule, or a market edge.
++
++[[Sources/Harvey Liu Zhu 2016|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/evidence_assessment-fd8b01bf-9272-4e6e-b175-b8e8799da945.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "evidence_assessment-fd8b01bf-9272-4e6e-b175-b8e8799da945"
+ record_type: "evidence_assessment"
+-revision_id: "sha256:0d3b132e53f17075021a62d5cee95d1a63470214cc3dc73b4f9c1c2053e76ea9"
++revision_id: "sha256:9f019e783d59ad428b2834988313c4b23606b7cd296e1e914d93316edd7530d6"
+ title: "Secondary-note assessment of the VIX product distinction"
+ status: "draft"
+ created_at: "2026-10-29T00:00:00Z"
+ updated_at: "2026-10-29T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored bibliographic description and paraphrase only; no Cboe text, CSV rows, or PDF reproduced. No rights to Cboe data or redistribution are asserted."
+ scope: "Only the exact attributed characterization in the pinned claim; no broader product, licensing or performance claim."
+ limitations: ["Secondary synthesis was reviewed; primary documentation was not independently checked.","The original note historical grades remain prose and are not evidence of net strategy returns."]
+ unknowns: []
+-relations: ["assesses|claim-31e5c9ff-2138-46eb-adc3-bb4ee080f8b1@sha256:056874bb8797aee5e60b9f274755d67f5d73677798bdd50557eca4074f7f28ff","based_on|source_revision-39f649c4-b9b1-4393-aee1-cccfb4c0a021@sha256:2ad2a2303b9f71d71ac62b50901a177c52de7ccb04a849c6150bbec60a380c47","reports|claim-31e5c9ff-2138-46eb-adc3-bb4ee080f8b1@sha256:056874bb8797aee5e60b9f274755d67f5d73677798bdd50557eca4074f7f28ff"]
++relations: ["assesses|claim-31e5c9ff-2138-46eb-adc3-bb4ee080f8b1@sha256:60f7074dd567aff1bdae31a88cb8c623e956eee78b73a4e6b2c2ff5967106b40","based_on|source_revision-39f649c4-b9b1-4393-aee1-cccfb4c0a021@sha256:90e968607665bdd546b8523a03355d0e4e88eb04e8a9f3c24c3debcf74f9e022","reports|claim-31e5c9ff-2138-46eb-adc3-bb4ee080f8b1@sha256:60f7074dd567aff1bdae31a88cb8c623e956eee78b73a4e6b2c2ff5967106b40"]
+ assessment_state: "assessed"
+ assessment_relation: "reports"
+ assessor: "Research vault curator (LLM-assisted migration)"
+ assessed_at: "2026-10-29T00:00:00Z"
+ locator: "Research/Sources/Cboe VIX methodology and data.md; Assessment Claim(s) evaluated, Methods / data, Main findings, Limitations / caveats; Research use"
+ review_depth: "full_text"
+ evidence_grade: "6"
+ rubric_version: "Research/Research/Source grading.md; Grade 6 secondary synthesis policy, reviewed 2026-10-29"
+ rationale: "Grade 6 applies to the local secondary synthesis reporting the bounded product distinction. No stronger primary-source grade is warranted without independently reviewing the underlying documentation; reports attributes rather than endorses."
+ recency: "The note records 2026-10-18 web inspection; current Cboe contents and institutional details were not reverified on 2026-10-29."
+ novelty: "The note describes methodology as low novelty; novelty is not evidence strength and was not independently assessed."
+ evidence_dependence: "One local synthesis and its linked underlying Cboe material constitute a single attribution chain, not independent corroboration."
+ ---
+ # Secondary-note assessment of the VIX product distinction
+ 
+ Full_text here means the local note only. This reports assessment neither upgrades the note's original grades nor verifies a methodology document, license, empirical forecast, replication or tradable return.
++
++[[Sources/Cboe VIX methodology and data|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source-19c8905b-355f-42c6-ab91-046023cc4fdb.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source-19c8905b-355f-42c6-ab91-046023cc4fdb"
+ record_type: "source"
+-revision_id: "sha256:f2486486f2c67d177f4cf0812636071234beecde1f3817a4d02031eda5eac8f5"
++revision_id: "sha256:f97aad76a70cb5bc8840a3359d0704bedcfa5f27215557075da2eed3a9365c25"
+ title: "Davis, Fuenzalida, and Taylor natural-rate puzzle as represented in the local note"
+ status: "draft"
+ created_at: "2026-10-30T00:00:00Z"
+ updated_at: "2026-10-30T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored summary and bibliography only; no working-paper text, figures, or PDF reproduced."
+ scope: "Bibliographic identity represented by Research/Sources/Davis Fuenzalida Taylor 2019.md; not a claim that the cited NBER page, working paper, or January 2021 revision was directly reviewed."
+ limitations: ["The DOI and NBER links are unreviewed bibliographic leads.","This identity has no document-wide evidence grade and establishes no market predictability, strategy performance, or tradable edge."]
+ unknowns: []
+ relations: []
+ authors: ["Josh Davis","Cristian Fuenzalida","Alan M. Taylor"]
+ source_kind: "NBER working paper as described by the local secondary note"
+ original_locator: "Research/Sources/Davis Fuenzalida Taylor 2019.md; bibliography cites https://doi.org/10.3386/w26560 and https://www.nber.org/papers/w26560"
+ publication_info: "The local note reports NBER Working Paper 26560, December 2019, revised January 2021. These version details and links were not independently checked in this migration."
+ ---
+ # Bibliographic source identity
+ 
+ The identified work is the subject of the local note, which is the only material reviewed here. The NBER page and working-paper versions remain unreviewed leads. The reviewed local-note revision is [[Records/Sources/source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a]].
++
++[[Sources/Davis Fuenzalida Taylor 2019|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source-2cf17971-6e2f-4840-a19f-4237f50bb42c.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source-2cf17971-6e2f-4840-a19f-4237f50bb42c"
+ record_type: "source"
+-revision_id: "sha256:52094a665dd6331b81bdd89f1e7b7d2f3d1f17a686fe3417b2ff9e5e4fa749d2"
++revision_id: "sha256:5236a293bcf3725d596e851373bda29730fd2811900a872f27db6bba19a98019"
+ title: "Cboe VIX methodology and data: secondary vault-note identity"
+ status: "draft"
+ created_at: "2026-10-29T00:00:00Z"
+ updated_at: "2026-10-29T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored bibliographic description and paraphrase only; no Cboe text, CSV rows, or PDF reproduced. No rights to Cboe data or redistribution are asserted."
+ scope: "Bibliographic identity of the local Cboe VIX methodology and data note, which summarizes linked Cboe documentation."
+ limitations: ["This identifies a secondary vault synthesis, not a reviewed primary methodology document.","Historical Grade 2 and Grade 5 prose in the note is not transferred to this source identity."]
+ unknowns: []
+ relations: []
+ authors: ["Research vault curator (secondary synthesis)","Cboe Global Markets (underlying documentation, as attributed by the note)"]
+ source_kind: "Secondary vault note summarizing official exchange methodology, product and data documentation"
+ original_locator: "Research/Sources/Cboe VIX methodology and data.md; underlying overview locator as cited: https://www.cboe.com/tradable-products/vix/"
+ publication_info: "Local note reports web-page review on 2026-10-18; underlying editions and present page contents were not independently checked during this migration."
+ ---
+ # Cboe VIX methodology and data: secondary vault-note identity
+ 
+ The available reviewed version is [[ source_revision-39f649c4-b9b1-4393-aee1-cccfb4c0a021]]. This navigation is not a revision dependency or document-wide evidence grade.
++
++[[Sources/Cboe VIX methodology and data|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source-40d58f06-c0bb-4431-9446-ce3b4cd5f088.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source-40d58f06-c0bb-4431-9446-ce3b4cd5f088"
+ record_type: "source"
+-revision_id: "sha256:f0ab4fe0ca6354fa403c9ae8185cc6847fcc086a3e1cd9bf9b66edb2c42b6c49"
++revision_id: "sha256:4b0ed37bc6f5a8c71f427f3572026b6c88cb44de90228f365d54b465c709b25b"
+ title: "Fisman, Hamao, and Wang nationalism and economic exchange study as represented in the local note"
+ status: "draft"
+ created_at: "2026-10-30T00:00:00Z"
+ updated_at: "2026-10-30T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored summary and bibliography only; no article text, figures, tables, or PDF reproduced."
+ scope: "Bibliographic identity represented by Research/Sources/Fisman Hamao Wang 2014.md; not a claim that the cited journal article or NBER paper was directly reviewed."
+ limitations: ["The DOI and NBER links are unreviewed bibliographic leads.","This identity has no document-wide evidence grade and establishes no causal effect, predictable return, or net trading claim."]
+ unknowns: []
+ relations: []
+ authors: ["Raymond Fisman","Yasushi Hamao","Yongxiang Wang"]
+ source_kind: "Peer-reviewed journal article and cited NBER working-paper version, as described by the local secondary note"
+ original_locator: "Research/Sources/Fisman Hamao Wang 2014.md; bibliography cites https://doi.org/10.3386/w20089 and https://www.nber.org/papers/w20089"
+ publication_info: "The local note reports NBER Working Paper 20089 (May 2014) and Review of Financial Studies 27(9), 2014, pages 2626-2660. These edition details and links were not independently checked in this migration."
+ ---
+ # Bibliographic source identity
+ 
+ The identified work is the subject of the local note, which is the only material reviewed here. The journal article and NBER working paper remain unreviewed leads. The reviewed local-note revision is [[Records/Sources/source_revision-0f632faf-f200-4698-95bb-53f96038beb9]].
++
++[[Sources/Fisman Hamao Wang 2014|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source-61c4cd58-1522-479c-920b-5dc6af4b521d.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source-61c4cd58-1522-479c-920b-5dc6af4b521d"
+ record_type: "source"
+-revision_id: "sha256:4b3a619ba1e46b199d9388468d2630ba1adc38dd1174d5f48303aabae44a04e9"
++revision_id: "sha256:7c45a8d009666e3d6c913e3d3520cdfadee61598810f671def66f052a1856271"
+ title: "Diebold and Mariano vault research note"
+ status: "draft"
+ created_at: "2026-10-26T21:01:10Z"
+ updated_at: "2026-10-26T21:01:10Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and local-note locator only; no article text, figures, or PDF reproduced."
+ scope: "Bibliographic identity of the secondary authored note Research/Sources/Diebold Mariano 1995.md."
+ limitations: ["This identity has no document-wide evidence grade.","The cited NBER paper and journal publication are unreviewed bibliographic leads."]
+ unknowns: []
+ relations: []
+ authors: ["Quant research vault; individual note authorship unspecified"]
+ source_kind: "Secondary authored research note"
+ original_locator: "Research/Sources/Diebold Mariano 1995.md"
+ publication_info: "Local note publication date and prior revision history unspecified. The note cites Francis X. Diebold and Roberto S. Mariano, NBER Technical Working Paper 0169 (November 1994), DOI 10.3386/t0169, and a 1995 Journal of Business & Economic Statistics publication, volume 13, pages 253-265. These are retained as the note's unverified bibliographic leads, not newly checked publication metadata."
+ ---
+ # Diebold and Mariano vault research note
+ 
+ This source is the local secondary note actually inspected. Its NBER and DOI links remain leads; no external page, abstract, or paper was inspected. Available reviewed revision: [[Records/Sources/source_revision-7210465c-52ae-4268-b749-325e1b0cf970]].
++
++[[Sources/Diebold Mariano 1995|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source-84eafa40-5e11-497c-9e05-d1c650c282d3.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source-84eafa40-5e11-497c-9e05-d1c650c282d3"
+ record_type: "source"
+-revision_id: "sha256:a99a72a002e708840456738051545fb28180d0a7788aae2e2c0fdfd6dc5ac8a6"
++revision_id: "sha256:cf84af6d18c37640b91f2abe03948d4af02f453c83c4cad920eb4c61f269a906"
+ title: "Carr and López de Prado 2014 secondary vault note"
+ status: "draft"
+ created_at: "2026-10-28T00:00:00Z"
+ updated_at: "2026-10-28T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and bibliographic locators only; no paper text, figures, data, or PDF reproduced."
+ scope: "Identity of the local secondary note Research/Sources/Carr Lopez de Prado 2014.md, not a claim of primary-paper review."
+ limitations: ["No document-wide evidence grade is assigned.","The arXiv metadata page, abstract, PDF, derivations, numerical evidence, data, and code were not reviewed."]
+ unknowns: []
+ relations: []
+ authors: ["Research vault curator (secondary note); Peter P. Carr and Marcos López de Prado (cited work)"]
+ source_kind: "Secondary vault research synthesis with bibliographic leads"
+ original_locator: "Research/Sources/Carr Lopez de Prado 2014.md; cited arXiv https://arxiv.org/abs/1408.1159 and PDF are unreviewed primary leads."
+ publication_info: "The local note cites an arXiv working paper submitted August 2014 and revised September 2014. The local note's authorship history and original publication date are unspecified."
+ ---
+ # Carr and López de Prado 2014 secondary vault note
+ 
+ This identifies the secondary note. Its arXiv citations are discovery leads only.
++
++[[Sources/Carr Lopez de Prado 2014|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source-8594f1ae-2c17-4479-bd51-eae44aa7f014.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source-8594f1ae-2c17-4479-bd51-eae44aa7f014"
+ record_type: "source"
+-revision_id: "sha256:1a4d34caa5050a1345a0ceb1b71935dac679c720adee7a14df267f48933478aa"
++revision_id: "sha256:0d63f1181053acd71fe4d37d6afc899c72709e5ec9ac69fb604ae1ce45d2ccfb"
+ title: "Athey and Imbens 2017 vault research note"
+ status: "draft"
+ created_at: "2026-10-25T00:00:00Z"
+ updated_at: "2026-10-25T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Authored vault note is maintained locally; source record contains only its locator and original paraphrase."
+ scope: "Bibliographic identity for the secondary authored note Research/Sources/Athey Imbens 2017.md, which summarizes an Athey and Imbens review."
+ limitations: ["This source identity carries no document-wide evidence grade.", "The arXiv work cited in the note is an unreviewed bibliographic lead only."]
+ unknowns: []
+ relations: []
+ authors: ["Quant research vault; individual note authorship not specified"]
+ source_kind: "Secondary authored research note"
+ original_locator: "Research/Sources/Athey Imbens 2017.md"
+ publication_info: "Local vault note; its publication date and prior revision history are not specified. It cites Susan Athey and Guido W. Imbens, arXiv:1607.00699 (submitted 2016-07-03; described in the note as published as a 2017 review), solely as an unreviewed bibliographic lead. No arXiv abstract page or PDF was inspected for this record."
+ ---
+ # Athey and Imbens 2017 vault research note
+ 
+ This source identity represents the secondary vault note that was actually reviewed. The original paper remains only a locator/lead cited by that note; it is not the reviewed source for this record.
++
++[[Sources/Athey Imbens 2017|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source-a832409e-d076-4e76-b571-ad2db3367182.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source-a832409e-d076-4e76-b571-ad2db3367182"
+ record_type: "source"
+-revision_id: "sha256:fb728aefd23eda5e524217a27802ec8382e1de34c9c2610623860fd9f935a482"
++revision_id: "sha256:f4c560850bd51f4932a8958e1295379a9eb049486fecff7528258ed8d807aa09"
+ title: "Novy-Marx 2015 secondary vault note"
+ status: "draft"
+ created_at: "2026-10-27T16:33:03Z"
+ updated_at: "2026-10-27T16:33:03Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and bibliographic locators only; no paper text, figures, or PDF reproduced."
+ scope: "Identity of the local secondary note Research/Sources/Novy-Marx 2015.md, not a claim of primary-paper review."
+ limitations: ["No document-wide grade is assigned.","The primary NBER working paper and its abstract were not reviewed."]
+ authors: ["Research vault curator (secondary note); Robert Novy-Marx (cited work)"]
+ source_kind: "Secondary vault research synthesis with bibliographic leads"
+ original_locator: "Research/Sources/Novy-Marx 2015.md; cited DOI https://doi.org/10.3386/w21329 and https://www.nber.org/papers/w21329 are unreviewed primary leads."
+ publication_info: "The local note cites NBER Working Paper 21329, July 2015. Its own authorship history and original publication date are unspecified."
+ unknowns: []
+ relations: []
+ ---
+ # Novy-Marx 2015 secondary vault note
+ 
+ This identifies the secondary note. Its primary-paper citations are discovery leads only.
++
++[[Sources/Novy-Marx 2015|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source-c360f52e-c026-4934-89e6-43f1eda19459.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source-c360f52e-c026-4934-89e6-43f1eda19459"
+ record_type: "source"
+-revision_id: "sha256:bfc43c5ba4a8e09ecdcdf3f951e4cf3a198e68560eb24605c92c18e9136aecd2"
++revision_id: "sha256:7c17e0ae1877aa596fc139b48657204f933c76fa8253d886a75f6a9e0c4f62db"
+ title: "Moreira and Muir volatility-managed portfolios as represented in the local note"
+ status: "draft"
+ created_at: "2026-10-29T00:00:00Z"
+ updated_at: "2026-10-29T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored summary and bibliography only; no article text, figures, or PDF reproduced."
+ scope: "Bibliographic identity represented by Research/Sources/Moreira Muir 2017.md; not a claim that the cited journal article or NBER paper was directly reviewed."
+ limitations: ["The DOI and NBER links are unreviewed bibliographic leads.","This identity has no document-wide evidence grade and establishes no market predictability or net performance claim."]
+ unknowns: []
+ relations: []
+ authors: ["Alan Moreira","Tyler Muir"]
+ source_kind: "Peer-reviewed journal article and cited NBER working-paper version, as described by the local secondary note"
+ original_locator: "Research/Sources/Moreira Muir 2017.md; bibliography cites https://doi.org/10.1111/jofi.12513 and https://www.nber.org/papers/w22208"
+ publication_info: "The local note reports NBER Working Paper 22208 (April 2016; revised June 2016) and Journal of Finance 72(4), 2017, 1611-1644. These edition details and links were not independently checked in this migration."
+ ---
+ # Bibliographic source identity
+ 
+ The identified work is the subject of the local note, which is the only material reviewed here. The journal article and NBER working paper remain unreviewed leads. The reviewed local-note revision is [[Records/Sources/source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c]].
++
++[[Sources/Moreira Muir 2017|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source-dd790fac-6a8a-4d5d-9bdd-134a68e2c5fc.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source-dd790fac-6a8a-4d5d-9bdd-134a68e2c5fc"
+ record_type: "source"
+-revision_id: "sha256:2f3fd225d9b0a56777e226217c84021760ebcd98481f6777aff56205ee09e6a5"
++revision_id: "sha256:addc773a30e6c62e08a3bad3acbf6b42973f1d0d661889969524c894c1448ea0"
+ title: "Harvey, Liu, and Zhu 2016 vault research note"
+ status: "draft"
+ created_at: "2026-10-27T07:27:21Z"
+ updated_at: "2026-10-27T07:27:21Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and local-note locator only; no article text, figures, or PDF reproduced."
+ scope: "Bibliographic identity of the secondary authored note Research/Sources/Harvey Liu Zhu 2016.md, not a directly reviewed identity of the cited paper."
+ limitations: ["This identity carries no document-wide evidence grade.","DOI and NBER references are preserved as unreviewed bibliographic leads only."]
+ unknowns: []
+ relations: []
+ authors: ["Quant research vault; individual note authorship not specified"]
+ source_kind: "Secondary authored research note"
+ original_locator: "Research/Sources/Harvey Liu Zhu 2016.md"
+ publication_info: "Local note publication date and prior revision history are unspecified. Its bibliography attributes . . . and the Cross-Section of Expected Returns to Campbell R. Harvey, Yan Liu, and Heqing Zhu; describes an October 2014 NBER Working Paper 20592 and Review of Financial Studies 29(1), 2016, pp. 5-68; and cites DOI 10.1093/rfs/hhv059 and https://www.nber.org/papers/w20592. These are note-reported leads, not externally checked editions."
+ ---
+ # Harvey, Liu, and Zhu vault-note identity
+ 
+ The reviewed source is the secondary local note. The journal paper and NBER working paper remain unreviewed leads. Available reviewed local-note material is recorded in [[Records/Sources/source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3]]; this navigation link is not an evidential relation.
++
++[[Sources/Harvey Liu Zhu 2016|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source-e4c56f6f-99e9-4ff1-b979-aef5fd768098.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source-e4c56f6f-99e9-4ff1-b979-aef5fd768098"
+ record_type: "source"
+-revision_id: "sha256:99831ff3cc056c87ac6c62927aafddef4525f3aa3681e1397dd81c03a31a74b4"
++revision_id: "sha256:2a5662ce5bb3e0116a143b8ad7a60774dc537c6cdbd3c1e6bad4f3134bea0530"
+ title: "Bacry, Mastromatteo, and Muzy 2015 vault research note"
+ status: "draft"
+ created_at: "2026-10-28T21:07:54Z"
+ updated_at: "2026-10-28T21:07:54Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Authored vault note is maintained locally; this record contains only bibliographic metadata, a locator, and original paraphrase."
+ scope: "Bibliographic identity for the secondary authored note Research/Sources/Bacry Mastromatteo Muzy 2015.md, which summarizes Hawkes-process applications in finance."
+ limitations: ["This source identity carries no document-wide evidence grade.", "The arXiv work cited in the note is an unreviewed bibliographic lead only."]
+ unknowns: []
+ relations: []
+ authors: ["Quant research vault; individual note authorship not specified"]
+ source_kind: "Secondary authored research note"
+ original_locator: "Research/Sources/Bacry Mastromatteo Muzy 2015.md"
+ publication_info: "Local vault note; its publication date and prior revision history are not specified. It cites Emmanuel Bacry, Iacopo Mastromatteo, and Jean-François Muzy, arXiv:1502.04592, described in the note as submitted February 2015 and revised May 2015, solely as an unreviewed bibliographic lead. No arXiv metadata page, abstract, PDF, or article text was inspected for this record."
+ ---
+ # Bacry, Mastromatteo, and Muzy 2015 vault research note
+ 
+ This source identity represents the secondary vault note that was actually reviewed. The cited paper remains a locator and research lead; it is not the reviewed source for this record.
++
++[[Sources/Bacry Mastromatteo Muzy 2015|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source_revision-0f632faf-f200-4698-95bb-53f96038beb9.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source_revision-0f632faf-f200-4698-95bb-53f96038beb9"
+ record_type: "source_revision"
+-revision_id: "sha256:9a902ae6e4d3b1ec94ab3b1fd809ec589ca8a61221096b39d3b1b48a97176cf5"
++revision_id: "sha256:d5d3b16f65cdc0fb5a9077d17d4a5ddd7a83b42fc9b53400630f8657931a68fc"
+ title: "Full local-note revision on shocks to Sino-Japanese relations and firm exposure"
+ status: "draft"
+ created_at: "2026-10-30T00:00:00Z"
+ updated_at: "2026-10-30T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and local-note locator only; no article text, figures, tables, or PDF reproduced."
+ scope: "Complete locally available secondary Markdown note Research/Sources/Fisman Hamao Wang 2014.md, including its typed-record navigation appendix; not the cited journal article or working paper."
+ limitations: ["No DOI page, NBER page, abstract, article excerpt, journal text, or working-paper PDF was inspected.","The local note is not independent corroboration, replication, or verification of fidelity to the cited paper.","The original publication details are preserved as note-reported, not externally verified."]
+ unknowns: ["asset_reference|not_applicable|Only the authored local Markdown note is reviewed; no separate article asset is retained."]
+-relations: ["version_of|source-40d58f06-c0bb-4431-9446-ce3b4cd5f088@sha256:f0ab4fe0ca6354fa403c9ae8185cc6847fcc086a3e1cd9bf9b66edb2c42b6c49"]
++relations: ["version_of|source-40d58f06-c0bb-4431-9446-ce3b4cd5f088@sha256:4b0ed37bc6f5a8c71f427f3572026b6c88cb44de90228f365d54b465c709b25b"]
+ original_version: "Post-backlink local note: Research/Sources/Fisman Hamao Wang 2014.md; sha256:06b1d7888089c28a0b6df4e6e6d8f01b943e8aaf5dc6a3c9b9f188913c22cac6; SHA-256 of complete UTF-8 content with CRLF normalized to LF, 2666 bytes. This is the current inspected local note, not a historical paper edition."
+ retrieved_at: "2026-10-30T00:00:00Z"
+ locator: "Research/Sources/Fisman Hamao Wang 2014.md; complete note, especially Bibliography, Assessment, Summary, and Research use and limitations."
+ review_depth: "full_text"
+ asset_reference: "not_applicable"
+ access_limitations: ["Full-text depth applies only to the complete local Markdown note, not the cited paper.","External publication contents, current applicability, and paper reuse rights were not checked."]
+ ---
+ # Reviewed local-note revision
+ 
+ The complete authored note was inspected. Its summary reports cross-sectional stock-price responses around two political-relation shocks and meaningful identification and implementation cautions; this record does not assert that the underlying paper was independently read, replicated, or verified.
++
++[[Sources/Fisman Hamao Wang 2014|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source_revision-39f649c4-b9b1-4393-aee1-cccfb4c0a021.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source_revision-39f649c4-b9b1-4393-aee1-cccfb4c0a021"
+ record_type: "source_revision"
+-revision_id: "sha256:2ad2a2303b9f71d71ac62b50901a177c52de7ccb04a849c6150bbec60a380c47"
++revision_id: "sha256:90e968607665bdd546b8523a03355d0e4e88eb04e8a9f3c24c3debcf74f9e022"
+ title: "Reviewed Cboe VIX secondary-note version"
+ status: "draft"
+ created_at: "2026-10-29T00:00:00Z"
+ updated_at: "2026-10-29T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored bibliographic description and paraphrase only; no Cboe text, CSV rows, or PDF reproduced. No rights to Cboe data or redistribution are asserted."
+ scope: "Bibliography, Assessment and Research use sections of the local note; appended navigation is administrative only."
+ limitations: ["No public page, full methodology document, contract specification, or historical CSV independently reviewed.","The note-reported 2026-10-18 inspection is historical provenance, not this migration retrieval time."]
+ unknowns: []
+-relations: ["version_of|source-2cf17971-6e2f-4840-a19f-4237f50bb42c@sha256:52094a665dd6331b81bdd89f1e7b7d2f3d1f17a686fe3417b2ff9e5e4fa749d2"]
++relations: ["version_of|source-2cf17971-6e2f-4840-a19f-4237f50bb42c@sha256:5236a293bcf3725d596e851373bda29730fd2811900a872f27db6bba19a98019"]
+ original_version: "Local authored note after four migration backlinks; LF-normalized UTF-8 SHA256 3d463e7c775033b2182d8f3f2d0611e96f195b46117a2d2479891565a47d4545; 4630 bytes; inspected 2026-10-29. Underlying public-document versions not independently established."
+ retrieved_at: "2026-10-29T00:00:00Z"
+ locator: "Research/Sources/Cboe VIX methodology and data.md; Bibliography, Assessment and Research use; local-note review only"
+ review_depth: "full_text"
+ asset_reference: "Local authored note only; post-backlink LF-normalized UTF-8 sha256:3d463e7c775033b2182d8f3f2d0611e96f195b46117a2d2479891565a47d4545; bytes=4630"
+ access_limitations: ["Full-text review refers only to the local note, never the linked Cboe methodology or data.","No external asset or raw observations retained; licensing, data completeness and point-in-time fitness were not verified."]
+ ---
+ # Reviewed Cboe VIX secondary-note version
+ 
+ The original_version checksum identifies the entire post-backlink local note. Its complete pre-migration prefix remains intact. The administrative backlinks do not extend the reviewed evidence scope.
++
++[[Sources/Cboe VIX methodology and data|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source_revision-46053518-f1c7-43cc-9157-5ac55c68d5a3"
+ record_type: "source_revision"
+-revision_id: "sha256:3be17c627202cb03c1bdef0adddb927ccb4c2fe4650b6f1ea82f71a110b20761"
++revision_id: "sha256:ed62f857f985ceb17253f45a1dfacaf42c9f2352a4beab5098ec9542ab146aca"
+ title: "Reviewed Harvey, Liu, and Zhu vault-note sections"
+ status: "draft"
+ created_at: "2026-10-27T07:27:21Z"
+ updated_at: "2026-10-27T07:27:21Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and local-note locator only; no article text, figures, or PDF reproduced."
+ scope: "Inspected Bibliography, Assessment, Summary, Limitations and research use, Reading the result carefully, and Practical translation sections of the secondary note."
+ limitations: ["No DOI page, NBER page, abstract, article excerpt, journal text, or working-paper PDF was inspected.","The secondary note is neither independent corroboration nor a replication of the cited paper.","Exact primary-paper editions and prior local-note revision history are not established."]
+ unknowns: ["asset_reference|not_applicable|Only the authored local Markdown note is reviewed; no separate article asset retained."]
+-relations: ["version_of|source-dd790fac-6a8a-4d5d-9bdd-134a68e2c5fc@sha256:2f3fd225d9b0a56777e226217c84021760ebcd98481f6777aff56205ee09e6a5"]
++relations: ["version_of|source-dd790fac-6a8a-4d5d-9bdd-134a68e2c5fc@sha256:addc773a30e6c62e08a3bad3acbf6b42973f1d0d661889969524c894c1448ea0"]
+ original_version: "Current local note after typed backlinks appended: Research/Sources/Harvey Liu Zhu 2016.md; sha256:8fc5ae496d2096362a342c2216b2c1a19b798b26be9844f06fe524c2dcdec361; SHA-256 of complete UTF-8 content with CRLF normalized to LF, 3951 bytes. This identifies the current inspected note, not a historical pre-backlink snapshot."
+ retrieved_at: "2026-10-27T07:27:21Z"
+ locator: "Research/Sources/Harvey Liu Zhu 2016.md; Bibliography, Assessment, Summary, Limitations and research use, Reading the result carefully, Practical translation."
+ review_depth: "excerpt"
+ asset_reference: "not_applicable"
+ access_limitations: ["Excerpt depth refers to the listed local-note sections, not any portion of the cited paper.","External publication contents, current factor counts, exact numerical hurdles, and reuse rights were not checked."]
+ ---
+ # Reviewed secondary-note sections
+ 
+ The version digest covers the complete local note including its navigation appendix. The inspected sections provide a secondary characterization only; the primary paper was not retrieved, read, or replicated.
++
++[[Sources/Harvey Liu Zhu 2016|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source_revision-50dbd598-59ab-4269-baac-36231b3282c7.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source_revision-50dbd598-59ab-4269-baac-36231b3282c7"
+ record_type: "source_revision"
+-revision_id: "sha256:3c7d5fa15b8ff29c2f8c62ab76a9fd7164679cd53f3ac0425fc968e0497764c5"
++revision_id: "sha256:4c1f4ee53af25fa3e8c0d54221671e62a981c55e0d3b17145a2e7af8759c6bc6"
+ title: "Reviewed Forecasting: Principles and Practice local note"
+ status: "draft"
+ created_at: "2026-10-30T16:30:00Z"
+ updated_at: "2026-10-30T16:30:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored bibliographic metadata and paraphrase only; no textbook text, figures, exercises, data, or full-text assets reproduced. Online availability is not a redistribution license."
+ scope: "Bibliography, Why it is useful, Finance adaptations, and Related navigation in the local note; appended typed backlinks are navigation only."
+ limitations: ["Only the local secondary note was reviewed; no online book page, chapter, abstract, dataset, code, or primary empirical result was accessed.","The original Grade 2 for introductory instruction is preserved historical prose, not an assessment of this reviewed excerpt."]
+ unknowns: []
+ relations: ["version_of|source-09adddb9-0078-4bda-b4dc-74dfbd7c3fd0@sha256:acd4475709520914037e4dfb7c70235172b6e957c145466bf7fb4bcc498e81fe"]
+ original_version: "Local note inspected 2026-10-30; post-backlink LF-normalized file SHA-256 187b833775fba32c1d78d45c8697df6c4b39e1eedf0008ef0f5e68bb411ff15e; 1905 UTF-8 bytes. Its bibliography describes the third edition and access on 2026-10-18, not independently reviewed."
+ retrieved_at: "2026-10-30T16:30:00Z"
+ locator: "Research/Sources/Forecasting Principles and Practice.md; original Bibliography through Related line, before four appended typed-record backlinks."
+ review_depth: "excerpt"
+ asset_reference: "Reviewed LF-normalized HEAD original prefix: SHA-256 6393859957c22c238e8bf9ee8f43b9cd1bf250e4635fec9685f4f29ca687343e; 1432 UTF-8 bytes. No external textbook asset retained."
+ access_limitations: ["Local-note excerpt review is not textbook full-text review.","Free-online access described in the note does not establish licensing, redistribution rights, or permission to send textbook content to an external model."]
+ ---
+ # Reviewed Forecasting: Principles and Practice local note
+ 
+ The original-version digest identifies the local note after backlink append. The asset checksum identifies exactly the reviewed original prefix; neither digest identifies a textbook snapshot.
++
++[[Sources/Forecasting Principles and Practice|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source_revision-5258dfd2-1565-4890-ac59-5f7e153a441a"
+ record_type: "source_revision"
+-revision_id: "sha256:911651ad6679fc975894efd1b3967e68d206f7dbae3822c67070a9eaeb8c9a42"
++revision_id: "sha256:62218e28f923e58a261583930a3fb6f903e863f15ef8c77329885414f3a7ad86"
+ title: "Full local-note revision on the natural-rate puzzle"
+ status: "draft"
+ created_at: "2026-10-30T00:00:00Z"
+ updated_at: "2026-10-30T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and local-note locator only; no working-paper text, figures, or PDF reproduced."
+ scope: "Complete locally available secondary Markdown note Research/Sources/Davis Fuenzalida Taylor 2019.md, including its typed-record navigation appendix; not the cited NBER page or working paper."
+ limitations: ["No DOI page, NBER page, abstract, working-paper excerpt, or PDF was inspected.","The local note is not independent corroboration, replication, or verification of fidelity to the cited paper.","The original publication and revision details are preserved as note-reported, not externally verified."]
+ unknowns: ["asset_reference|not_applicable|Only the authored local Markdown note is reviewed; no separate working-paper asset is retained."]
+-relations: ["version_of|source-19c8905b-355f-42c6-ab91-046023cc4fdb@sha256:f2486486f2c67d177f4cf0812636071234beecde1f3817a4d02031eda5eac8f5"]
++relations: ["version_of|source-19c8905b-355f-42c6-ab91-046023cc4fdb@sha256:f97aad76a70cb5bc8840a3359d0704bedcfa5f27215557075da2eed3a9365c25"]
+ original_version: "Post-backlink local note: Research/Sources/Davis Fuenzalida Taylor 2019.md; sha256:195c79aa7538b498f1cd7b2f9c60bbebf616091f6ff3a7da3115aa0000956c96; SHA-256 of complete UTF-8 content with CRLF normalized to LF, 2370 bytes. This is the current inspected local note, not a historical working-paper edition."
+ retrieved_at: "2026-10-30T00:00:00Z"
+ locator: "Research/Sources/Davis Fuenzalida Taylor 2019.md; complete note, especially Bibliography, Assessment, Summary, and Research use and limitations."
+ review_depth: "full_text"
+ asset_reference: "not_applicable"
+ access_limitations: ["Full-text depth applies only to the complete local Markdown note, not the cited paper.","External publication contents, current applicability, and paper reuse rights were not checked."]
+ ---
+ # Reviewed local-note revision
+ 
+ The complete authored note was inspected. Its summary reports a unified macro-finance model and studied-sample strategy results while preserving model, point-in-time, cost, and replication cautions; this record does not assert that the underlying working paper was independently read, replicated, or verified.
++
++[[Sources/Davis Fuenzalida Taylor 2019|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source_revision-7125f5ab-e5a8-451b-94bd-8d4afaf9c4e6.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source_revision-7125f5ab-e5a8-451b-94bd-8d4afaf9c4e6"
+ record_type: "source_revision"
+-revision_id: "sha256:7f7c0de2f7ed12e152e1b38b18772d612a0b671ef5df3dc37ee21aaef3d6a978"
++revision_id: "sha256:53317ac0b7e0688392a1ba11532ece8694e2345be7c1cb633f1784aa83ab58ed"
+ title: "Reviewed Carr and López de Prado secondary-note excerpt"
+ status: "draft"
+ created_at: "2026-10-28T00:00:00Z"
+ updated_at: "2026-10-28T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and bibliographic locators only; no paper text, figures, data, or PDF reproduced."
+ scope: "Bibliography, Assessment, Summary, Limitations and research use, and Connected notes sections of the local note."
+ limitations: ["Excerpt-level review of secondary text only, not review of the cited paper.","Original note Grade 3 remains historical prose, not the grade for this reviewed evidence."]
+ unknowns: []
+-relations: ["version_of|source-84eafa40-5e11-497c-9e05-d1c650c282d3@sha256:a99a72a002e708840456738051545fb28180d0a7788aae2e2c0fdfd6dc5ac8a6"]
++relations: ["version_of|source-84eafa40-5e11-497c-9e05-d1c650c282d3@sha256:cf84af6d18c37640b91f2abe03948d4af02f453c83c4cad920eb4c61f269a906"]
+ original_version: "Pre-migration local note inspected on 2026-10-28; cited arXiv September 2014 revision only as described by the note."
+ retrieved_at: "2026-10-28T00:00:00Z"
+ locator: "Research/Sources/Carr Lopez de Prado 2014.md; Bibliography through Connected notes, before appended typed-record backlinks."
+ review_depth: "excerpt"
+ asset_reference: "No external asset retained. LF-normalized pre-append local-note SHA256: 131bc45394be7fa42f5e4cca1639f0d5ca3855820a8f636e7a43a16b16511181"
+ access_limitations: ["Only the secondary vault note was inspected; no arXiv metadata page, abstract, PDF, derivation, numerical evidence, data, or code was accessed.","The local-note checksum identifies the inspected prefix, not the cited paper or a full-text snapshot."]
+ ---
+ # Reviewed Carr and López de Prado secondary-note excerpt
+ 
+ The checksum records the LF-normalized original note before backlinks. No primary-source review or permission to reproduce the paper is implied.
++
++[[Sources/Carr Lopez de Prado 2014|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source_revision-7210465c-52ae-4268-b749-325e1b0cf970.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source_revision-7210465c-52ae-4268-b749-325e1b0cf970"
+ record_type: "source_revision"
+-revision_id: "sha256:c71b3abb29258312ba6681812a2c45c7604c5316f4d125140df1bb08b9a38a81"
++revision_id: "sha256:55f23982fc133a5ccecf68a00e873190cca5eb7eb4b2546f420a4d6dd5734779"
+ title: "Reviewed Diebold and Mariano vault-note sections"
+ status: "draft"
+ created_at: "2026-10-26T21:01:10Z"
+ updated_at: "2026-10-26T21:01:10Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and local-note locator only; no article text, figures, or PDF reproduced."
+ scope: "Inspected Bibliography, Assessment, Summary and use, Caveats, and Loss-differential interpretation sections of the secondary note."
+ limitations: ["No NBER page, abstract, article excerpt, PDF, or journal publication was inspected.","The note is not independent corroboration or a replication of the cited work.","The cited paper version and prior local-note revision history are not established."]
+ unknowns: ["asset_reference|not_applicable|Only the authored local Markdown note is reviewed; no separate article asset retained."]
+-relations: ["version_of|source-61c4cd58-1522-479c-920b-5dc6af4b521d@sha256:4b3a619ba1e46b199d9388468d2630ba1adc38dd1174d5f48303aabae44a04e9"]
++relations: ["version_of|source-61c4cd58-1522-479c-920b-5dc6af4b521d@sha256:7c45a8d009666e3d6c913e3d3520cdfadee61598810f671def66f052a1856271"]
+ original_version: "Current local note after typed backlinks appended: Research/Sources/Diebold Mariano 1995.md; sha256:19e4518a32a6b308dc57f7fdc341fb450ab388caf9aa2828e0b5d7f842568e3e; SHA-256 of complete UTF-8 content with CRLF normalized to LF, 2848 bytes. This identifies the current inspected note, not a historical pre-backlink snapshot."
+ retrieved_at: "2026-10-26T21:01:10Z"
+ locator: "Research/Sources/Diebold Mariano 1995.md; Bibliography, Assessment, Summary and use, Caveats, Loss-differential interpretation."
+ review_depth: "excerpt"
+ asset_reference: "not_applicable"
+ access_limitations: ["Excerpt depth refers to listed sections of the local note, not the cited paper.","External rights and paper contents were not checked; no licensed article content is retained."]
+ ---
+ # Reviewed Diebold and Mariano vault-note sections
+ 
+ The exact version locator identifies the authored note, including its navigation appendix. The methodological characterization is extracted from the listed sections only. No primary-source review is implied.
++
++[[Sources/Diebold Mariano 1995|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source_revision-77ab70e1-f959-4930-9761-e7c2cfc1bc95.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source_revision-77ab70e1-f959-4930-9761-e7c2cfc1bc95"
+ record_type: "source_revision"
+-revision_id: "sha256:c5405bc4e2ca13548ed931ca073ac9a6b6370aa2a08dfe0c447ab59a19d79ccc"
++revision_id: "sha256:7c806d2b50cda3ec0e2e5fd3d66615682736e8f86d309f44ead34388b8f919ef"
+ title: "Reviewed Novy-Marx secondary-note excerpt"
+ status: "draft"
+ created_at: "2026-10-27T16:33:03Z"
+ updated_at: "2026-10-27T16:33:03Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and bibliographic locators only; no paper text, figures, or PDF reproduced."
+ scope: "Bibliography, Assessment, Summary, Limitations and research use, Mechanism of the bias, and Practical translation sections of the local note."
+ limitations: ["Excerpt-level review of secondary text only, not review of the primary work.","Original note Grade 2 remains historical prose, not the grade for this reviewed evidence."]
+ original_version: "Pre-migration local note inspected on 2026-10-27; original NBER July 2015 version only as cited by the note."
+ retrieved_at: "2026-10-27T16:33:03Z"
+ locator: "Research/Sources/Novy-Marx 2015.md; Bibliography through Practical translation, before appended typed-record navigation."
+ review_depth: "excerpt"
+ asset_reference: "No external asset retained. LF-normalized pre-append local-note SHA256: 3f57bfdcf8450dc2e91111b5dc1fe277dd30ce85f9bbc5362eca6bd453bd5251"
+ access_limitations: ["Only the secondary vault note was inspected; no primary page, abstract, PDF, derivation, data, or code was accessed.","The local excerpt checksum identifies the inspected prefix, not the cited paper or a full-text snapshot."]
+ unknowns: []
+-relations: ["version_of|source-a832409e-d076-4e76-b571-ad2db3367182@sha256:fb728aefd23eda5e524217a27802ec8382e1de34c9c2610623860fd9f935a482"]
++relations: ["version_of|source-a832409e-d076-4e76-b571-ad2db3367182@sha256:f4c560850bd51f4932a8958e1295379a9eb049486fecff7528258ed8d807aa09"]
+ ---
+ # Reviewed Novy-Marx secondary-note excerpt
+ 
+ The checksum records the LF-normalized original note before backlinks. No primary-source review or permission to reproduce the paper is implied.
++
++[[Sources/Novy-Marx 2015|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source_revision-7802a17c-3cdb-433f-a7b5-33ed59864c7c"
+ record_type: "source_revision"
+-revision_id: "sha256:440add5cac7fc14d1a41dd63dffa674806f2c373e868dea8693546784a3c5192"
++revision_id: "sha256:c2cd00dd96e8b2486ca6a4e71aeea03f3ad1c25dbd10b205d1212af3c6a863d7"
+ title: "Full local-note revision on volatility-managed portfolios"
+ status: "draft"
+ created_at: "2026-10-29T00:00:00Z"
+ updated_at: "2026-10-29T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Original vault-authored paraphrase and local-note locator only; no article text, figures, or PDF reproduced."
+ scope: "Complete locally available secondary Markdown note Research/Sources/Moreira Muir 2017.md, including its typed-record navigation appendix; not the cited journal article or working paper."
+ limitations: ["No DOI page, NBER page, abstract, article excerpt, journal text, or working-paper PDF was inspected.","The local note is not independent corroboration, replication, or verification of fidelity to the cited paper.","The original publication details are preserved as note-reported, not externally verified."]
+ unknowns: ["asset_reference|not_applicable|Only the authored local Markdown note is reviewed; no separate article asset is retained."]
+-relations: ["version_of|source-c360f52e-c026-4934-89e6-43f1eda19459@sha256:bfc43c5ba4a8e09ecdcdf3f951e4cf3a198e68560eb24605c92c18e9136aecd2"]
++relations: ["version_of|source-c360f52e-c026-4934-89e6-43f1eda19459@sha256:7c17e0ae1877aa596fc139b48657204f933c76fa8253d886a75f6a9e0c4f62db"]
+ original_version: "Post-backlink local note: Research/Sources/Moreira Muir 2017.md; sha256:2d4fa04a31766cc7ed53dff389ccdb891d444aba3c96f990cabdfa014f9b078f; SHA-256 of complete UTF-8 content with CRLF normalized to LF, 3055 bytes. This is the current inspected local note, not a historical paper edition."
+ retrieved_at: "2026-10-29T00:00:00Z"
+ locator: "Research/Sources/Moreira Muir 2017.md; complete note, especially Bibliography, Assessment, Summary, Research use and limitations, and Replication design."
+ review_depth: "full_text"
+ asset_reference: "not_applicable"
+ access_limitations: ["Full-text depth applies only to the complete local Markdown note, not the cited paper.","External publication contents, current applicability, and paper reuse rights were not checked."]
+ ---
+ # Reviewed local-note revision
+ 
+ The complete authored note was inspected. Its summary reports volatility scaling and cautions about interpretation and implementation; this record does not assert that the underlying paper was independently read, replicated, or verified.
++
++[[Sources/Moreira Muir 2017|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source_revision-9741af58-e71e-4120-af80-502057ab5048.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source_revision-9741af58-e71e-4120-af80-502057ab5048"
+ record_type: "source_revision"
+-revision_id: "sha256:f29b94ca26444a81df83e046d749443930846d032deba7ac3f7357af61edfbb4"
++revision_id: "sha256:90b0ce8907f47be44488e5521600bb2244049de7fbb6c23e19929547f29637d3"
+ title: "Reviewed Bacry, Mastromatteo, and Muzy vault research note"
+ status: "draft"
+ created_at: "2026-10-28T21:07:54Z"
+ updated_at: "2026-10-28T21:07:54Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "The complete local authored Markdown note was reviewed; no article text, figures, or PDF were copied or retained."
+ scope: "Full-text review of the secondary vault note itself, including its bibliography, assessment, summary, caveats, model interpretation, connected notes, and appended record backlinks; the cited arXiv paper was not inspected."
+ limitations: ["No arXiv metadata page, abstract, PDF, or article excerpt was inspected.", "The cited paper's exact arXiv revision and the vault note's prior revision history are not established.", "The note's characterization is not independent corroboration, empirical verification, or replication."]
+ unknowns: ["asset_reference|not_applicable|Only the authored Markdown note is reviewed; no separate article asset is retained."]
+-relations: ["version_of|source-e4c56f6f-99e9-4ff1-b979-aef5fd768098@sha256:99831ff3cc056c87ac6c62927aafddef4525f3aa3681e1397dd81c03a31a74b4"]
++relations: ["version_of|source-e4c56f6f-99e9-4ff1-b979-aef5fd768098@sha256:2a5662ce5bb3e0116a143b8ad7a60774dc537c6cdbd3c1e6bad4f3134bea0530"]
+ original_version: "Complete current local note after four typed-record backlinks were appended: Research/Sources/Bacry Mastromatteo Muzy 2015.md, sha256:8d2e85f54a4b89c42945369739144fe45c4b629bcdc18a737d199aa69339e759 (SHA-256 of complete UTF-8 content with CRLF normalized to LF; 2691 bytes)."
+ retrieved_at: "2026-10-28T21:07:54Z"
+ locator: "Research/Sources/Bacry Mastromatteo Muzy 2015.md, complete file."
+ review_depth: "full_text"
+ asset_reference: "not_applicable"
+ access_limitations: ["Review depth applies only to the complete secondary vault note, not to arXiv:1502.04592.", "The note's arXiv abstract and PDF links were not opened; current arXiv version and license were not checked."]
+ ---
+ # Reviewed local-note version and scope
+ 
+ The complete current secondary note was inspected. The paper it cites remains an unreviewed lead, and no paper text or local PDF is retained.
++
++[[Sources/Bacry Mastromatteo Muzy 2015|Originating vault note]].
+*** End of File
+*** Update File: Research/Records/Sources/source_revision-da74e7f1-b89b-47a5-a799-c5b5af4c197e.md
+@@
+ ---
+ schema_version: "1"
+ record_id: "source_revision-da74e7f1-b89b-47a5-a799-c5b5af4c197e"
+ record_type: "source_revision"
+-revision_id: "sha256:6e4a692d70227a9d4c5df8f253f2b90454b515898e030f8d311e9189ea23b1c4"
++revision_id: "sha256:a9d56290c5e1ac9e3a801c9bd836936de1fa353581a2620373fc211b90084a96"
+ title: "Reviewed excerpt of Athey and Imbens vault research note"
+ status: "draft"
+ created_at: "2026-10-25T00:00:00Z"
+ updated_at: "2026-10-25T00:00:00Z"
+ curator: "Research vault curator"
+ origin: "record_synthesis"
+ access: "shareable"
+ rights_basis: "Local authored vault note reviewed for this record; no article text, figures, or PDF copied or retained."
+ scope: "The reviewed source is the secondary vault note itself; its summary of the cited paper is recorded as the note's characterization, not independently checked against that paper."
+ limitations: ["No arXiv abstract page or PDF was inspected.", "The cited paper's exact arXiv revision and the vault note's prior revision history are not established.", "The note's characterization is not independent corroboration or replication."]
+ unknowns: ["retrieved_at|unknown|The note was inspected on 2026-10-25 but exact retrieval time was not captured; curator should record a timestamp on any future retrieval.", "asset_reference|not_applicable|Only the authored Markdown note is reviewed; no separate asset is retained."]
+-relations: ["version_of|source-8594f1ae-2c17-4479-bd51-eae44aa7f014@sha256:1a4d34caa5050a1345a0ceb1b71935dac679c720adee7a14df267f48933478aa"]
++relations: ["version_of|source-8594f1ae-2c17-4479-bd51-eae44aa7f014@sha256:0d63f1181053acd71fe4d37d6afc899c72709e5ec9ac69fb604ae1ce45d2ccfb"]
+ original_version: "Current local note version inspected after its backlinks were appended: Research/Sources/Athey Imbens 2017.md, sha256:43c1dea3a8354b09c7d972a7b578bd1dc19d0999451e5f135226667c223004fd (SHA-256 of complete UTF-8 content with CRLF normalized to LF; 2627 bytes). This identifies the current note version inspected, not a historical pre-backlink version."
+ retrieved_at: "unknown"
+ locator: "Research/Sources/Athey Imbens 2017.md, sections Bibliography, Assessment, Summary, Research use and caveat, and How to use this review."
+ review_depth: "excerpt"
+ asset_reference: "not_applicable"
+ access_limitations: ["Review depth applies to the inspected sections of the secondary vault note, not to arXiv:1607.00699.", "The note's arXiv abstract/PDF links were not opened; current arXiv version and license were not checked."]
+ ---
+ # Reviewed secondary-note excerpt and version boundary
+ 
+ Review depth is excerpt-level for the listed sections of the local vault note itself. The arXiv work is only a bibliographic lead appearing in that note; no arXiv metadata page, abstract, PDF, or article excerpt was inspected. No article text, figures, or local PDF are retained.
++
++[[Sources/Athey Imbens 2017|Originating vault note]].
+*** End of File
+*** End Patch

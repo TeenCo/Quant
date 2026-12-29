@@ -1,0 +1,14 @@
+{
+  "schema_version": "1",
+  "audit_root": "Research",
+  "requested_paths": [
+    "Research/Mathematics",
+    "Research/Economics",
+    "Research/Econometrics",
+    "Research/Machine Learning"
+  ],
+  "safety_scope": "global",
+  "records": [],
+  "diagnostics": [],
+  "valid": true
+}

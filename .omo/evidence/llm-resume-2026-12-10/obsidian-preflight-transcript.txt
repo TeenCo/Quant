@@ -1,0 +1,33 @@
+Worker st_01a26114; 2026-12-10. Relevant commands and output transcribed from this worker's tool calls.
+
+Native engine, PowerShell:
+$e="$env:OMO_PACKAGE_DIR\native\prebuilds\win32-x64\senpi-desktop-engine.exe"; @(@{jsonrpc="2.0";id=1;method="capabilities";params=@{}},@{jsonrpc="2.0";id=2;method="windows";params=@{}}) | ForEach-Object { ConvertTo-Json -Compress -InputObject $_ } | & $e --stdio
+{"jsonrpc":"2.0","id":1,"result":{"backend":"win32","displayServer":"win32","capture":true,"input":true,"ax":true,"backgroundWindowInput":true,"cursorOverlay":false,"deliveryModes":["background","foreground"],"capturePermission":"granted","inputPermission":"granted","axPermission":"granted","displayCount":1,"focusGuard":true,"stopPath":"none","stopReason":"no-global-listener","integrityLevel":"medium","screenLocked":false}}
+{"jsonrpc":"2.0","id":2,"error":{"code":-32012,"message":"desktop session is not open; call session.open first","data":{"code":"Closed","hint":null}}}
+
+Windows metadata, PowerShell (relevant excerpts):
+Get-StartApps | Where-Object AppID -eq "md.obsidian" | Format-List
+Name  : Obsidian
+AppID : md.obsidian
+
+Get-Item -LiteralPath "$env:LOCALAPPDATA\Programs\Obsidian\Obsidian.exe" | Select-Object FullName,Length
+C:\Users\Dell\AppData\Local\Programs\Obsidian\Obsidian.exe 239103760
+
+(Get-Item -LiteralPath "$env:LOCALAPPDATA\Programs\Obsidian\Obsidian.exe").VersionInfo | Select-Object FileVersion,ProductVersion
+1.14.4  1.14.4.0
+
+"ShellSessionId=$((Get-Process -Id $PID).SessionId)"; $o = Get-Process -Name Obsidian -ErrorAction SilentlyContinue; "ObsidianProcessCount=$(@($o | Where-Object { $_ }).Count)"
+ShellSessionId=1
+ObsidianProcessCount=0
+
+Get-Command WindowsSandbox.exe -ErrorAction SilentlyContinue
+WindowsSandbox.exe not resolved
+
+"SandboxBinaryExists=$(Test-Path -LiteralPath "$env:SystemRoot\System32\WindowsSandbox.exe" -PathType Leaf)"
+SandboxBinaryExists=False
+
+dism.exe /Online /Get-FeatureInfo /FeatureName:Containers-DisposableClientVM
+Error: 740 (elevation required)
+
+Get-Command vmconnect.exe,VirtualBoxVM.exe,vmware.exe -ErrorAction SilentlyContinue
+No matches in the worker's command search path.

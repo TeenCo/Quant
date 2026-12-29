@@ -1,0 +1,13 @@
+{
+  "strategy": {
+    "symbol": "EURUSD", "direction": "long", "frame": "1d",
+    "entry": [
+      {"signal":"rsi","lookback":14,"op":"<","threshold":30},
+      {"signal":"change","source":"US10Y","lookback":5,"op":"<","threshold":0},
+      {"signal":"vol_percentile","lookback":60,"op":"<","threshold":70},
+      {"signal":"sma_gap","lookback":200,"op":">","threshold":0}
+    ],
+    "holding":5, "stop":1.5, "target":2.5, "unit":"atr", "atr_window":14
+  },
+  "first":200, "ledger":true
+}
